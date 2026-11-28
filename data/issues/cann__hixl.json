@@ -1,5 +1,23 @@
 [
   {
+    "iid": "1112",
+    "state": "closed",
+    "created_at": "2026-11-28",
+    "closed_at": "2026-11-28",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug-Report|缺陷反馈]: tests/run_test.sh 未校验 -j 正整数且 --cann_3rd_lib_path 对 $2 未加引号与报错保护",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "已拒绝",
+    "assignees": [
+      "M__Cheng"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1112",
+    "working_days_open": 0
+  },
+  {
     "iid": "1111",
     "state": "opened",
     "created_at": "2026-11-27",
@@ -13,43 +31,43 @@
     "assignees": [
       "lugang11"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/hixl/issues/1111",
     "working_days_open": 1
   },
   {
     "iid": "1110",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-27",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "author_id": "6903114ff366cf1f50b9df1b",
     "title": "[Bug-Report|缺陷反馈]: tests/depends/hccl/src/hccl_stub.cc 未检查 memcpy_s 返回值",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "lugang11"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/hixl/issues/1110",
     "working_days_open": 1
   },
   {
     "iid": "1109",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-27",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "author_id": "6903114ff366cf1f50b9df1b",
     "title": "[Bug-Report|缺陷反馈]: tests/depends/ascendcl/src/ascendcl_stub.cc 未检查 memset_s 返回值",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "lugang11"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/hixl/issues/1109",
     "working_days_open": 1
   },
@@ -67,7 +85,7 @@
     "assignees": [
       "lugang11"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/hixl/issues/1108",
     "working_days_open": 1
   },
@@ -316,73 +334,85 @@
   },
   {
     "iid": "1094",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-25",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "author_id": "6903114ff366cf1f50b9df1b",
     "title": "docs(en): point examples and benchmarks links to README_en.md in build.md",
-    "labels": [],
+    "labels": [
+      "resolved",
+      "documentation"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "hanyinglong_qaq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/hixl/issues/1094",
     "working_days_open": 3
   },
   {
     "iid": "1093",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-25",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "author_id": "6903114ff366cf1f50b9df1b",
     "title": "docs(en): point Python example links to README_en.md in LLMDataDist.md",
-    "labels": [],
+    "labels": [
+      "resolved",
+      "documentation"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "hanyinglong_qaq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/hixl/issues/1093",
     "working_days_open": 3
   },
   {
     "iid": "1092",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-25",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "author_id": "6903114ff366cf1f50b9df1b",
     "title": "docs(en): point C++ example links to README_en.md in LLM-DataDist-interface.md",
-    "labels": [],
+    "labels": [
+      "resolved",
+      "documentation"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "hanyinglong_qaq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/hixl/issues/1092",
     "working_days_open": 3
   },
   {
     "iid": "1091",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-25",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "author_id": "6903114ff366cf1f50b9df1b",
     "title": "docs(en): point C++ example links to README_en.md in HIXL-interface.md",
-    "labels": [],
+    "labels": [
+      "resolved",
+      "documentation"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "hanyinglong_qaq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/hixl/issues/1091",
     "working_days_open": 3
   },
@@ -1071,7 +1101,7 @@
     "assignees": [
       "A-Liuhao"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/hixl/issues/1056",
     "working_days_open": 5
   },
@@ -1376,9 +1406,9 @@
   },
   {
     "iid": "1040",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-18",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "chenge1",
     "author_id": "69b8b2b9b21ac22de68bb41b",
     "title": "[Bug-Report|缺陷反馈]: .gitcode/scripts/ut.sh 遇到未识别的 ut_type 直接 exit 0，UT 被静默跳过",
@@ -1386,11 +1416,11 @@
       "bug-report"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "lugang11"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/hixl/issues/1040",
     "working_days_open": 8
   },

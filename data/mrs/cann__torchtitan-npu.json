@@ -1,5 +1,337 @@
 [
   {
+    "iid": 1420,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: preserve legacy checkpoint loading with hash verification enabled",
+    "created_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "KaranocaVe",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1420",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "141"
+    ]
+  },
+  {
+    "iid": 1419,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat][agent] (3/10) add training tuner session orchestration and CLI",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hitwdy",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1419",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1418,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat][agent] (2/10) add training experiment contracts and execution",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hitwdy",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1418",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1417,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat][agent] (10/10) add training debugging skill",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hitwdy",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1417",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1416,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat][agent] (9/10) add low-precision training skill",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hitwdy",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1416",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1415,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat][agent] (8/10) add training graph optimization skill",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hitwdy",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1415",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1414,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat][agent] (7/10) add training parallel tuning skill",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hitwdy",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1414",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1413,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat][agent] (6/10) add training memory tuning skill",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hitwdy",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1413",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1412,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat][agent] (5/10) add training kernel optimization skill",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hitwdy",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1412",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1411,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat][agent] (4/10) add training profiling analysis skill",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hitwdy",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1411",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1410,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat][agent] (1/10) add training tuner plugin and workflow",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hitwdy",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1410",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1409,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat] support basic DeepSeek V4 GraphTrainer document CP",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wanlinan",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1409",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1408,
+    "state": "opened",
+    "draft": false,
+    "title": "docs(skills): add blank line after code fence in numerics-debugging",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "qunzhongjia",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1408",
+    "labels": [
+      "ci-pipeline-passed",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "232"
+    ]
+  },
+  {
+    "iid": 1407,
+    "state": "opened",
+    "draft": true,
+    "title": "[WIP] [refactor] Split-Axis Activation Quantization (AC-gated)",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "zhengliyang",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1407",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1406,
+    "state": "opened",
+    "draft": false,
+    "title": "feat: adapt DeepSeek-V4 A5 partial RoPE, kv_norm fusion and 8P FP8 recipe",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "xuyujun",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1406",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1405,
+    "state": "opened",
+    "draft": false,
+    "title": "[fix] 修正 DeepSeek-V4.1 的文档级 MFU 估算",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hitwdy",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1405",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1404,
+    "state": "opened",
+    "draft": false,
+    "title": "[fix] 修复 DeepSeek-V4 Flash A5 4k 默认脚本 OOM",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hitwdy",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1404",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1403,
+    "state": "opened",
+    "draft": false,
+    "title": "[fix] 修正 DeepSeek-V4 的文档级 MFU 估算",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hitwdy",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1403",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1402,
+    "state": "closed",
+    "draft": false,
+    "title": "[feat] Support basic DSV4 GraphTrainer CP",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "2026-11-28",
+    "author": "wanlinan",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1402",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
     "iid": 1401,
     "state": "opened",
     "draft": false,
@@ -42,29 +374,32 @@
     "draft": false,
     "title": "[fix] Align MoonEP op registration with SAC",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "MissingPompeii",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1399",
     "labels": [
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "ci-pipeline-passed"
     ],
     "working_days_open": 1,
     "e2e_issues": []
   },
   {
     "iid": 1398,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[fix] Backport fused DeepSeek-V4 mHC to dev_0.4.0",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "zhaowei1936",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1398",
     "labels": [
+      "approved",
+      "lgtm",
       "stat/needs-squash",
       "cann-cla/yes",
       "ci-pipeline-passed"
@@ -74,18 +409,20 @@
   },
   {
     "iid": 1397,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[perf] Cache BaseEPTokenDispatcher.ep_mesh to avoid repeated EP submesh slicing",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "xuyujun",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1397",
     "labels": [
       "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -96,13 +433,14 @@
     "draft": false,
     "title": "refactor(affinity): early domain bind before initialization",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "2401_86789832",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1396",
     "labels": [
       "stat/needs-squash",
+      "approved",
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
@@ -112,10 +450,10 @@
   {
     "iid": 1395,
     "state": "opened",
-    "draft": false,
-    "title": "[test] Cover packed 64K LoRA recipes and expert replicas",
+    "draft": true,
+    "title": "[WIP] [test] Cover packed 64K LoRA recipes and expert replicas",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "leedongkun30-arch",
@@ -149,18 +487,20 @@
   },
   {
     "iid": 1393,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[fix] register HostEngramTable sparse grad buffer and hash sparse COO in SDC replay",
     "created_at": "2026-11-26",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "jiangna1111",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1393",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "lgtm",
+      "approved",
+      "cann-cla/yes"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -211,7 +551,7 @@
     "draft": false,
     "title": "[feat] Enable 64K DeepSeek V4.1 packed LoRA training on A3",
     "created_at": "2026-11-26",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "leedongkun30-arch",
@@ -229,12 +569,14 @@
     "draft": false,
     "title": "[feat] Load MX weights and resume packed DeepSeek V4.1 LoRA training",
     "created_at": "2026-11-26",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "leedongkun30-arch",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1389",
     "labels": [
+      "lgtm",
+      "approved",
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
@@ -247,14 +589,14 @@
     "draft": false,
     "title": "feat(sdc): upstream deterministic-replay SDC detection to TorchTitan v0.3.0",
     "created_at": "2026-11-26",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "jiangna1111",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1388",
     "labels": [
-      "stat/needs-squash",
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "stat/needs-squash"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -382,7 +724,7 @@
     "draft": false,
     "title": "[fix] 修正 DeepSeek-V4 的文档级 MFU 估算",
     "created_at": "2026-11-25",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "hitwdy",
@@ -456,19 +798,20 @@
   },
   {
     "iid": 1377,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[refactor] 适配统一 mhc_pre_sinkhorn 算子的 V4.1 premix 入口",
     "created_at": "2026-11-25",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "yyyyxxxxxx",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1377",
     "labels": [
-      "stat/needs-squash",
       "cann-cla/yes",
-      "ci-pipeline-passed"
+      "approved",
+      "ci-pipeline-passed",
+      "lgtm"
     ],
     "working_days_open": 3,
     "e2e_issues": []
@@ -597,14 +940,14 @@
     "draft": false,
     "title": "[docs] 完善 dev_0.4.0 README 快速开始",
     "created_at": "2026-11-24",
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "mystri",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1370",
     "labels": [
       "stat/needs-squash",
-      "cann-cla/yes"
+      "cann-cla/no"
     ],
     "working_days_open": 4,
     "e2e_issues": [
@@ -1047,8 +1390,8 @@
     "author": "caoshuyang",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1348",
     "labels": [
-      "cann-cla/yes",
-      "stat/needs-squash"
+      "stat/needs-squash",
+      "cann-cla/yes"
     ],
     "working_days_open": 5,
     "e2e_issues": []
@@ -1516,14 +1859,15 @@
     "draft": false,
     "title": "[fix](cpu-offload): release Muon scratch after D2H submission",
     "created_at": "2026-11-20",
-    "updated_at": "2026-11-24",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "YueGuoDora",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1324",
     "labels": [
-      "stat/needs-squash",
-      "cann-cla/yes"
+      "ci-pipeline-passed",
+      "cann-cla/yes",
+      "stat/needs-squash"
     ],
     "working_days_open": 6,
     "e2e_issues": []
@@ -2127,13 +2471,13 @@
   },
   {
     "iid": 1294,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "[docs] 恢复贡献指南并说明 PR、代码标准和 CI 要求",
     "created_at": "2026-11-16",
-    "updated_at": "2026-11-20",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "mystri",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1294",
     "labels": [
@@ -3208,13 +3552,13 @@
   },
   {
     "iid": 1240,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "bugfix[affinity]/affinity-probe-chain",
     "created_at": "2026-11-11",
-    "updated_at": "2026-11-23",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "2401_86789832",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1240",
     "labels": [
@@ -5612,13 +5956,13 @@
   },
   {
     "iid": 1120,
-    "state": "opened",
+    "state": "closed",
     "draft": true,
     "title": "[WIP]Draft: [feat] integrate memory snapshot analysis skill",
     "created_at": "2026-10-29",
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "hitwdy",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1120",
     "labels": [
@@ -5629,13 +5973,13 @@
   },
   {
     "iid": 1119,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "[feat] [agent] [2/3]  add memory snapshot report rendering",
     "created_at": "2026-10-29",
-    "updated_at": "2026-11-20",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "hitwdy",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1119",
     "labels": [
@@ -5647,13 +5991,13 @@
   },
   {
     "iid": 1118,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "[feat] [agent] [1/3] add memory snapshot replay core",
     "created_at": "2026-10-29",
-    "updated_at": "2026-11-20",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "hitwdy",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1118",
     "labels": [
@@ -7519,13 +7863,13 @@
   },
   {
     "iid": 1025,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(examples): preserve path arguments with Bash arrays",
     "created_at": "2026-10-14",
-    "updated_at": "2026-11-21",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "Ethan_Zou",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1025",
     "labels": [
@@ -7682,13 +8026,13 @@
   },
   {
     "iid": 1017,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(tooling): preserve tensor cosine across finite magnitudes",
     "created_at": "2026-10-14",
-    "updated_at": "2026-11-21",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "Ethan_Zou",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1017",
     "labels": [
@@ -7702,13 +8046,13 @@
   },
   {
     "iid": 1016,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(tooling): parse separate per-step elapsed metric lines",
     "created_at": "2026-10-14",
-    "updated_at": "2026-11-21",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "Ethan_Zou",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1016",
     "labels": [
@@ -9108,13 +9452,13 @@
   },
   {
     "iid": 946,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix: preserve legacy checkpoint loading with hash verification enabled",
     "created_at": "2026-09-30",
-    "updated_at": "2026-11-21",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "KaranocaVe",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/946",
     "labels": [
@@ -12002,14 +12346,15 @@
     "draft": false,
     "title": "[feat] add memory snapshot analysis skill",
     "created_at": "2026-09-14",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "hitwdy",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/803",
     "labels": [
       "stat/needs-squash",
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "ci-pipeline-passed"
     ],
     "working_days_open": 51,
     "e2e_issues": []
@@ -25073,7 +25418,7 @@
     "draft": true,
     "title": "[WIP] add launch skill",
     "created_at": "2026-04-21",
-    "updated_at": "2026-06-08",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "2026-06-08",
     "author": "hitwdy",

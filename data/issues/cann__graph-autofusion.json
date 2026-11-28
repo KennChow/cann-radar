@@ -1,5 +1,21 @@
 [
   {
+    "iid": "531",
+    "state": "opened",
+    "created_at": "2026-11-28",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug]: super_kernel/tests/fixtures/config.py tmp_dir fixture finally 块包含 return 导致吞异常与 PEP 765 告警",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/531",
+    "working_days_open": 0
+  },
+  {
     "iid": "530",
     "state": "opened",
     "created_at": "2026-11-27",
@@ -12,7 +28,9 @@
     ],
     "issue_type": "任务",
     "issue_state": "待办的",
-    "assignees": [],
+    "assignees": [
+      "qq_40517592"
+    ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/530",
     "working_days_open": 1
@@ -55,15 +73,17 @@
   },
   {
     "iid": "525",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-25",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "yixiqin",
     "author_id": "6654474efef9e71a71f31c1c",
     "title": "tc_af_inductor_rand_fuzz_0016 E2E 精度失败：混合布局 SIMT 融合不支持与 Maximum/Minimum 吞 NaN",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "yixiqin"
     ],
@@ -219,15 +239,17 @@
   },
   {
     "iid": "516",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-24",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "yixiqin",
     "author_id": "6654474efef9e71a71f31c1c",
     "title": "整改文档链接锚点、中文标点及日志文案语法问题",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "yixiqin"
     ],
@@ -257,15 +279,17 @@
   },
   {
     "iid": "514",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-23",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "yixiqin",
     "author_id": "6654474efef9e71a71f31c1c",
     "title": "[Bug-Report|缺陷反馈]: autofuse/model_specialization/multistream 日志规范扫描问题整改（492 条）",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "yixiqin"
     ],
@@ -275,15 +299,17 @@
   },
   {
     "iid": "513",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-23",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "yixiqin",
     "author_id": "6654474efef9e71a71f31c1c",
     "title": "SIMT 单 gather 边界化融合（gather 走 SIMT，输出链走 VF）",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "yixiqin"
     ],
@@ -293,15 +319,17 @@
   },
   {
     "iid": "512",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-21",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "qq_40517592",
     "author_id": "68cd00cd8f8dfb178aab2225",
     "title": "[Bug-Report|缺陷反馈]: graph_metadef 日志规范 CodeCheck 扫描问题整改（40 条）",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "qq_40517592"
     ],
@@ -827,17 +855,18 @@
   },
   {
     "iid": "483",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-19",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "qq_40517592",
     "author_id": "68cd00cd8f8dfb178aab2225",
     "title": "[Bug-Report|缺陷反馈]: 前端动态 shape 符号 ks0 等生成 tiling data 仍为 uint32 导致大 shape 截断",
     "labels": [
-      "bug"
+      "bug",
+      "resolved"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "qq_40517592"
     ],
@@ -883,15 +912,17 @@
   },
   {
     "iid": "480",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-19",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "yelongjian",
     "author_id": "68c76fbe82ee0b00674fab05",
     "title": "[Bug-Report|缺陷反馈]: A5 冒烟 || echo 兜底 + pre_smoke.sh 下载判定宽松，冒烟失败被误报为成功",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "yelongjian"
     ],
@@ -921,15 +952,15 @@
   },
   {
     "iid": "478",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-19",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "ling-DT",
     "author_id": "6822c1d1096b0e7b44aa5974",
     "title": "[Bug-Report|缺陷反馈]: CV Stream-K skips idle Cube notification and hangs",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "ling-DT"
     ],
@@ -977,15 +1008,15 @@
   },
   {
     "iid": "475",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-18",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "ling-DT",
     "author_id": "6822c1d1096b0e7b44aa5974",
     "title": "[Bug] Tensor CV 单行 BMM 的空 AIV 同步失序导致执行卡住",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "ling-DT"
     ],
@@ -1095,17 +1126,18 @@
   },
   {
     "iid": "469",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-16",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "wj1026",
     "author_id": "6a914a5a8f7645779627b84e",
     "title": "[Requirement|需求建议]: 支持 MatMul 输出广播的 CV 融合",
     "labels": [
-      "requirement"
+      "requirement",
+      "resolved"
     ],
     "issue_type": "需求",
-    "issue_state": "待办的",
+    "issue_state": "已解决",
     "assignees": [
       "wj1026"
     ],
@@ -1871,15 +1903,17 @@
   },
   {
     "iid": "429",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-10-22",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "qq_40517592",
     "author_id": "68cd00cd8f8dfb178aab2225",
     "title": "[Bug-Report|缺陷反馈]: 尾轴广播源内层对齐导致输出精度问题",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "进行中",
+    "issue_state": "已解决",
     "assignees": [
       "qq_40517592"
     ],

@@ -1,5 +1,39 @@
 [
   {
+    "iid": "233",
+    "state": "opened",
+    "created_at": "2026-11-28",
+    "closed_at": "",
+    "author": "hitwdy",
+    "author_id": "658a6bfa6488920bb9185d17",
+    "title": "[RFC] TorchTitan-NPU 训练性能优化插件整体设计",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/233",
+    "working_days_open": 0
+  },
+  {
+    "iid": "232",
+    "state": "opened",
+    "created_at": "2026-11-28",
+    "closed_at": "",
+    "author": "qunzhongjia",
+    "author_id": "69e98a9b9d4a991d25777c9e",
+    "title": "docs(skills): add blank line after code fence in numerics-debugging",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "qunzhongjia"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/232",
+    "working_days_open": 0
+  },
+  {
     "iid": "231",
     "state": "opened",
     "created_at": "2026-11-27",
@@ -77,17 +111,18 @@
   },
   {
     "iid": "226",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-24",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "zhangyifan999",
     "author_id": "681c8c8ef9936c5ec17ef855",
     "title": "[RFC] TorchFT 同步训练故障时的遗言 checkpoint 保存与续训",
     "labels": [
-      "RFC"
+      "RFC",
+      "resolved"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "hwcaifubi"
     ],
@@ -530,17 +565,18 @@
   },
   {
     "iid": "203",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-09",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "zqh923",
     "author_id": "6891eb1699bb701beaf0420f",
     "title": "[Requirement|需求建议]: TorchAO 支持 npu_dynamic_block_mx_quant 和 npu_dynamic_mx_quant_with_dual_axis 的 FP32/HF32 输入",
     "labels": [
-      "requirement"
+      "requirement",
+      "resolved"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "wanghui0"
     ],
@@ -1176,20 +1212,20 @@
   },
   {
     "iid": "166",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-10-14",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "Ethan_Zou",
     "author_id": "67fb64ad2cb7f0133f7efecc",
     "title": "[Bug-Report|缺陷反馈]: 十个训练示例把路径CLI参数拼成字符串导致空格/glob路径失真",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "进行中",
+    "issue_state": "已拒绝",
     "assignees": [
       "Ethan_Zou",
       "zzyyjj012"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/166",
     "working_days_open": 33
   },
@@ -1327,39 +1363,39 @@
   },
   {
     "iid": "158",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-10-14",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "Ethan_Zou",
     "author_id": "67fb64ad2cb7f0133f7efecc",
     "title": "[Bug-Report|缺陷反馈]: 数值比较器将完全相同的微小张量误报为余弦不一致",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "进行中",
+    "issue_state": "已拒绝",
     "assignees": [
       "hitwdy",
       "Ethan_Zou"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/158",
     "working_days_open": 33
   },
   {
     "iid": "157",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-10-14",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "Ethan_Zou",
     "author_id": "67fb64ad2cb7f0133f7efecc",
     "title": "[Bug-Report|缺陷反馈]: 训练耗时指标在独立日志行输出，被作图解析器全部丢弃",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "进行中",
+    "issue_state": "已拒绝",
     "assignees": [
       "hitwdy",
       "Ethan_Zou"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/157",
     "working_days_open": 33
   },
@@ -1650,11 +1686,11 @@
     "title": "[Bug-Report|缺陷反馈]: legacy checkpoint loading fails with hash verification enabled",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "进行中",
+    "issue_state": "已拒绝",
     "assignees": [
       "KaranocaVe"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/141",
     "working_days_open": 39
   },

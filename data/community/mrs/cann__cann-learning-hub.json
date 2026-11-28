@@ -1,18 +1,93 @@
 [
   {
+    "iid": 1637,
+    "state": "opened",
+    "draft": false,
+    "title": "CANN开发者共建计划-fix(vision_dev): 修正 YOLOv8 九输出 DFL 解码的半网格偏移",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_h1SlvTBJ",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1637",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1099"
+    ]
+  },
+  {
+    "iid": 1636,
+    "state": "opened",
+    "draft": false,
+    "title": "docs(add_custom_template): add blank line before heading in test README.md",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "qunzhongjia",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1636",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1635,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(moe-router): 拒绝非正数的回归重复次数",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "2301_80185034",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1635",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1098"
+    ]
+  },
+  {
+    "iid": 1634,
+    "state": "opened",
+    "draft": false,
+    "title": "docs: 增加 KDA 算子开发课程",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Yuanfeng_HW",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1634",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
     "iid": 1633,
     "state": "opened",
     "draft": false,
     "title": "docs: 修复课程开发指南的上线流程和 Checklist 链接",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "little_apple_12",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1633",
     "labels": [
       "ai-co-authored",
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "ci-pipeline-passed"
     ],
     "working_days_open": 1,
     "e2e_issues": [
@@ -32,8 +107,8 @@
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1632",
     "labels": [
       "cann-cla/yes",
-      "stat/needs-squash",
-      "ci-pipeline-failed"
+      "ci-pipeline-failed",
+      "stat/needs-squash"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -58,16 +133,18 @@
   },
   {
     "iid": 1630,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "modify course plan",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "YANXI_ZHAO",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1630",
     "labels": [
+      "approved",
+      "lgtm",
       "cann-cla/yes"
     ],
     "working_days_open": 1,
@@ -423,18 +500,20 @@
   },
   {
     "iid": 1611,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "Reorganize Ascend C course chapters",
     "created_at": "2026-11-25",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "Achilles_d",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1611",
     "labels": [
-      "cann-cla/yes",
+      "lgtm",
       "ci-pipeline-failed",
+      "approved",
+      "cann-cla/yes",
       "stat/needs-squash"
     ],
     "working_days_open": 3,
@@ -1124,7 +1203,7 @@
     "draft": false,
     "title": "fix(nearlink): reject invalid MAC bit arrays",
     "created_at": "2026-11-20",
-    "updated_at": "2026-11-22",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_7YtSi70C",
@@ -1232,12 +1311,13 @@
     "draft": false,
     "title": "docs: use upstream branches to prepare course releases",
     "created_at": "2026-11-20",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "gxhgxh2475698",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1571",
     "labels": [
+      "stat/needs-squash",
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
@@ -2990,7 +3070,7 @@
     "draft": false,
     "title": "docs: 修正 README 目录结构中技术博客数量统计",
     "created_at": "2026-11-14",
-    "updated_at": "2026-11-21",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "hensyyang",
@@ -3000,7 +3080,9 @@
       "ci-pipeline-passed"
     ],
     "working_days_open": 10,
-    "e2e_issues": []
+    "e2e_issues": [
+      "1100"
+    ]
   },
   {
     "iid": 1485,

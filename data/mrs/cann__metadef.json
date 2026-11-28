@@ -1,17 +1,231 @@
 [
   {
-    "iid": 823,
+    "iid": 834,
+    "state": "closed",
+    "draft": false,
+    "title": "【PR】:  sync develop to master 20261128",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "2026-11-28",
+    "author": "zhukkk",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/834",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 833,
+    "state": "merged",
+    "draft": false,
+    "title": "fix(runtime): RuntimeAttrs 属性越界日志由 ERROR 降级为 WARNING",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
+    "closed_at": "",
+    "author": "chenqian1365",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/833",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "lgtm",
+      "approved",
+      "BUILD-SUCC"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 832,
     "state": "opened",
+    "draft": false,
+    "title": "docs(readme): point PR checklist doc link to docs/en/api/README.md",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "qunzhongjia",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/832",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 831,
+    "state": "merged",
+    "draft": false,
+    "title": "fix(runtime): RuntimeAttrs 属性越界日志由 ERROR 降级为 WARNING",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
+    "closed_at": "",
+    "author": "chenqian1365",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/831",
+    "labels": [
+      "lgtm",
+      "approved",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 830,
+    "state": "opened",
+    "draft": false,
+    "title": "test: 验证格式修复和 ScalarVar 变更的流水线（请勿合入）",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "ClarkXie",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/830",
+    "labels": [
+      "cann-cla/yes",
+      "stat/needs-squash",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 829,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 校验 ContextBuilder Tensor 并修复 Tiling 槽位累积",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "ClarkXie",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/829",
+    "labels": [
+      "cann-cla/yes",
+      "stat/needs-squash"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 828,
+    "state": "merged",
+    "draft": false,
+    "title": "style: 修复 op_def 单元测试格式",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
+    "closed_at": "",
+    "author": "ClarkXie",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/828",
+    "labels": [
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 827,
+    "state": "closed",
+    "draft": false,
+    "title": "test: 验证 master 空 PR 的 pre-commit 门禁",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "2026-11-28",
+    "author": "ClarkXie",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/827",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 826,
+    "state": "merged",
+    "draft": false,
+    "title": "【PR】: 修改资料中的链接，使其连接到930-beta版本",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
+    "closed_at": "",
+    "author": "sophia1213",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/826",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 825,
+    "state": "merged",
+    "draft": false,
+    "title": "【PR】: 修改资料中的链接，使其连接到9.3.0版本",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
+    "closed_at": "",
+    "author": "sophia1213",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/825",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 824,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 修复Bug扫描报告复核确认的7项健壮性缺陷（MD-033/034/041/045/047/052/053）",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wuzheng-hw",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/824",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "lgtm"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 823,
+    "state": "merged",
     "draft": false,
     "title": "【PR】:  sync develop to master 20261127",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "zhukkk",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/823",
     "labels": [
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "lgtm",
+      "approved"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -41,9 +255,9 @@
     "iid": 821,
     "state": "opened",
     "draft": false,
-    "title": "fix: codecheck review bugs fix",
+    "title": "fix: 修复agent扫描发现的codecheck问题",
     "created_at": "2026-11-26",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "penghongwei",
@@ -1597,27 +1811,6 @@
     ]
   },
   {
-    "iid": 747,
-    "state": "opened",
-    "draft": false,
-    "title": "2026 11 15 Metadef Get Format Name Negative Enum Contract Scan Wave16 01",
-    "created_at": "2026-11-18",
-    "updated_at": "2026-11-20",
-    "merged_at": "",
-    "closed_at": "",
-    "author": "KaranocaVe",
-    "web_url": "https://gitcode.com/cann/metadef/merge_requests/747",
-    "labels": [
-      "ci-pipeline-passed",
-      "cann-cla/yes",
-      "stat/needs-squash"
-    ],
-    "working_days_open": 8,
-    "e2e_issues": [
-      "252"
-    ]
-  },
-  {
     "iid": 746,
     "state": "opened",
     "draft": false,
@@ -1636,6 +1829,27 @@
     "working_days_open": 8,
     "e2e_issues": [
       "253"
+    ]
+  },
+  {
+    "iid": 747,
+    "state": "opened",
+    "draft": false,
+    "title": "2026 11 15 Metadef Get Format Name Negative Enum Contract Scan Wave16 01",
+    "created_at": "2026-11-18",
+    "updated_at": "2026-11-20",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "KaranocaVe",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/747",
+    "labels": [
+      "ci-pipeline-passed",
+      "cann-cla/yes",
+      "stat/needs-squash"
+    ],
+    "working_days_open": 8,
+    "e2e_issues": [
+      "252"
     ]
   },
   {

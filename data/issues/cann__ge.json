@@ -1,5 +1,134 @@
 [
   {
+    "iid": "953",
+    "state": "opened",
+    "created_at": "2026-11-28",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "author_id": "6903114ff366cf1f50b9df1b",
+    "title": "[Bug]: compilable_add_custom model_exec/main.cc 未检查 aclrtMalloc 与 aclrtMemcpy 返回值",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/953",
+    "working_days_open": 0
+  },
+  {
+    "iid": "952",
+    "state": "opened",
+    "created_at": "2026-11-28",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "author_id": "6903114ff366cf1f50b9df1b",
+    "title": "[Bug]: eager_attached_stream_add 示例 AllocDeviceMemory 未检查 aclrtMalloc 返回值",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/952",
+    "working_days_open": 0
+  },
+  {
+    "iid": "951",
+    "state": "opened",
+    "created_at": "2026-11-28",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "author_id": "6903114ff366cf1f50b9df1b",
+    "title": "[Bug]: args_refresh_add_custom 示例 AllocDeviceMemory 未检查 aclrtMalloc 返回值",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/951",
+    "working_days_open": 0
+  },
+  {
+    "iid": "950",
+    "state": "opened",
+    "created_at": "2026-11-28",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "author_id": "6903114ff366cf1f50b9df1b",
+    "title": "[Bug]: annotated_args_refresh_add_custom 示例 AllocDeviceMemory 未检查 aclrtMalloc 返回值",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/950",
+    "working_days_open": 0
+  },
+  {
+    "iid": "949",
+    "state": "opened",
+    "created_at": "2026-11-28",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "author_id": "6903114ff366cf1f50b9df1b",
+    "title": "[Bug]: func_ws_creator.py 创建工作区目录存在 exists+makedirs TOCTOU 并发竞态",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/949",
+    "working_days_open": 0
+  },
+  {
+    "iid": "948",
+    "state": "opened",
+    "created_at": "2026-11-28",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "author_id": "6903114ff366cf1f50b9df1b",
+    "title": "[Bug]: te_cache_space_manager.cc 使用抛出异常的 new char[] 导致后续 nullptr 判空分支不可达",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/948",
+    "working_days_open": 0
+  },
+  {
+    "iid": "947",
+    "state": "closed",
+    "created_at": "2026-11-28",
+    "closed_at": "2026-11-28",
+    "author": "penghongwei",
+    "author_id": "6aa7a493aafea1584a2e2762",
+    "title": "[Experience Request|体验需求]: ATC 对 opset 超限的报错信息不准确",
+    "labels": [
+      "requirement",
+      "resolved"
+    ],
+    "issue_type": "需求",
+    "issue_state": "待办的",
+    "assignees": [
+      "penghongwei"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/947",
+    "working_days_open": 0
+  },
+  {
     "iid": "946",
     "state": "opened",
     "created_at": "2026-11-27",
@@ -13,7 +142,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/946",
     "working_days_open": 1
   },
@@ -31,7 +160,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/945",
     "working_days_open": 1
   },
@@ -49,7 +178,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/944",
     "working_days_open": 1
   },
@@ -67,7 +196,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/943",
     "working_days_open": 1
   },
@@ -85,7 +214,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/942",
     "working_days_open": 1
   },
@@ -103,7 +232,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/941",
     "working_days_open": 1
   },
@@ -121,7 +250,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/940",
     "working_days_open": 1
   },
@@ -139,7 +268,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/939",
     "working_days_open": 1
   },
@@ -157,7 +286,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/938",
     "working_days_open": 1
   },
@@ -175,7 +304,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/937",
     "working_days_open": 1
   },
@@ -193,7 +322,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/936",
     "working_days_open": 1
   },
@@ -211,7 +340,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/935",
     "working_days_open": 1
   },
@@ -229,7 +358,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/934",
     "working_days_open": 1
   },
@@ -247,7 +376,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/933",
     "working_days_open": 1
   },
@@ -265,7 +394,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/932",
     "working_days_open": 1
   },
@@ -283,7 +412,7 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/931",
     "working_days_open": 1
   },
@@ -301,21 +430,23 @@
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/930",
     "working_days_open": 1
   },
   {
     "iid": "929",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-27",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "pan-tong",
     "author_id": "688440d8c48edb4f2f1fd135",
     "title": "[Bug-Report|缺陷反馈]: 新toolkit搭配旧ops包时HostCPU初始化查找已移除的常量折叠库",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "pan-tong"
     ],
@@ -1052,7 +1183,9 @@
     "author": "liangjinxuan-2026",
     "author_id": "6903114ff366cf1f50b9df1b",
     "title": "[Docs] examples/fusion_pass/graph_base_pass/7_conv_concat_notask_pass/cpp/README_en.md links point to Chinese docs instead of existing English docs",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
     "issue_state": "已完成",
     "assignees": [
@@ -1389,13 +1522,15 @@
   },
   {
     "iid": "866",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-24",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "zjun0",
     "author_id": "67919de4486a2e49301cb19f",
     "title": "文档反馈-内容缺失或覆盖不全（完整性）-缺少一个句号，其他条目均有",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "缺陷",
     "issue_state": "待办的",
     "assignees": [
@@ -1407,13 +1542,15 @@
   },
   {
     "iid": "865",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-24",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "zjun0",
     "author_id": "67919de4486a2e49301cb19f",
     "title": "文档反馈-其他（其他）-格式可以对齐，保持顶格对齐。",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "缺陷",
     "issue_state": "待办的",
     "assignees": [
@@ -1425,13 +1562,15 @@
   },
   {
     "iid": "864",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-24",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "zjun0",
     "author_id": "67919de4486a2e49301cb19f",
     "title": "文档反馈--命名应该是_custom_add_custom.cc，不是_custom_add_custom.cc_",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "缺陷",
     "issue_state": "待办的",
     "assignees": [
@@ -1680,20 +1819,22 @@
   },
   {
     "iid": "851",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-21",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "sonicye13",
     "author_id": "6affbc40fea4b95582c8f35b",
     "title": "CANN开发者共建计划--ge 修复 CheckWeightTypeQualifiedWithCount 子图前驱锚点为空误判权重合法",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "lushiming0",
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/851",
     "working_days_open": 5
   },
@@ -1960,19 +2101,19 @@
   },
   {
     "iid": "836",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-21",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "dengprism0514",
     "author_id": "6aff9f4bebcfc5505fd541dd",
     "title": "CANN开发者共建计划--修复 PrunePass 中 IsTargetRefNode 遇空节点误返 true 干扰死节点剪枝",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "zhangguangshuo"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/836",
     "working_days_open": 5
   },
@@ -2103,7 +2244,7 @@
       "lushiming0",
       "lijunyu_111"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/829",
     "working_days_open": 5
   },
@@ -2426,19 +2567,19 @@
   },
   {
     "iid": "811",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-21",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "xingma1103",
     "author_id": "6aff910f425ce75d72402a5b",
     "title": "CANN开发者共建计划--离线模型生成器 `IsAllAicpuNodes` 返回 `GE_CHECK_NOTNULL` 与 `GRAPH_FAILED` 被隐式转成 `true`",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "tang-haojie"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/811",
     "working_days_open": 5
   },
@@ -5800,9 +5941,9 @@
   },
   {
     "iid": "631",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-10-02",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "gcw_Z57idahf",
     "author_id": "6a9a202b63ecda5a857cfa43",
     "title": "[Bug-Report|缺陷反馈]: LLM Tensor.numpy 的 FP16/BF16 特殊路径丢失 shape，FP16 copy=True 仍共享缓冲区",
@@ -5810,11 +5951,11 @@
       "bug-report"
     ],
     "issue_type": "任务",
-    "issue_state": "进行中",
+    "issue_state": "已解决",
     "assignees": [
       "tangjie66"
     ],
-    "user_notes_count": 3,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/ge/issues/631",
     "working_days_open": 38
   },

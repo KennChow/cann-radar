@@ -1,91 +1,91 @@
 {
-  "generated_at": "2026-11-27",
+  "generated_at": "2026-11-28",
   "global_counts": {
-    "d0": 2705,
-    "d1": 1424,
-    "d2": 840,
-    "total": 4969,
-    "d0_external": 2355,
-    "d1_external": 1184,
+    "d0": 2715,
+    "d1": 1426,
+    "d2": 841,
+    "total": 4982,
+    "d0_external": 2365,
+    "d1_external": 1186,
     "d2_external": 392
   },
   "repo_counts": {
     "cann/ge": {
-      "d0": 1589,
-      "d1": 529,
+      "d0": 1600,
+      "d1": 531,
       "d2": 284,
-      "total": 2402,
-      "d0_external": 1316,
-      "d1_external": 414,
+      "total": 2415,
+      "d0_external": 1327,
+      "d1_external": 415,
       "d2_external": 100,
       "discussion_d1_external": 149
     },
     "cann/hixl": {
-      "d0": 1758,
+      "d0": 1765,
       "d1": 250,
       "d2": 79,
-      "total": 2087,
-      "d0_external": 1462,
+      "total": 2094,
+      "d0_external": 1469,
       "d1_external": 196,
       "d2_external": 46,
       "discussion_d1_external": 20
     },
     "cann/graph-autofusion": {
-      "d0": 1528,
-      "d1": 186,
-      "d2": 145,
-      "total": 1859,
-      "d0_external": 1281,
+      "d0": 1538,
+      "d1": 185,
+      "d2": 146,
+      "total": 1869,
+      "d0_external": 1291,
       "d1_external": 169,
       "d2_external": 63,
       "discussion_d1_external": 104
     },
     "cann/torchtitan-npu": {
-      "d0": 1490,
+      "d0": 1499,
       "d1": 150,
       "d2": 102,
-      "total": 1742,
-      "d0_external": 1396,
+      "total": 1751,
+      "d0_external": 1405,
       "d1_external": 141,
       "d2_external": 69,
       "discussion_d1_external": 111
     },
     "cann/metadef": {
-      "d0": 1416,
-      "d1": 68,
+      "d0": 1421,
+      "d1": 69,
       "d2": 78,
-      "total": 1562,
-      "d0_external": 1126,
+      "total": 1568,
+      "d0_external": 1132,
       "d1_external": 38,
       "d2_external": 15,
       "discussion_d1_external": 0
     },
     "cann/tensorflow": {
-      "d0": 1108,
+      "d0": 1114,
       "d1": 25,
       "d2": 27,
-      "total": 1160,
-      "d0_external": 1072,
+      "total": 1166,
+      "d0_external": 1078,
       "d1_external": 13,
       "d2_external": 9,
       "discussion_d1_external": 0
     },
     "Ascend/torchair": {
-      "d0": 1424,
-      "d1": 451,
+      "d0": 1426,
+      "d1": 452,
       "d2": 375,
-      "total": 2250,
-      "d0_external": 1198,
-      "d1_external": 314,
+      "total": 2253,
+      "d0_external": 1200,
+      "d1_external": 315,
       "d2_external": 142,
       "discussion_d1_external": 126
     },
     "cann/triton-inference-server-ge-backend": {
-      "d0": 1267,
+      "d0": 1277,
       "d1": 30,
       "d2": 13,
-      "total": 1310,
-      "d0_external": 1084,
+      "total": 1320,
+      "d0_external": 1094,
       "d1_external": 27,
       "d2_external": 9,
       "discussion_d1_external": 0
@@ -3541,7 +3541,9 @@
           "cann/hixl",
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
-          "cann/metadef"
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -9677,6 +9679,28 @@
         "developer_source": "internal"
       },
       {
+        "user_name": "Sinker1",
+        "nick_name": "Sinker1",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T05:49:53.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "Sokava",
         "nick_name": "Sokava",
         "level": "d0",
@@ -10004,6 +10028,26 @@
         "original_repo_count": null,
         "total_contributions": null,
         "starred_repos": [],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "TaLazareva",
+        "nick_name": "Tatiana",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T06:57:41.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 2,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/metadef",
+          "cann/triton-inference-server-ge-backend"
+        ],
         "developer_source": "external"
       },
       {
@@ -11655,6 +11699,20 @@
         "developer_source": "external"
       },
       {
+        "user_name": "ZhouTangjun",
+        "nick_name": "ZhouTangjun",
+        "level": "d0",
+        "sources": [
+          "fork"
+        ],
+        "star_time": "",
+        "fans_count": null,
+        "original_repo_count": null,
+        "total_contributions": null,
+        "starred_repos": [],
+        "developer_source": "external"
+      },
+      {
         "user_name": "Zql99",
         "nick_name": "zhangqianlong",
         "level": "d2",
@@ -11941,6 +11999,28 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "aaakkkjjjkkk",
+        "nick_name": "aaakkkjjjkkk",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T13:37:20.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -12443,6 +12523,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "arbutinn",
+        "nick_name": "arbutinn",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T04:47:40.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "archibald0519",
         "nick_name": "狒狒AI",
         "level": "d2",
@@ -12804,6 +12906,28 @@
           "star"
         ],
         "star_time": "2026-10-20T13:06:06.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "baiyifu_",
+        "nick_name": "baiyifu_",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T10:05:01.000+00:00",
         "fans_count": 0,
         "original_repo_count": 0,
         "total_contributions": 0,
@@ -20868,6 +20992,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "gcw_cdNRncgu",
+        "nick_name": "leo shan",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T08:49:46.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 12,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "gcw_dDiN71iL",
         "nick_name": "gcw_dDiN71iL",
         "level": "d0",
@@ -21376,6 +21522,28 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "gcw_iQZ6qi2n",
+        "nick_name": "Jinkey Wang",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T15:50:56.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 11,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -22981,10 +23149,12 @@
       },
       {
         "user_name": "glossylin",
-        "nick_name": "glossylin",
+        "nick_name": "后端日常",
         "level": "d1",
         "sources": [
-          "issue"
+          "fork",
+          "issue",
+          "pr"
         ],
         "star_time": "",
         "fans_count": null,
@@ -26446,6 +26616,20 @@
         "level": "d1",
         "sources": [
           "issue"
+        ],
+        "star_time": "",
+        "fans_count": null,
+        "original_repo_count": null,
+        "total_contributions": null,
+        "starred_repos": [],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "keecin",
+        "nick_name": "alkasa",
+        "level": "d0",
+        "sources": [
+          "fork"
         ],
         "star_time": "",
         "fans_count": null,
@@ -31454,7 +31638,9 @@
         "nick_name": "nevermore",
         "level": "d1",
         "sources": [
-          "issue"
+          "fork",
+          "issue",
+          "pr"
         ],
         "star_time": "",
         "fans_count": 1,
@@ -32404,6 +32590,7 @@
         "sources": [
           "star",
           "fork",
+          "issue",
           "pr",
           "merged_pr"
         ],
@@ -34377,6 +34564,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "qunzhongjia",
+        "nick_name": "qunzhongjia",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T06:04:39.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 69,
+        "total_contributions": 2560,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "qushiyi",
         "nick_name": "qushiyi",
         "level": "d0",
@@ -34482,10 +34691,12 @@
       },
       {
         "user_name": "radiantlong1996",
-        "nick_name": "radiantlong1996",
+        "nick_name": "缠缠绵绵",
         "level": "d1",
         "sources": [
-          "issue"
+          "fork",
+          "issue",
+          "pr"
         ],
         "star_time": "",
         "fans_count": null,
@@ -36652,6 +36863,21 @@
         "developer_source": "external"
       },
       {
+        "user_name": "sunwenxuan",
+        "nick_name": "SunWX",
+        "level": "d1",
+        "sources": [
+          "fork",
+          "pr"
+        ],
+        "star_time": "",
+        "fans_count": null,
+        "original_repo_count": null,
+        "total_contributions": null,
+        "starred_repos": [],
+        "developer_source": "external"
+      },
+      {
         "user_name": "supmcdull",
         "nick_name": "supmcdull",
         "level": "d0",
@@ -38267,6 +38493,21 @@
         "developer_source": "external"
       },
       {
+        "user_name": "wangluyao17",
+        "nick_name": "王璐瑶",
+        "level": "d1",
+        "sources": [
+          "fork",
+          "pr"
+        ],
+        "star_time": "",
+        "fans_count": null,
+        "original_repo_count": null,
+        "total_contributions": null,
+        "starred_repos": [],
+        "developer_source": "internal"
+      },
+      {
         "user_name": "wangning_99",
         "nick_name": "wangning_99",
         "level": "d0",
@@ -38765,6 +39006,25 @@
           "cann/metadef",
           "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "weijiapan",
+        "nick_name": "weijiapan",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T16:22:27.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 4,
+        "total_contributions": 4363,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu"
         ],
         "developer_source": "external"
       },
@@ -45232,7 +45492,8 @@
         "starred_repos": [
           "cann/ge",
           "cann/hixl",
-          "cann/graph-autofusion"
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu"
         ],
         "developer_source": "external"
       },
@@ -46144,7 +46405,8 @@
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
           "cann/metadef",
-          "cann/tensorflow"
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -50177,7 +50439,9 @@
           "cann/hixl",
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
-          "cann/metadef"
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -55765,6 +56029,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "Sinker1",
+        "nick_name": "Sinker1",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T05:49:39.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "SiriusCi",
         "nick_name": "Polaris",
         "level": "d1",
@@ -56166,6 +56452,26 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "TaLazareva",
+        "nick_name": "Tatiana",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T06:57:24.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 2,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/metadef",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -58014,6 +58320,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "aaakkkjjjkkk",
+        "nick_name": "aaakkkjjjkkk",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T13:36:37.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "ab111_657",
         "nick_name": "ab111_657",
         "level": "d0",
@@ -58503,6 +58831,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "arbutinn",
+        "nick_name": "arbutinn",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T04:47:26.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "asafox",
         "nick_name": "asafox",
         "level": "d0",
@@ -58737,6 +59087,28 @@
           "star"
         ],
         "star_time": "2026-10-20T13:05:44.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "baiyifu_",
+        "nick_name": "baiyifu_",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T10:04:50.000+00:00",
         "fans_count": 0,
         "original_repo_count": 0,
         "total_contributions": 0,
@@ -65824,7 +66196,7 @@
       },
       {
         "user_name": "gcw_cdNRncgu",
-        "nick_name": "gcw_cdNRncgu",
+        "nick_name": "leo shan",
         "level": "d0",
         "sources": [
           "star"
@@ -65834,11 +66206,13 @@
         "original_repo_count": 0,
         "total_contributions": 12,
         "starred_repos": [
+          "cann/ge",
           "cann/hixl",
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
           "cann/metadef",
-          "cann/tensorflow"
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -66309,6 +66683,28 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "gcw_iQZ6qi2n",
+        "nick_name": "Jinkey Wang",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T15:50:57.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 11,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -77228,7 +77624,8 @@
         "original_repo_count": 0,
         "total_contributions": 0,
         "starred_repos": [
-          "cann/hixl"
+          "cann/hixl",
+          "cann/torchtitan-npu"
         ],
         "developer_source": "external"
       },
@@ -77825,14 +78222,23 @@
         "nick_name": "qunzhongjia",
         "level": "d1",
         "sources": [
+          "star",
           "fork",
           "pr"
         ],
-        "star_time": "",
-        "fans_count": null,
-        "original_repo_count": null,
-        "total_contributions": null,
-        "starred_repos": [],
+        "star_time": "2026-11-28T06:05:00.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 69,
+        "total_contributions": 2560,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
         "developer_source": "external"
       },
       {
@@ -81403,6 +81809,25 @@
           "cann/metadef",
           "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "weijiapan",
+        "nick_name": "weijiapan",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T16:22:42.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 4,
+        "total_contributions": 4363,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu"
         ],
         "developer_source": "external"
       },
@@ -87233,7 +87658,8 @@
         "starred_repos": [
           "cann/ge",
           "cann/hixl",
-          "cann/graph-autofusion"
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu"
         ],
         "developer_source": "external"
       },
@@ -87964,7 +88390,8 @@
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
           "cann/metadef",
-          "cann/tensorflow"
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -91791,7 +92218,9 @@
           "cann/hixl",
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
-          "cann/metadef"
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -97164,6 +97593,28 @@
         "developer_source": "internal"
       },
       {
+        "user_name": "Sinker1",
+        "nick_name": "Sinker1",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T05:49:54.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "Skywalker63",
         "nick_name": "Skywalker",
         "level": "d0",
@@ -97519,6 +97970,26 @@
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
           "Ascend/torchair"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "TaLazareva",
+        "nick_name": "Tatiana",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T06:57:37.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 2,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/metadef",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -98989,6 +99460,20 @@
         "developer_source": "external"
       },
       {
+        "user_name": "ZhouTangjun",
+        "nick_name": "ZhouTangjun",
+        "level": "d0",
+        "sources": [
+          "fork"
+        ],
+        "star_time": "",
+        "fans_count": null,
+        "original_repo_count": null,
+        "total_contributions": null,
+        "starred_repos": [],
+        "developer_source": "external"
+      },
+      {
         "user_name": "Zj123452026",
         "nick_name": "小Z",
         "level": "d0",
@@ -99264,6 +99749,28 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "aaakkkjjjkkk",
+        "nick_name": "aaakkkjjjkkk",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T13:36:42.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -99696,6 +100203,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "arbutinn",
+        "nick_name": "arbutinn",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T04:47:42.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "asafox",
         "nick_name": "asafox",
         "level": "d0",
@@ -99902,6 +100431,28 @@
         "total_contributions": 0,
         "starred_repos": [
           "cann/graph-autofusion"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "baiyifu_",
+        "nick_name": "baiyifu_",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T10:05:29.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -106596,7 +107147,7 @@
       },
       {
         "user_name": "gcw_cdNRncgu",
-        "nick_name": "gcw_cdNRncgu",
+        "nick_name": "leo shan",
         "level": "d0",
         "sources": [
           "star"
@@ -106606,11 +107157,13 @@
         "original_repo_count": 0,
         "total_contributions": 12,
         "starred_repos": [
+          "cann/ge",
           "cann/hixl",
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
           "cann/metadef",
-          "cann/tensorflow"
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -107064,6 +107617,28 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "gcw_iQZ6qi2n",
+        "nick_name": "Jinkey Wang",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T15:50:31.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 11,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -117332,14 +117907,23 @@
         "nick_name": "qunzhongjia",
         "level": "d1",
         "sources": [
+          "star",
           "fork",
           "pr"
         ],
-        "star_time": "",
-        "fans_count": null,
-        "original_repo_count": null,
-        "total_contributions": null,
-        "starred_repos": [],
+        "star_time": "2026-11-28T06:04:56.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 69,
+        "total_contributions": 2560,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
         "developer_source": "external"
       },
       {
@@ -120652,6 +121236,25 @@
         "developer_source": "external"
       },
       {
+        "user_name": "weijiapan",
+        "nick_name": "weijiapan",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T16:23:25.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 4,
+        "total_contributions": 4363,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "weijie11",
         "nick_name": "洪炜杰",
         "level": "d0",
@@ -123240,6 +123843,22 @@
         "developer_source": "internal"
       },
       {
+        "user_name": "xivitwo",
+        "nick_name": "XIVI1729676",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T20:30:16.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 2,
+        "total_contributions": 54,
+        "starred_repos": [
+          "cann/graph-autofusion"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "xiviyang",
         "nick_name": "XIVI1508127",
         "level": "d0",
@@ -123588,11 +124207,12 @@
       {
         "user_name": "xun_zhuge",
         "nick_name": "zhugexun_sjtu",
-        "level": "d1",
+        "level": "d2",
         "sources": [
           "star",
           "fork",
-          "pr"
+          "pr",
+          "merged_pr"
         ],
         "star_time": "2025-10-31T07:42:55.000+00:00",
         "fans_count": 0,
@@ -123918,6 +124538,22 @@
         "fans_count": 0,
         "original_repo_count": 0,
         "total_contributions": 326,
+        "starred_repos": [
+          "cann/graph-autofusion"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "yangxivi",
+        "nick_name": "XIVI1722313",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T18:30:16.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 2,
+        "total_contributions": 59,
         "starred_repos": [
           "cann/graph-autofusion"
         ],
@@ -126001,7 +126637,8 @@
         "starred_repos": [
           "cann/ge",
           "cann/hixl",
-          "cann/graph-autofusion"
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu"
         ],
         "developer_source": "external"
       },
@@ -126650,7 +127287,8 @@
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
           "cann/metadef",
-          "cann/tensorflow"
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -130567,7 +131205,9 @@
           "cann/hixl",
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
-          "cann/metadef"
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -134706,7 +135346,7 @@
           "pr",
           "merged_pr"
         ],
-        "star_time": "2026-11-10T01:35:10.000+00:00",
+        "star_time": "2026-11-28T02:59:38.000+00:00",
         "fans_count": 0,
         "original_repo_count": 1,
         "total_contributions": 168,
@@ -135831,6 +136471,28 @@
         "original_repo_count": null,
         "total_contributions": null,
         "starred_repos": [],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "Sinker1",
+        "nick_name": "Sinker1",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T05:49:37.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
         "developer_source": "external"
       },
       {
@@ -137574,6 +138236,20 @@
         "developer_source": "external"
       },
       {
+        "user_name": "ZhouTangjun",
+        "nick_name": "ZhouTangjun",
+        "level": "d0",
+        "sources": [
+          "fork"
+        ],
+        "star_time": "",
+        "fans_count": null,
+        "original_repo_count": null,
+        "total_contributions": null,
+        "starred_repos": [],
+        "developer_source": "external"
+      },
+      {
         "user_name": "Zoe-chen",
         "nick_name": "a某人",
         "level": "d0",
@@ -137896,6 +138572,28 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "aaakkkjjjkkk",
+        "nick_name": "aaakkkjjjkkk",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T13:37:43.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -138297,6 +138995,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "arbutinn",
+        "nick_name": "arbutinn",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T04:47:21.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "archerne1",
         "nick_name": "飞翔的胖虎",
         "level": "d2",
@@ -138539,6 +139259,28 @@
           "star"
         ],
         "star_time": "2026-10-20T13:06:00.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "baiyifu_",
+        "nick_name": "baiyifu_",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T10:04:53.000+00:00",
         "fans_count": 0,
         "original_repo_count": 0,
         "total_contributions": 0,
@@ -144611,7 +145353,7 @@
       },
       {
         "user_name": "gcw_cdNRncgu",
-        "nick_name": "gcw_cdNRncgu",
+        "nick_name": "leo shan",
         "level": "d0",
         "sources": [
           "star"
@@ -144621,11 +145363,13 @@
         "original_repo_count": 0,
         "total_contributions": 12,
         "starred_repos": [
+          "cann/ge",
           "cann/hixl",
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
           "cann/metadef",
-          "cann/tensorflow"
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -145143,6 +145887,28 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "gcw_iQZ6qi2n",
+        "nick_name": "Jinkey Wang",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T15:50:47.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 11,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -147638,7 +148404,7 @@
       },
       {
         "user_name": "horizon_C",
-        "nick_name": "horizon_C",
+        "nick_name": "horizon_CWJ",
         "level": "d0",
         "sources": [
           "fork"
@@ -152680,12 +153446,13 @@
         "sources": [
           "star"
         ],
-        "star_time": "2026-11-16T17:39:22.000+00:00",
+        "star_time": "2026-11-28T18:09:18.000+00:00",
         "fans_count": 0,
         "original_repo_count": 0,
         "total_contributions": 1,
         "starred_repos": [
-          "cann/torchtitan-npu"
+          "cann/torchtitan-npu",
+          "Ascend/torchair"
         ],
         "developer_source": "external"
       },
@@ -153549,6 +154316,23 @@
         "developer_source": "external"
       },
       {
+        "user_name": "qq_52452836",
+        "nick_name": "cx330",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T06:50:33.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/hixl",
+          "cann/torchtitan-npu"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "qq_52519330",
         "nick_name": "A_Akira_K",
         "level": "d0",
@@ -154122,14 +154906,24 @@
         "nick_name": "qunzhongjia",
         "level": "d1",
         "sources": [
+          "star",
           "fork",
+          "issue",
           "pr"
         ],
-        "star_time": "",
-        "fans_count": null,
-        "original_repo_count": null,
-        "total_contributions": null,
-        "starred_repos": [],
+        "star_time": "2026-11-28T06:04:30.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 69,
+        "total_contributions": 2560,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
         "developer_source": "external"
       },
       {
@@ -157093,6 +157887,25 @@
         "developer_source": "external"
       },
       {
+        "user_name": "weijiapan",
+        "nick_name": "weijiapan",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T16:23:34.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 4,
+        "total_contributions": 4363,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "weijie11",
         "nick_name": "洪炜杰",
         "level": "d2",
@@ -158186,7 +158999,8 @@
         "nick_name": "weizhaoyang",
         "level": "d0",
         "sources": [
-          "star"
+          "star",
+          "fork"
         ],
         "star_time": "2026-09-24T02:08:53.000+00:00",
         "fans_count": 0,
@@ -161674,6 +162488,25 @@
         "developer_source": "external"
       },
       {
+        "user_name": "zhaomaomao12138",
+        "nick_name": "ENekoORG",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T15:29:12.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "zhaotiensn",
         "nick_name": "ztn",
         "level": "d0",
@@ -162199,7 +163032,8 @@
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
           "cann/metadef",
-          "cann/tensorflow"
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -165837,7 +166671,9 @@
           "cann/hixl",
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
-          "cann/metadef"
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -170522,6 +171358,28 @@
         "developer_source": "internal"
       },
       {
+        "user_name": "Sinker1",
+        "nick_name": "Sinker1",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T11:39:16.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "Sokava",
         "nick_name": "Sokava",
         "level": "d0",
@@ -170819,6 +171677,26 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "TaLazareva",
+        "nick_name": "Tatiana",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T06:57:40.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 2,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/metadef",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -172173,6 +173051,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "aaakkkjjjkkk",
+        "nick_name": "aaakkkjjjkkk",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T13:37:37.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "ab111_657",
         "nick_name": "ab111_657",
         "level": "d0",
@@ -172500,6 +173400,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "arbutinn",
+        "nick_name": "arbutinn",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T04:47:22.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "asafox",
         "nick_name": "asafox",
         "level": "d0",
@@ -172678,6 +173600,28 @@
           "star"
         ],
         "star_time": "2026-10-20T13:06:22.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "baiyifu_",
+        "nick_name": "baiyifu_",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T10:05:41.000+00:00",
         "fans_count": 0,
         "original_repo_count": 0,
         "total_contributions": 0,
@@ -178516,7 +179460,7 @@
       },
       {
         "user_name": "gcw_cdNRncgu",
-        "nick_name": "gcw_cdNRncgu",
+        "nick_name": "leo shan",
         "level": "d0",
         "sources": [
           "star"
@@ -178526,11 +179470,13 @@
         "original_repo_count": 0,
         "total_contributions": 12,
         "starred_repos": [
+          "cann/ge",
           "cann/hixl",
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
           "cann/metadef",
-          "cann/tensorflow"
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -178917,6 +179863,28 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "gcw_iQZ6qi2n",
+        "nick_name": "Jinkey Wang",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T15:51:18.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 11,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -188028,14 +188996,23 @@
         "nick_name": "qunzhongjia",
         "level": "d1",
         "sources": [
+          "star",
           "fork",
           "pr"
         ],
-        "star_time": "",
-        "fans_count": null,
-        "original_repo_count": null,
-        "total_contributions": null,
-        "starred_repos": [],
+        "star_time": "2026-11-28T06:04:40.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 69,
+        "total_contributions": 2560,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
         "developer_source": "external"
       },
       {
@@ -192417,9 +193394,11 @@
       {
         "user_name": "wuzheng-hw",
         "nick_name": "wuzheng",
-        "level": "d0",
+        "level": "d1",
         "sources": [
-          "star"
+          "star",
+          "fork",
+          "pr"
         ],
         "star_time": "2025-12-26T07:15:18.000+00:00",
         "fans_count": 0,
@@ -195837,7 +196816,8 @@
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
           "cann/metadef",
-          "cann/tensorflow"
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -199034,6 +200014,28 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "BXTS",
+        "nick_name": "BingXuanTieShen",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T02:11:38.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 5,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -202961,6 +203963,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "Sinker1",
+        "nick_name": "Sinker1",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T11:39:48.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "Sokava",
         "nick_name": "Sokava",
         "level": "d0",
@@ -204321,6 +205345,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "aaakkkjjjkkk",
+        "nick_name": "aaakkkjjjkkk",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T13:36:37.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "ab111_657",
         "nick_name": "ab111_657",
         "level": "d0",
@@ -204632,6 +205678,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "arbutinn",
+        "nick_name": "arbutinn",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T04:47:26.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "asafox",
         "nick_name": "asafox",
         "level": "d0",
@@ -204807,6 +205875,28 @@
           "star"
         ],
         "star_time": "2026-10-20T13:06:24.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "baiyifu_",
+        "nick_name": "baiyifu_",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T10:05:21.000+00:00",
         "fans_count": 0,
         "original_repo_count": 0,
         "total_contributions": 0,
@@ -209672,7 +210762,7 @@
       },
       {
         "user_name": "gcw_cdNRncgu",
-        "nick_name": "gcw_cdNRncgu",
+        "nick_name": "leo shan",
         "level": "d0",
         "sources": [
           "star"
@@ -209682,11 +210772,13 @@
         "original_repo_count": 0,
         "total_contributions": 12,
         "starred_repos": [
+          "cann/ge",
           "cann/hixl",
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
           "cann/metadef",
-          "cann/tensorflow"
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -210073,6 +211165,28 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "gcw_iQZ6qi2n",
+        "nick_name": "Jinkey Wang",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T15:51:15.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 11,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -216607,14 +217721,23 @@
         "nick_name": "qunzhongjia",
         "level": "d1",
         "sources": [
+          "star",
           "fork",
           "pr"
         ],
-        "star_time": "",
-        "fans_count": null,
-        "original_repo_count": null,
-        "total_contributions": null,
-        "starred_repos": [],
+        "star_time": "2026-11-28T06:04:11.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 69,
+        "total_contributions": 2560,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
         "developer_source": "external"
       },
       {
@@ -221646,7 +222769,8 @@
           "cann/graph-autofusion",
           "cann/torchtitan-npu",
           "cann/metadef",
-          "cann/tensorflow"
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
       },
@@ -231675,6 +232799,20 @@
         "developer_source": "internal"
       },
       {
+        "user_name": "ZhouTangjun",
+        "nick_name": "ZhouTangjun",
+        "level": "d0",
+        "sources": [
+          "fork"
+        ],
+        "star_time": "",
+        "fans_count": null,
+        "original_repo_count": null,
+        "total_contributions": null,
+        "starred_repos": [],
+        "developer_source": "external"
+      },
+      {
         "user_name": "Zhy1208",
         "nick_name": "张君",
         "level": "d0",
@@ -238498,6 +239636,20 @@
           "Ascend/torchair",
           "cann/triton-inference-server-ge-backend"
         ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "gcw_MuQ7yuZQ",
+        "nick_name": "gcw_MuQ7yuZQ",
+        "level": "d1",
+        "sources": [
+          "issue"
+        ],
+        "star_time": "",
+        "fans_count": null,
+        "original_repo_count": null,
+        "total_contributions": null,
+        "starred_repos": [],
         "developer_source": "external"
       },
       {
@@ -250461,6 +251613,23 @@
         "developer_source": "internal"
       },
       {
+        "user_name": "peterwin",
+        "nick_name": "peter",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T18:24:59.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 1,
+        "starred_repos": [
+          "cann/torchtitan-npu",
+          "Ascend/torchair"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "phlbct",
         "nick_name": "phlbct",
         "level": "d0",
@@ -260337,6 +261506,7 @@
         "sources": [
           "star",
           "fork",
+          "issue",
           "pr",
           "merged_pr"
         ],
@@ -266759,6 +267929,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "BXTS",
+        "nick_name": "BingXuanTieShen",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T02:12:04.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 5,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "Bao_F_www",
         "nick_name": "Bao_F_www",
         "level": "d0",
@@ -270938,6 +272130,28 @@
         "developer_source": "internal"
       },
       {
+        "user_name": "Sinker1",
+        "nick_name": "Sinker1",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T11:39:54.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "Sokava",
         "nick_name": "Sokava",
         "level": "d0",
@@ -271221,6 +272435,26 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "TaLazareva",
+        "nick_name": "Tatiana",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T06:57:38.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 2,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/metadef",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -272304,6 +273538,20 @@
         "developer_source": "external"
       },
       {
+        "user_name": "ZhouTangjun",
+        "nick_name": "ZhouTangjun",
+        "level": "d0",
+        "sources": [
+          "fork"
+        ],
+        "star_time": "",
+        "fans_count": null,
+        "original_repo_count": null,
+        "total_contributions": null,
+        "starred_repos": [],
+        "developer_source": "external"
+      },
+      {
         "user_name": "Ztt49313",
         "nick_name": "Ztt49313",
         "level": "d0",
@@ -272527,6 +273775,28 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "aaakkkjjjkkk",
+        "nick_name": "aaakkkjjjkkk",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T13:37:49.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -272819,6 +274089,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "arbutinn",
+        "nick_name": "arbutinn",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T04:47:33.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "asafox",
         "nick_name": "asafox",
         "level": "d0",
@@ -272961,6 +274253,28 @@
           "star"
         ],
         "star_time": "2026-10-20T13:05:43.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "baiyifu_",
+        "nick_name": "baiyifu_",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T10:04:58.000+00:00",
         "fans_count": 0,
         "original_repo_count": 0,
         "total_contributions": 0,
@@ -278119,6 +279433,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "gcw_cdNRncgu",
+        "nick_name": "leo shan",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T08:48:23.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 12,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "gcw_dUS6VNyT",
         "nick_name": "gcw_dUS6VNyT",
         "level": "d0",
@@ -278501,6 +279837,28 @@
           "cann/metadef",
           "cann/tensorflow",
           "Ascend/torchair",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
+        "user_name": "gcw_iQZ6qi2n",
+        "nick_name": "Jinkey Wang",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T15:51:27.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 11,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
           "cann/triton-inference-server-ge-backend"
         ],
         "developer_source": "external"
@@ -286174,14 +287532,24 @@
         "nick_name": "qunzhongjia",
         "level": "d1",
         "sources": [
+          "star",
           "fork",
+          "issue",
           "pr"
         ],
-        "star_time": "",
-        "fans_count": null,
-        "original_repo_count": null,
-        "total_contributions": null,
-        "starred_repos": [],
+        "star_time": "2026-11-28T06:04:47.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 69,
+        "total_contributions": 2560,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
         "developer_source": "external"
       },
       {
@@ -292143,6 +293511,28 @@
         "developer_source": "external"
       },
       {
+        "user_name": "znbju1",
+        "nick_name": "znbju1",
+        "level": "d0",
+        "sources": [
+          "star"
+        ],
+        "star_time": "2026-11-28T04:46:01.000+00:00",
+        "fans_count": 0,
+        "original_repo_count": 0,
+        "total_contributions": 0,
+        "starred_repos": [
+          "cann/ge",
+          "cann/hixl",
+          "cann/graph-autofusion",
+          "cann/torchtitan-npu",
+          "cann/metadef",
+          "cann/tensorflow",
+          "cann/triton-inference-server-ge-backend"
+        ],
+        "developer_source": "external"
+      },
+      {
         "user_name": "znmax",
         "nick_name": "znmax",
         "level": "d0",
@@ -292636,8 +294026,8 @@
     {
       "month": "2025-10",
       "d0": 162,
-      "d1": 19,
-      "d2": 50,
+      "d1": 18,
+      "d2": 51,
       "new_stars": 231,
       "cumulative": 231
     },
@@ -292651,8 +294041,8 @@
     },
     {
       "month": "2025-12",
-      "d0": 966,
-      "d1": 54,
+      "d0": 965,
+      "d1": 55,
       "d2": 164,
       "new_stars": 1184,
       "cumulative": 1719
@@ -292739,11 +294129,11 @@
     },
     {
       "month": "2026-11",
-      "d0": 4866,
-      "d1": 5,
+      "d0": 4921,
+      "d1": 11,
       "d2": 13,
-      "new_stars": 4884,
-      "cumulative": 12291
+      "new_stars": 4945,
+      "cumulative": 12352
     }
   ],
   "discussion_commenter_assignment": {

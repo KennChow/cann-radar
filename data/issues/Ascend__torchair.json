@@ -1,17 +1,197 @@
 [
   {
-    "iid": "1046",
+    "iid": "1055",
     "state": "opened",
-    "created_at": "2026-11-27",
+    "created_at": "2026-11-28",
     "closed_at": "",
-    "author": "liu-yizhou",
-    "author_id": "6965fb90ffefd0647d8fecc9",
-    "title": "加载图后端会覆盖应用的 SIGINT 和 SIGTERM 处理函数",
+    "author": "ling-DT",
+    "author_id": "6822c1d1096b0e7b44aa5974",
+    "title": "Inductor 高维 Matmul 物化 batch 广播导致额外拷贝和融合中断",
     "labels": [],
+    "issue_type": "Bug-Report",
+    "issue_state": "TODO",
+    "assignees": [
+      "ling-DT"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1055",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1054",
+    "state": "opened",
+    "created_at": "2026-11-28",
+    "closed_at": "",
+    "author": "chenweiheng",
+    "author_id": "69002a852ca35d2a0db4ec72",
+    "title": "[Bug]:网络优化专项",
+    "labels": [
+      "bug"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "TODO",
+    "assignees": [
+      "chenweiheng"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1054",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1053",
+    "state": "opened",
+    "created_at": "2026-11-28",
+    "closed_at": "",
+    "author": "taoying_1996",
+    "author_id": "69f1c283d3cba75f6ee76e1c",
+    "title": "[Feature]: inductorAF 融合 Kernel 支持输入/输出数据采集与离线回放",
+    "labels": [
+      "feature"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "TODO",
+    "assignees": [
+      "taoying_1996"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1053",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1052",
+    "state": "closed",
+    "created_at": "2026-11-28",
+    "closed_at": "2026-11-28",
+    "author": "ling-DT",
+    "author_id": "6822c1d1096b0e7b44aa5974",
+    "title": "[Feature] 补充 GMM 并列 ReLU 和重复激活折叠",
+    "labels": [
+      "feature",
+      "resolved"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "DONE",
+    "assignees": [
+      "ling-DT"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1052",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1051",
+    "state": "closed",
+    "created_at": "2026-11-28",
+    "closed_at": "2026-11-28",
+    "author": "yefeicoding",
+    "author_id": "68cd255bb557cf32e435d73c",
+    "title": "[Bug]: foreach_pow ScalarAndTensor 整数标量在静态图被推断为 INT32，触发 EZ3002",
+    "labels": [
+      "bug",
+      "resolved"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "DONE",
+    "assignees": [
+      "yefeicoding"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1051",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1050",
+    "state": "opened",
+    "created_at": "2026-11-28",
+    "closed_at": "",
+    "author": "gcw_MuQ7yuZQ",
+    "author_id": "6acdd9a2fc902f2176bc7c27",
+    "title": "[Bug]: GE converter fails to trace Conv1d whose stride/padding are numpy.int64 scalars — GuardOnDataDependentSymNode(u0 < 0) during AOT metadata collection",
+    "labels": [
+      "bug"
+    ],
     "issue_type": "Bug-Report",
     "issue_state": "TODO",
     "assignees": [],
     "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1050",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1049",
+    "state": "opened",
+    "created_at": "2026-11-28",
+    "closed_at": "",
+    "author": "tianjiaxin_",
+    "author_id": "69706d5873783a7768393307",
+    "title": "[Feature]: lowering支持var算子",
+    "labels": [
+      "feature"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "TODO",
+    "assignees": [
+      "tianjiaxin_"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1049",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1048",
+    "state": "closed",
+    "created_at": "2026-11-28",
+    "closed_at": "2026-11-28",
+    "author": "rich9527",
+    "author_id": "68b6a3f852d11012db783410",
+    "title": "[Bug]: npugraph_ex 动态 shape 符号表达式包含 PythonMod 等 SymPy 函数时触发 NameError",
+    "labels": [
+      "bug",
+      "resolved"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "DONE",
+    "assignees": [
+      "rich9527"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1048",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1047",
+    "state": "closed",
+    "created_at": "2026-11-28",
+    "closed_at": "2026-11-28",
+    "author": "yurongkun",
+    "author_id": "68da2328c9e33e3d8f425e06",
+    "title": "[Doc]: 移除 README 自动多流描述并删除无效配置项",
+    "labels": [
+      "document",
+      "resolved"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "DONE",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1047",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1046",
+    "state": "closed",
+    "created_at": "2026-11-27",
+    "closed_at": "2026-11-28",
+    "author": "liu-yizhou",
+    "author_id": "6965fb90ffefd0647d8fecc9",
+    "title": "加载图后端会覆盖应用的 SIGINT 和 SIGTERM 处理函数",
+    "labels": [
+      "resolved"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "DONE",
+    "assignees": [],
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/Ascend/torchair/issues/1046",
     "working_days_open": 1
   },
@@ -55,17 +235,18 @@
   },
   {
     "iid": "1043",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-27",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "cpy_123456",
     "author_id": "670a36a75010ca4fc3a7bfbe",
     "title": "[Bug]: 兼容moe_init_routing_v2 active_expert_range为可选属性",
     "labels": [
-      "bug"
+      "bug",
+      "resolved"
     ],
     "issue_type": "Bug-Report",
-    "issue_state": "TODO",
+    "issue_state": "DONE",
     "assignees": [
       "cpy_123456"
     ],
@@ -457,17 +638,18 @@
   },
   {
     "iid": "1023",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-23",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "ZhouChuping",
     "author_id": "68ca6210f1b86600ff865cd1",
     "title": "[bug] npu_moe_gating_top_k_softmax_v2 converter误调V1算子，torchair smoke直接失败",
     "labels": [
+      "resolved",
       "bug"
     ],
     "issue_type": "Bug-Report",
-    "issue_state": "TODO",
+    "issue_state": "DONE",
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/Ascend/torchair/issues/1023",

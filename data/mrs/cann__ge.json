@@ -1,15 +1,194 @@
 [
   {
-    "iid": 6384,
+    "iid": 6413,
     "state": "opened",
     "draft": false,
-    "title": "fix: 修复LayerNorm自动融合数值精度",
+    "title": "fix(examples): check aclrtMalloc and aclrtMemcpy in compilable_add_custom",
     "created_at": "2026-11-28",
     "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
-    "author": "xiebangrui2025",
-    "web_url": "https://gitcode.com/cann/ge/merge_requests/6384",
+    "author": "liangjinxuan-2026",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6413",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "953"
+    ]
+  },
+  {
+    "iid": 6412,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(examples): check aclrtMalloc return value in eager_attached_stream_add",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6412",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "952"
+    ]
+  },
+  {
+    "iid": 6411,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(examples): check aclrtMalloc return value in args_refresh_add_custom",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6411",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "951"
+    ]
+  },
+  {
+    "iid": 6410,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(examples): check aclrtMalloc return value in annotated_args_refresh_add_custom",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6410",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "950"
+    ]
+  },
+  {
+    "iid": 6409,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(dflow): use os.makedirs(exist_ok=True) in func_ws_creator.py",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6409",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "949"
+    ]
+  },
+  {
+    "iid": 6408,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(opcompiler): use new (std::nothrow) in te_cache_space_manager.cc",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6408",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "948"
+    ]
+  },
+  {
+    "iid": 6407,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 按日志评测报告（20261030）整改 ge 仓日志规范问题",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Chang-an-HW",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6407",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6406,
+    "state": "opened",
+    "draft": false,
+    "title": "CANN开发者共建计划-ge superkernel_args_format_utils.cc 误将函数名当作首参传给单格式串宏 FE_LOGD",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "radiantlong1996",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6406",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "785"
+    ]
+  },
+  {
+    "iid": 6405,
+    "state": "opened",
+    "draft": false,
+    "title": "CANN开发者共建计划-ge 修复 TbeOpStoreAdapter 探测算子库安装接口指针为空时误返 true",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "glossylin",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6405",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "829"
+    ]
+  },
+  {
+    "iid": 6404,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 离线RT2场景Variable与FileConstant共存时FileConstantKernel执行失败",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wuzheng-hw",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6404",
     "labels": [
       "cann-cla/yes"
     ],
@@ -17,19 +196,409 @@
     "e2e_issues": []
   },
   {
-    "iid": 6383,
+    "iid": 6403,
     "state": "opened",
+    "draft": false,
+    "title": "【PR】:  sync develop to master 20261128",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "zhukkk",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6403",
+    "labels": [
+      "cann-cla/yes",
+      "stat/needs-squash"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6402,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】: 简要描述 日志修改。",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wangluyao17",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6402",
+    "labels": [
+      "ci-pipeline-passed",
+      "cann-cla/yes",
+      "enhancement"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6401,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 修复外置权重索引提交顺序和文件权限（9.3.0）",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Chang-an-HW",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6401",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6400,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 日志问题修复",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liyanrong_9",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6400",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6399,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】: 简要描述",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "sunwenxuan",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6399",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "enhancement"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6398,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(llm): 修复 llm_datadist v1 及 Python 封装层多处用户可触发安全漏洞",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "youyx",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6398",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6397,
+    "state": "merged",
+    "draft": false,
+    "title": "fix: 用户旅程问题 ATC 对 opset 超限的报错信息优化",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
+    "closed_at": "",
+    "author": "penghongwei",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6397",
+    "labels": [
+      "approved",
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "lgtm",
+      "enhancement"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "947"
+    ]
+  },
+  {
+    "iid": 6396,
+    "state": "merged",
+    "draft": false,
+    "title": "【PR】: 修改资料中错误的标点",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
+    "closed_at": "",
+    "author": "sophia1213",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6396",
+    "labels": [
+      "approved",
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "lgtm"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6395,
+    "state": "opened",
+    "draft": false,
+    "title": "旧接口 + 无打点",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liyanrong_9",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6395",
+    "labels": [
+      "cann-cla/yes",
+      "enhancement"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6394,
+    "state": "merged",
+    "draft": false,
+    "title": "docs: 适配OM2已放行编译选项的文档约束",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
+    "closed_at": "",
+    "author": "lidaoming1",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6394",
+    "labels": [
+      "approved",
+      "lgtm",
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "BUILD-SUCC"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6393,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】: 简要描述",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Chang-an-HW",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6393",
+    "labels": [
+      "cann-cla/yes",
+      "enhancement"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6392,
+    "state": "opened",
+    "draft": false,
+    "title": "新kernel launch接口",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liyanrong_9",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6392",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6391,
+    "state": "opened",
+    "draft": false,
+    "title": "9.2.0 + launch打点",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liyanrong_9",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6391",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6390,
+    "state": "opened",
+    "draft": false,
+    "title": "9.2.0",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liyanrong_9",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6390",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6389,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: correct RTS Engine log grammar (9.3.0)",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "nevermore_t",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6389",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1"
+    ]
+  },
+  {
+    "iid": 6388,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: correct RTS Engine log grammar (master)",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "nevermore_t",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6388",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6387,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】: 修复单reshape算子没有被lowering",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "luo-lipeng",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6387",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6386,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 修复IsAllAicpuNodes返回值被Status错误码隐式转换为true的问题（9.3.0）(#811)",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "tang-haojie",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6386",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "lgtm",
+      "BUILD-SUCC"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "811"
+    ]
+  },
+  {
+    "iid": 6385,
+    "state": "opened",
+    "draft": false,
+    "title": "docs: 补充OM2场景datadump功能对driver版本要求的资料说明",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "penghongwei",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6385",
+    "labels": [
+      "cann-cla/yes",
+      "enhancement",
+      "ci-pipeline-passed",
+      "BUILD-SUCC"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6384,
+    "state": "merged",
+    "draft": false,
+    "title": "fix: 修复LayerNorm自动融合数值精度",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
+    "closed_at": "",
+    "author": "xiebangrui2025",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6384",
+    "labels": [
+      "lgtm",
+      "approved",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6383,
+    "state": "merged",
     "draft": false,
     "title": "【PR】:  sync develop to master 20261127",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "zhukkk",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6383",
     "labels": [
       "stat/needs-squash",
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "lgtm",
+      "ci-pipeline-passed",
+      "approved"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -160,7 +729,7 @@
     "draft": false,
     "title": "打点日志 + 新kernel launch接口",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "liyanrong_9",
@@ -216,7 +785,7 @@
     "draft": false,
     "title": "fix: 日志整改",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "joyboyzzZ",
@@ -292,19 +861,21 @@
   },
   {
     "iid": 6369,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: 修复IsAllAicpuNodes返回值被Status错误码隐式转换为true的问题(#811)",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "tang-haojie",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6369",
     "labels": [
       "cann-cla/yes",
       "ci-pipeline-passed",
-      "stat/needs-squash"
+      "stat/needs-squash",
+      "lgtm",
+      "approved"
     ],
     "working_days_open": 1,
     "e2e_issues": [
@@ -313,12 +884,12 @@
   },
   {
     "iid": 6368,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: 修复 FP16/BF16 Tensor.numpy 丢失 shape 且 copy=True 不生效(#631)",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "tangjie66",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6368",
@@ -326,6 +897,7 @@
       "ci-pipeline-passed",
       "BUILD-SUCC",
       "lgtm",
+      "approved",
       "stat/needs-squash",
       "cann-cla/yes"
     ],
@@ -381,13 +953,13 @@
   },
   {
     "iid": 6365,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(test): fix memset_s length and check return values in st_hcom_executor.cc",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6365",
     "labels": [
@@ -401,13 +973,13 @@
   },
   {
     "iid": 6364,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(test): check strcpy_s return values in ut_hccl_kernel_info.cc",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6364",
     "labels": [
@@ -421,13 +993,13 @@
   },
   {
     "iid": 6363,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(test): check strcpy_s return values in st_hccl_kernel_info.cc",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6363",
     "labels": [
@@ -441,13 +1013,13 @@
   },
   {
     "iid": 6362,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(test): check memset_s return values in heterogeneous_exchange_service_unittest.cc",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6362",
     "labels": [
@@ -481,13 +1053,13 @@
   },
   {
     "iid": 6360,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(test): check memcpy_s return values in acl_model_unittest.cpp",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6360",
     "labels": [
@@ -501,13 +1073,13 @@
   },
   {
     "iid": 6359,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(test): check memcpy_s return value in configurations_unittest.cc",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6359",
     "labels": [
@@ -521,13 +1093,13 @@
   },
   {
     "iid": 6358,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(test): check memcpy_s return value in cpueng runtime_stub.cpp",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6358",
     "labels": [
@@ -541,13 +1113,13 @@
   },
   {
     "iid": 6357,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(test): check memset_s return value in ascendcl_stub.cc",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6357",
     "labels": [
@@ -561,17 +1133,20 @@
   },
   {
     "iid": 6356,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: 延迟旧HostCPU初始化兼容新toolkit与旧ops包",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "pan-tong",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6356",
     "labels": [
-      "ci-pipeline-passed"
+      "approved",
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "lgtm"
     ],
     "working_days_open": 1,
     "e2e_issues": [
@@ -580,20 +1155,22 @@
   },
   {
     "iid": 6355,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: cherry-pick 日志规范修复及句柄泄漏修复到 9.3.0 分支",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "tangqunzhang",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6355",
     "labels": [
+      "approved",
       "cann-cla/yes",
       "SC-SUCC",
       "BUILD-SUCC",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "lgtm"
     ],
     "working_days_open": 1,
     "e2e_issues": [
@@ -649,12 +1226,13 @@
     "draft": false,
     "title": "fix: 修复外置权重索引提交顺序和文件权限",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "Chang-an-HW",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6352",
     "labels": [
+      "ci-pipeline-passed",
       "cann-cla/yes"
     ],
     "working_days_open": 1,
@@ -666,27 +1244,27 @@
     "draft": false,
     "title": "fix: 修复ge日志中语法错误、缺少单位、格式化参数不正确的问题",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "penghongwei",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6351",
     "labels": [
+      "ci-pipeline-failed",
       "enhancement",
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "cann-cla/yes"
     ],
     "working_days_open": 1,
     "e2e_issues": []
   },
   {
     "iid": 6350,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "ge adaption_fallback_load.h Store 节点回退误将 repeats 赋值给 current_node_attr.strides",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "gcw_V3YyYBt1",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6350",
@@ -696,7 +1274,8 @@
       "enhancement",
       "SC-SUCC",
       "BUILD-SUCC",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "approved"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -727,18 +1306,20 @@
   },
   {
     "iid": 6348,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: fix fe check macro mistake return",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "lushiming0",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6348",
     "labels": [
-      "ci-pipeline-running",
+      "approved",
       "cann-cla/yes",
+      "ci-pipeline-passed",
+      "lgtm",
       "enhancement"
     ],
     "working_days_open": 1,
@@ -816,16 +1397,17 @@
     "iid": 6344,
     "state": "opened",
     "draft": false,
-    "title": "perf: 融合pass pattern匹配二期性能优化(F1进程级缓存+F4拷贝豁免+F5预计算+F6 boundary复用)",
+    "title": "perf: 融合pass pattern匹配编译期性能优化",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "Dazhou_Cao",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6344",
     "labels": [
+      "cann-cla/yes",
       "stat/needs-squash",
-      "cann-cla/yes"
+      "ci-pipeline-passed"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -993,17 +1575,19 @@
   },
   {
     "iid": 6335,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "docs: 修复图开发指南附录中的文件名、格式及标点问题 (#864, #865, #866)",
     "created_at": "2026-11-26",
-    "updated_at": "2026-11-26",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "Z-Shiyuan",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6335",
     "labels": [
+      "approved",
       "ci-pipeline-passed",
+      "lgtm",
       "stat/needs-squash",
       "cann-cla/yes",
       "enhancement"
@@ -1276,14 +1860,14 @@
     "draft": false,
     "title": "【fix】: 补全 GE runtime/c dump 与模型解析错误日志关键信息并修正格式",
     "created_at": "2026-11-26",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "Phaozhuo",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6322",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "cann-cla/yes"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -1826,18 +2410,20 @@
   },
   {
     "iid": 6295,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "perf: 优化 OM2 动态执行常量恢复、调度与内存热路径",
     "created_at": "2026-11-26",
     "updated_at": "2026-11-28",
-    "merged_at": "",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "ClarkXie",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6295",
     "labels": [
-      "cann-cla/yes",
+      "approved",
+      "lgtm",
       "stat/needs-squash",
+      "cann-cla/yes",
       "ci-pipeline-passed"
     ],
     "working_days_open": 2,
@@ -1868,7 +2454,7 @@
     "draft": false,
     "title": "docs: 新增融合pass pattern匹配性能优化设计文档",
     "created_at": "2026-11-26",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "Dazhou_Cao",
@@ -5047,15 +5633,14 @@
     "draft": false,
     "title": "docs: 完善 GE 内存复用检视约束",
     "created_at": "2026-11-21",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "Chang-an-HW",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6142",
     "labels": [
       "stat/needs-squash",
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "cann-cla/yes"
     ],
     "working_days_open": 5,
     "e2e_issues": []
@@ -6014,13 +6599,13 @@
   },
   {
     "iid": 6096,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
-    "title": "新kernel launch接口 + 打点日志",
+    "title": "新kernel launch接口",
     "created_at": "2026-11-20",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "liyanrong_9",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6096",
     "labels": [
@@ -7274,7 +7859,7 @@
     "draft": false,
     "title": "回退成旧kernel launch",
     "created_at": "2026-11-19",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "liyanrong_9",
@@ -7785,13 +8370,13 @@
   },
   {
     "iid": 6010,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "【PR】: 修复scalar问题",
     "created_at": "2026-11-18",
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "luo-lipeng",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6010",
     "labels": [
@@ -9646,15 +10231,16 @@
     "draft": false,
     "title": "【feat】: autofuse lowering 补齐 SqueezeV3/UnsqueezeV3/Softmax/SoftmaxV2/LayerNorm/LayerNormV3/AddLayerNorm",
     "created_at": "2026-11-12",
-    "updated_at": "2026-11-12",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "luo-lipeng",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5920",
     "labels": [
       "enhancement",
+      "ci-pipeline-failed",
       "cann-cla/yes",
-      "ci-pipeline-passed"
+      "stat/needs-squash"
     ],
     "working_days_open": 12,
     "e2e_issues": []
@@ -10004,7 +10590,7 @@
     "draft": false,
     "title": "fix: 回合 develop 符号化与 JIT 修复至 9.2.0（值符号传播/悬空输入/JIT host 快路径/host 小值链/符号化推导补齐）",
     "created_at": "2026-11-11",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "xiebangrui2025",
@@ -13407,19 +13993,21 @@
   },
   {
     "iid": 5734,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "feat: Python 自定义算子辅流资源编译期统计接口",
     "created_at": "2026-11-03",
-    "updated_at": "2026-11-27",
-    "merged_at": "",
+    "updated_at": "2026-11-28",
+    "merged_at": "2026-11-28",
     "closed_at": "",
     "author": "Chang-an-HW",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5734",
     "labels": [
       "stat/needs-squash",
       "ci-pipeline-passed",
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "approved",
+      "lgtm"
     ],
     "working_days_open": 19,
     "e2e_issues": []
@@ -19834,13 +20422,13 @@
   },
   {
     "iid": 5417,
-    "state": "opened",
+    "state": "closed",
     "draft": true,
     "title": "[WIP]docs: 新增变长自定义数据（非内联方案）端到端验证样例",
     "created_at": "2026-10-16",
-    "updated_at": "2026-11-01",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "Chang-an-HW",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5417",
     "labels": [
@@ -22375,15 +22963,15 @@
     "draft": false,
     "title": "fix(llm): map destination layers and report worker failures (#629,#630)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5292",
     "labels": [
-      "cann-cla/yes",
       "stat/needs-squash",
-      "ci-pipeline-passed"
+      "ci-pipeline-failed",
+      "cann-cla/yes"
     ],
     "working_days_open": 38,
     "e2e_issues": [
@@ -22397,15 +22985,15 @@
     "draft": false,
     "title": "fix(llm): keep cache dimensions and transfer metadata consistent (#626,#627,#628)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5291",
     "labels": [
-      "cann-cla/yes",
       "stat/needs-squash",
-      "ci-pipeline-passed"
+      "ci-pipeline-failed",
+      "cann-cla/yes"
     ],
     "working_days_open": 38,
     "e2e_issues": [
@@ -22441,14 +23029,15 @@
     "draft": false,
     "title": "fix(python): return null from allocator callbacks on MemoryError (#624)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5289",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "stat/needs-squash",
+      "cann-cla/yes"
     ],
     "working_days_open": 38,
     "e2e_issues": [
@@ -22461,14 +23050,15 @@
     "draft": false,
     "title": "fix(python): unflatten Tensor data with zero-sized outer dimensions (#623)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5288",
     "labels": [
+      "ci-pipeline-passed",
       "cann-cla/yes",
-      "ci-pipeline-passed"
+      "stat/needs-squash"
     ],
     "working_days_open": 38,
     "e2e_issues": [
@@ -22481,15 +23071,15 @@
     "draft": false,
     "title": "fix(python): reject Tensor data shorter than the declared shape (#622)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5287",
     "labels": [
       "stat/needs-squash",
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "cann-cla/yes"
     ],
     "working_days_open": 38,
     "e2e_issues": [
@@ -22524,15 +23114,15 @@
     "draft": false,
     "title": "fix(python): preserve FP16 subnormal rounding and exponent carry (#620)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-17",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5285",
     "labels": [
-      "cann-cla/yes",
-      "lgtm",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "stat/needs-squash",
+      "cann-cla/yes"
     ],
     "working_days_open": 38,
     "e2e_issues": [
@@ -22545,28 +23135,28 @@
     "draft": false,
     "title": "fix(python): load plugin packages by canonical file identity (#619)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5284",
     "labels": [
-      "cann-cla/yes",
       "ci-pipeline-passed",
-      "lgtm"
+      "cann-cla/yes",
+      "stat/needs-squash"
     ],
     "working_days_open": 38,
     "e2e_issues": []
   },
   {
     "iid": 5283,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(python): expose plugin parent directory during file loading (#618)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "gcw_Z57idahf",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5283",
     "labels": [
@@ -33442,13 +34032,13 @@
   },
   {
     "iid": 4754,
-    "state": "opened",
+    "state": "closed",
     "draft": true,
     "title": "[WIP]feat: 新增模型调度模式配置特性，支持加载前配置普通/独占调度",
     "created_at": "2026-09-05",
-    "updated_at": "2026-09-21",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "Chang-an-HW",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/4754",
     "labels": [
@@ -36445,13 +37035,13 @@
   },
   {
     "iid": 4606,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix: 修复 FE 测试 ComputeGraph 生命周期问题",
     "created_at": "2026-08-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "Mexyy",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/4606",
     "labels": [
@@ -40538,13 +41128,13 @@
   },
   {
     "iid": 4406,
-    "state": "opened",
+    "state": "closed",
     "draft": true,
     "title": "[WIP]feat: 自定义算子PortbleOp接口python化",
     "created_at": "2026-08-16",
-    "updated_at": "2026-08-18",
+    "updated_at": "2026-11-28",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-28",
     "author": "Chang-an-HW",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/4406",
     "labels": [
@@ -42664,7 +43254,7 @@
     "draft": true,
     "title": "[WIP]fix: skip empty anchors in reshape repeat search",
     "created_at": "2026-08-07",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "merged_at": "",
     "closed_at": "",
     "author": "ling-DT",
