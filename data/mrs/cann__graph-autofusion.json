@@ -1,5 +1,63 @@
 [
   {
+    "iid": 3337,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 单 gather 边界化融合列分块多分支覆盖与 SIMT 标量数学族 NaN 透传",
+    "created_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wangyichao0421",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3337",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3336,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 单 gather 边界化融合列分块多分支覆盖与 SIMT 标量 Erf/Erfc NaN 透传",
+    "created_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wangyichao0421",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3336",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3335,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: validate CLI option values and paths in run_autofuse_test.sh",
+    "created_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3335",
+    "labels": [
+      "ci-pipeline-passed",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "532"
+    ]
+  },
+  {
     "iid": 3334,
     "state": "opened",
     "draft": false,
@@ -79,7 +137,7 @@
     "draft": false,
     "title": "fix: move early returns out of finally block in tmp_dir fixture",
     "created_at": "2026-11-28",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "GitCode_xixi",
@@ -1040,7 +1098,7 @@
     "draft": false,
     "title": "docs: 补齐中英文开发指南的技能使用场景",
     "created_at": "2026-11-26",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gxhgxh2475698",
@@ -2416,15 +2474,14 @@
     "draft": false,
     "title": "fix: 多 gather UB 归并组链修复 + 单 gather 边界化融合列分块/NaN 语义修复",
     "created_at": "2026-11-25",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "wangyichao0421",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3214",
     "labels": [
       "cann-cla/yes",
-      "ci-pipeline-failed",
-      "stat/needs-squash"
+      "ci-pipeline-failed"
     ],
     "working_days_open": 3,
     "e2e_issues": []
@@ -2799,17 +2856,17 @@
     "iid": 3194,
     "state": "opened",
     "draft": false,
-    "title": "fix: SIMT 局部目标行写回按调度后视图推导（含 L3 融合，补 UT）",
+    "title": "fix: Gather SIMT 局部目标行写回按调度后视图推导",
     "created_at": "2026-11-24",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "wangyichao0421",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3194",
     "labels": [
       "stat/needs-squash",
-      "ci-pipeline-failed",
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "ci-pipeline-failed"
     ],
     "working_days_open": 4,
     "e2e_issues": []
@@ -5448,7 +5505,7 @@
     "draft": false,
     "title": "docs(autofuse): activate the PyTorch environment before running samples",
     "created_at": "2026-11-18",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gxhgxh2475698",
@@ -12581,7 +12638,7 @@
     "draft": false,
     "title": "[Docs] 删除中文 pre-commit 指南中全角标点后的多余半角空格",
     "created_at": "2026-10-30",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gxhgxh2475698",
@@ -12763,7 +12820,7 @@
     "draft": false,
     "title": "fix: preserve NPU adapter wheel filenames",
     "created_at": "2026-10-29",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gxhgxh2475698",
@@ -12783,7 +12840,7 @@
     "draft": false,
     "title": "fix: detect the full GCC version",
     "created_at": "2026-10-29",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gxhgxh2475698",
@@ -12803,7 +12860,7 @@
     "draft": false,
     "title": "fix: detect pytest-cov by its import name",
     "created_at": "2026-10-29",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gxhgxh2475698",
@@ -12823,7 +12880,7 @@
     "draft": false,
     "title": "fix: enforce setuptools upper bound in environment check",
     "created_at": "2026-10-29",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gxhgxh2475698",

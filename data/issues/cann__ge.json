@@ -1,5 +1,75 @@
 [
   {
+    "iid": "957",
+    "state": "opened",
+    "created_at": "2026-11-29",
+    "closed_at": "",
+    "author": "shyxiang0326",
+    "author_id": "6afd828a1b014e09b038bfe8",
+    "title": "CANN开发者共建计划--process_point_loader.cc 缓冲区配置校验断言缺参且 %zu 与 uint32_t 错配",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/957",
+    "working_days_open": 0
+  },
+  {
+    "iid": "956",
+    "state": "opened",
+    "created_at": "2026-11-29",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug-Report|缺陷反馈]: tests/run_test.sh 缺少 -j 正整数与 --cann_3rd_lib_path 路径校验",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "guopeian"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/956",
+    "working_days_open": 0
+  },
+  {
+    "iid": "955",
+    "state": "opened",
+    "created_at": "2026-11-29",
+    "closed_at": "",
+    "author": "cosmicspark",
+    "author_id": "6b016b461060561c16ce6550",
+    "title": "CANN开发者共建计划--SymbolicShapeInference 两处失败断言日志漏传 ret/infer_ret 实参",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "guopeian"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/955",
+    "working_days_open": 0
+  },
+  {
+    "iid": "954",
+    "state": "opened",
+    "created_at": "2026-11-29",
+    "closed_at": "",
+    "author": "tulv_gao",
+    "author_id": "6afb2714ef431a7302c3a7b6",
+    "title": "CANN开发者共建计划--atomic_clean_checker.cc 断言格式串有 %s 却漏传节点名参数",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "guopeian"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/954",
+    "working_days_open": 0
+  },
+  {
     "iid": "953",
     "state": "opened",
     "created_at": "2026-11-28",
@@ -12,8 +82,10 @@
     ],
     "issue_type": "任务",
     "issue_state": "待办的",
-    "assignees": [],
-    "user_notes_count": 0,
+    "assignees": [
+      "penghongwei"
+    ],
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/ge/issues/953",
     "working_days_open": 0
   },
@@ -30,8 +102,10 @@
     ],
     "issue_type": "任务",
     "issue_state": "待办的",
-    "assignees": [],
-    "user_notes_count": 0,
+    "assignees": [
+      "penghongwei"
+    ],
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/ge/issues/952",
     "working_days_open": 0
   },
@@ -48,8 +122,10 @@
     ],
     "issue_type": "任务",
     "issue_state": "待办的",
-    "assignees": [],
-    "user_notes_count": 0,
+    "assignees": [
+      "penghongwei"
+    ],
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/ge/issues/951",
     "working_days_open": 0
   },
@@ -66,8 +142,10 @@
     ],
     "issue_type": "任务",
     "issue_state": "待办的",
-    "assignees": [],
-    "user_notes_count": 0,
+    "assignees": [
+      "penghongwei"
+    ],
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/ge/issues/950",
     "working_days_open": 0
   },
@@ -84,8 +162,10 @@
     ],
     "issue_type": "任务",
     "issue_state": "待办的",
-    "assignees": [],
-    "user_notes_count": 0,
+    "assignees": [
+      "penghongwei"
+    ],
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/ge/issues/949",
     "working_days_open": 0
   },
@@ -102,8 +182,10 @@
     ],
     "issue_type": "任务",
     "issue_state": "待办的",
-    "assignees": [],
-    "user_notes_count": 0,
+    "assignees": [
+      "penghongwei"
+    ],
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/ge/issues/948",
     "working_days_open": 0
   },
@@ -858,7 +940,7 @@
     "assignees": [
       "kobemini"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/907",
     "working_days_open": 2
   },
@@ -2109,7 +2191,7 @@
     "title": "CANN开发者共建计划--修复 PrunePass 中 IsTargetRefNode 遇空节点误返 true 干扰死节点剪枝",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "已完成",
+    "issue_state": "已拒绝",
     "assignees": [
       "zhangguangshuo"
     ],
@@ -2244,7 +2326,7 @@
       "lushiming0",
       "lijunyu_111"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/ge/issues/829",
     "working_days_open": 5
   },
@@ -3100,7 +3182,7 @@
     "assignees": [
       "KenChow"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/785",
     "working_days_open": 6
   },

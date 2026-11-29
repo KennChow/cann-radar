@@ -1,13 +1,171 @@
 [
   {
-    "iid": 6413,
+    "iid": 6421,
+    "state": "opened",
+    "draft": false,
+    "title": "feat: 支持 OM2 动态执行 Host cache 和 msprof kernel 上报",
+    "created_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "ClarkXie",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6421",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6420,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(test): validate -j and --cann_3rd_lib_path in tests/run_test.sh",
+    "created_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6420",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "956"
+    ]
+  },
+  {
+    "iid": 6419,
     "state": "opened",
     "draft": false,
     "title": "fix(examples): check aclrtMalloc and aclrtMemcpy in compilable_add_custom",
-    "created_at": "2026-11-28",
-    "updated_at": "2026-11-28",
+    "created_at": "2026-11-29",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6419",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "953"
+    ]
+  },
+  {
+    "iid": 6418,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(examples): check aclrtMalloc return value in eager_attached_stream_add",
+    "created_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6418",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "952"
+    ]
+  },
+  {
+    "iid": 6417,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(examples): check aclrtMalloc return value in args_refresh_add_custom",
+    "created_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6417",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "951"
+    ]
+  },
+  {
+    "iid": 6416,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(examples): check aclrtMalloc return value in annotated_args_refresh_add_custom",
+    "created_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6416",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "950"
+    ]
+  },
+  {
+    "iid": 6415,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(dflow): use os.makedirs(exist_ok=True) in func_ws_creator.py",
+    "created_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6415",
+    "labels": [
+      "ci-pipeline-passed",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "949"
+    ]
+  },
+  {
+    "iid": 6414,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(opcompiler): use new (std::nothrow) in te_cache_space_manager.cc",
+    "created_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6414",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "948"
+    ]
+  },
+  {
+    "iid": 6413,
+    "state": "closed",
+    "draft": false,
+    "title": "fix(examples): check aclrtMalloc and aclrtMemcpy in compilable_add_custom",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-29",
+    "merged_at": "",
+    "closed_at": "2026-11-29",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6413",
     "labels": [
@@ -21,13 +179,13 @@
   },
   {
     "iid": 6412,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(examples): check aclrtMalloc return value in eager_attached_stream_add",
     "created_at": "2026-11-28",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-29",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6412",
     "labels": [
@@ -41,13 +199,13 @@
   },
   {
     "iid": 6411,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(examples): check aclrtMalloc return value in args_refresh_add_custom",
     "created_at": "2026-11-28",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-29",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6411",
     "labels": [
@@ -61,13 +219,13 @@
   },
   {
     "iid": 6410,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(examples): check aclrtMalloc return value in annotated_args_refresh_add_custom",
     "created_at": "2026-11-28",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-29",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6410",
     "labels": [
@@ -81,18 +239,18 @@
   },
   {
     "iid": 6409,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(dflow): use os.makedirs(exist_ok=True) in func_ws_creator.py",
     "created_at": "2026-11-28",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-29",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6409",
     "labels": [
       "cann-cla/yes",
-      "ci-pipeline-failed"
+      "ci-pipeline-passed"
     ],
     "working_days_open": 0,
     "e2e_issues": [
@@ -101,13 +259,13 @@
   },
   {
     "iid": 6408,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(opcompiler): use new (std::nothrow) in te_cache_space_manager.cc",
     "created_at": "2026-11-28",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-29",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6408",
     "labels": [
@@ -144,7 +302,7 @@
     "draft": false,
     "title": "CANN开发者共建计划-ge superkernel_args_format_utils.cc 误将函数名当作首参传给单格式串宏 FE_LOGD",
     "created_at": "2026-11-28",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "radiantlong1996",
@@ -164,7 +322,7 @@
     "draft": false,
     "title": "CANN开发者共建计划-ge 修复 TbeOpStoreAdapter 探测算子库安装接口指针为空时误返 true",
     "created_at": "2026-11-28",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "glossylin",
@@ -685,13 +843,13 @@
   },
   {
     "iid": 6378,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(test): check null allocation and memset_s return value in flow_model_impl_utest.cpp",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-29",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-29",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6378",
     "labels": [
@@ -705,13 +863,13 @@
   },
   {
     "iid": 6377,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(test): check memcpy_s return values in muti_in_out_stest.cpp",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-29",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-29",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6377",
     "labels": [
@@ -800,13 +958,13 @@
   },
   {
     "iid": 6372,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(test): check null allocation and memset_s return value in llm_service_flow_func_stest.cpp",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-29",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-29",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6372",
     "labels": [
@@ -820,13 +978,13 @@
   },
   {
     "iid": 6371,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(test): check memcpy_s return value in udf_stub.cpp",
     "created_at": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-29",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-11-29",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6371",
     "labels": [
@@ -3093,14 +3251,14 @@
     "draft": false,
     "title": "feat(om2): 通用化动态代码生成与 exec_const 常量装载并优化多 lane 调度",
     "created_at": "2026-11-24",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "ClarkXie",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6263",
     "labels": [
-      "stat/needs-squash",
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "stat/needs-squash"
     ],
     "working_days_open": 4,
     "e2e_issues": []
@@ -5460,14 +5618,14 @@
     "draft": false,
     "title": "docs: document ES C execution-graph constraints",
     "created_at": "2026-11-22",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gxhgxh2475698",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6150",
     "labels": [
       "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-failed"
     ],
     "working_days_open": 5,
     "e2e_issues": [
@@ -5480,7 +5638,7 @@
     "draft": false,
     "title": "docs: correct the pyatc Python import path",
     "created_at": "2026-11-22",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gxhgxh2475698",
@@ -9587,14 +9745,14 @@
     "draft": false,
     "title": "docs: clarify pyatc argument forwarding",
     "created_at": "2026-11-13",
-    "updated_at": "2026-11-26",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gxhgxh2475698",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5952",
     "labels": [
       "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-failed"
     ],
     "working_days_open": 11,
     "e2e_issues": [
@@ -9770,7 +9928,7 @@
     "draft": false,
     "title": "docs: correct LLM-DataDist link walkthrough",
     "created_at": "2026-11-12",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gxhgxh2475698",
@@ -22963,14 +23121,14 @@
     "draft": false,
     "title": "fix(llm): map destination layers and report worker failures (#629,#630)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5292",
     "labels": [
       "stat/needs-squash",
-      "ci-pipeline-failed",
+      "ci-pipeline-passed",
       "cann-cla/yes"
     ],
     "working_days_open": 38,
@@ -22985,14 +23143,14 @@
     "draft": false,
     "title": "fix(llm): keep cache dimensions and transfer metadata consistent (#626,#627,#628)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5291",
     "labels": [
       "stat/needs-squash",
-      "ci-pipeline-failed",
+      "ci-pipeline-passed",
       "cann-cla/yes"
     ],
     "working_days_open": 38,
@@ -23029,7 +23187,7 @@
     "draft": false,
     "title": "fix(python): return null from allocator callbacks on MemoryError (#624)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",
@@ -23050,7 +23208,7 @@
     "draft": false,
     "title": "fix(python): unflatten Tensor data with zero-sized outer dimensions (#623)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",
@@ -23071,7 +23229,7 @@
     "draft": false,
     "title": "fix(python): reject Tensor data shorter than the declared shape (#622)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",
@@ -23114,7 +23272,7 @@
     "draft": false,
     "title": "fix(python): preserve FP16 subnormal rounding and exponent carry (#620)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",
@@ -23135,7 +23293,7 @@
     "draft": false,
     "title": "fix(python): load plugin packages by canonical file identity (#619)",
     "created_at": "2026-10-02",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_Z57idahf",

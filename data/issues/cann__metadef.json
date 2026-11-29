@@ -1,5 +1,139 @@
 [
   {
+    "iid": "305",
+    "state": "opened",
+    "created_at": "2026-11-29",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "author_id": "6903114ff366cf1f50b9df1b",
+    "title": "[Bug]: download_third_party_source.sh 重命名 cmake 归档时未检查 mv 返回值且未处理含斜杠的分支名",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "guopeian"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/metadef/issues/305",
+    "working_days_open": 0
+  },
+  {
+    "iid": "304",
+    "state": "opened",
+    "created_at": "2026-11-29",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "author_id": "6903114ff366cf1f50b9df1b",
+    "title": "[Bug]: scripts/check_env.sh 对 g++ 未执行最低版本 >= 7.3.0 校验，旧版本 G++ 也会误报 PASS",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "guopeian"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/metadef/issues/304",
+    "working_days_open": 0
+  },
+  {
+    "iid": "303",
+    "state": "opened",
+    "created_at": "2026-11-29",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "author_id": "6903114ff366cf1f50b9df1b",
+    "title": "[Bug]: file_utils.cc 中 GetBinFromFile 未校验 ifs.tellg() 负值即强转 size_t",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "guopeian"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/metadef/issues/303",
+    "working_days_open": 0
+  },
+  {
+    "iid": "302",
+    "state": "opened",
+    "created_at": "2026-11-29",
+    "closed_at": "",
+    "author": "liangjinxuan-2026",
+    "author_id": "6903114ff366cf1f50b9df1b",
+    "title": "[Bug]: tiling_data.cc 中 AppendConvertedListList* 汇总长度时未判空且未防 size_t 加法溢出",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "guopeian"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/metadef/issues/302",
+    "working_days_open": 0
+  },
+  {
+    "iid": "301",
+    "state": "opened",
+    "created_at": "2026-11-29",
+    "closed_at": "",
+    "author": "lvrider_0306",
+    "author_id": "6b016a80e1ad525170ef106b",
+    "title": "CANN开发者共建计划--file_utils.cc 中 WriteBinToFile 可能死循环下溢且 GetBinFromFile 漏判 tellg() 负值",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "guopeian"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/metadef/issues/301",
+    "working_days_open": 0
+  },
+  {
+    "iid": "300",
+    "state": "opened",
+    "created_at": "2026-11-29",
+    "closed_at": "",
+    "author": "iseultguo2008",
+    "author_id": "6b016bfdc69c045bfaaa5d85",
+    "title": "CANN开发者共建计划--tilingdata_base_impl.cc 存在对齐除零、重复 InitData 泄漏与空指针 strcmp",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "guopeian"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/metadef/issues/300",
+    "working_days_open": 0
+  },
+  {
+    "iid": "299",
+    "state": "opened",
+    "created_at": "2026-11-29",
+    "closed_at": "",
+    "author": "dianzhedu",
+    "author_id": "6b016e2cffb154180054b169",
+    "title": "CANN开发者共建计划--ContextBuilderImpl 构造 ComputeNodeInfo 存在无符号下溢及指针未判空",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "guopeian"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/metadef/issues/299",
+    "working_days_open": 0
+  },
+  {
     "iid": "298",
     "state": "opened",
     "created_at": "2026-11-26",
@@ -13,7 +147,7 @@
     "assignees": [
       "kobemini"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/298",
     "working_days_open": 2
   },
