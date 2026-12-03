@@ -1,39 +1,91 @@
 [
   {
-    "iid": "436",
+    "iid": "439",
     "state": "opened",
-    "created_at": "2026-12-02",
+    "created_at": "2026-12-03",
     "closed_at": "",
+    "author": "JerryJiao0628",
+    "author_id": "672d6aa8fbbddc0c2008a855",
+    "title": "[Documentation|文档反馈]: 修正 inc/ 头文件中 RealPath、ValidateStr 等 6 处 Doxygen @param 与函数签名失配",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/metadef/issues/439",
+    "working_days_open": 1
+  },
+  {
+    "iid": "438",
+    "state": "opened",
+    "created_at": "2026-12-03",
+    "closed_at": "",
+    "author": "zyb_230",
+    "author_id": "66e4358e7accd964d6b9ee40",
+    "title": "[Bug-Report|缺陷反馈]: 采集侧最后 6 个 GE 算子信息上报了，但其对应的 Node 级 API launch 事件没有采集到",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "luo-lipeng"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/metadef/issues/438",
+    "working_days_open": 1
+  },
+  {
+    "iid": "437",
+    "state": "opened",
+    "created_at": "2026-12-03",
+    "closed_at": "",
+    "author": "Qianqiuer",
+    "author_id": "693d047c3c8bb212864a8673",
+    "title": "[Bug-Report|缺陷反馈]: 三方源码下载完成后会删除当前目录已有的 opensource 目录",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "luo-lipeng"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/metadef/issues/437",
+    "working_days_open": 1
+  },
+  {
+    "iid": "436",
+    "state": "closed",
+    "created_at": "2026-12-02",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "[Documentation|文档反馈] metadef 文档问题汇总：14 项 API 文档修正",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/436",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "435",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "[Documentation|文档反馈] metadef 文档问题汇总：GetShapeSize 零维优先、AppendDim 容量、TilingData operator<< 示例",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/435",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "434",
@@ -51,7 +103,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/metadef/issues/434",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "433",
@@ -69,7 +121,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/metadef/issues/433",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "432",
@@ -87,9 +139,9 @@
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/432",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "431",
@@ -109,61 +161,61 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/metadef/issues/431",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "430",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "`Tensor::GetData` 双语示例缺少 `gert::` 限定导致编译失败",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "yuht9"
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/430",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "429",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "`Tensor::CreateFollowing` 双语示例未声明参数导致编译失败",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "yuht9"
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/429",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "428",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "ExpandDimsType introduction shows an unusable public include path",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "yuht9"
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/428",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "427",
@@ -181,7 +233,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/427",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "426",
@@ -199,7 +251,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/426",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "425",
@@ -217,7 +269,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/425",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "424",
@@ -233,9 +285,9 @@
     "assignees": [
       "KenChow"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/424",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "423",
@@ -256,7 +308,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/423",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "422",
@@ -274,7 +326,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/422",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "421",
@@ -292,7 +344,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/421",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "420",
@@ -310,7 +362,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/420",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "419",
@@ -328,7 +380,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/419",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "418",
@@ -346,7 +398,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/418",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "417",
@@ -364,7 +416,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/417",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "416",
@@ -382,7 +434,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/416",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "415",
@@ -400,7 +452,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/415",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "414",
@@ -418,7 +470,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/414",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "413",
@@ -436,7 +488,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/413",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "412",
@@ -454,7 +506,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/412",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "411",
@@ -472,7 +524,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/411",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "410",
@@ -490,7 +542,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/410",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "409",
@@ -508,7 +560,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/409",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "408",
@@ -524,9 +576,9 @@
     "assignees": [
       "jikai-tyler"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/408",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "407",
@@ -542,9 +594,9 @@
     "assignees": [
       "jikai-tyler"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/407",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "406",
@@ -562,7 +614,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/406",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "405",
@@ -580,7 +632,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/405",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "404",
@@ -598,7 +650,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/404",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "403",
@@ -616,7 +668,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/403",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "402",
@@ -634,7 +686,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/402",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "401",
@@ -652,7 +704,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/401",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "400",
@@ -670,7 +722,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/400",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "399",
@@ -688,7 +740,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/399",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "398",
@@ -706,7 +758,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/398",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "397",
@@ -724,7 +776,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/397",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "396",
@@ -740,9 +792,9 @@
     "assignees": [
       "autumn982"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/396",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "395",
@@ -758,9 +810,9 @@
     "assignees": [
       "autumn982"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/395",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "394",
@@ -778,7 +830,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/394",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "393",
@@ -794,9 +846,9 @@
     "assignees": [
       "autumn982"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/393",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "392",
@@ -812,9 +864,9 @@
     "assignees": [
       "autumn982"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/392",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "391",
@@ -832,7 +884,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/391",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "390",
@@ -850,7 +902,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/390",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "389",
@@ -868,7 +920,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/389",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "388",
@@ -886,7 +938,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/388",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "387",
@@ -904,7 +956,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/387",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "386",
@@ -922,7 +974,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/386",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "385",
@@ -940,7 +992,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/385",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "384",
@@ -958,7 +1010,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/384",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "383",
@@ -976,7 +1028,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/383",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "382",
@@ -994,7 +1046,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/382",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "381",
@@ -1012,7 +1064,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/381",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "380",
@@ -1030,7 +1082,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/380",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "379",
@@ -1046,9 +1098,9 @@
     "assignees": [
       "luo-lipeng"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/379",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "378",
@@ -1064,9 +1116,9 @@
     "assignees": [
       "luo-lipeng"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/378",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "377",
@@ -1082,9 +1134,9 @@
     "assignees": [
       "luo-lipeng"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/377",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "376",
@@ -1100,9 +1152,9 @@
     "assignees": [
       "luo-lipeng"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/376",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "375",
@@ -1120,7 +1172,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/375",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "374",
@@ -1138,7 +1190,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/374",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "373",
@@ -1158,7 +1210,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/373",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "372",
@@ -1176,7 +1228,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/372",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "371",
@@ -1194,7 +1246,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/371",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "370",
@@ -1212,7 +1264,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/370",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "369",
@@ -1232,7 +1284,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/369",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "368",
@@ -1250,7 +1302,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/368",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "367",
@@ -1266,9 +1318,9 @@
     "assignees": [
       "wuzheng-hw"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/367",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "366",
@@ -1286,7 +1338,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/366",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "365",
@@ -1304,7 +1356,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/365",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "364",
@@ -1322,7 +1374,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/364",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "363",
@@ -1338,9 +1390,9 @@
     "assignees": [
       "wuzheng-hw"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/363",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "362",
@@ -1360,7 +1412,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/362",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "361",
@@ -1378,7 +1430,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/361",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "360",
@@ -1398,7 +1450,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/360",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "359",
@@ -1418,7 +1470,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/359",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "358",
@@ -1436,7 +1488,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/358",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "357",
@@ -1454,7 +1506,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/357",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "356",
@@ -1472,7 +1524,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/356",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "355",
@@ -1490,7 +1542,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/355",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "354",
@@ -1508,7 +1560,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/354",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "353",
@@ -1526,7 +1578,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/353",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "352",
@@ -1544,7 +1596,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/352",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "351",
@@ -1562,25 +1614,25 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/351",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "350",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "TensorDesc::GetName 返回值说明遗漏 std::string 重载",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "likun104"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/350",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "349",
@@ -1598,43 +1650,43 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/349",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "348",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "TilingContext shape example redeclares the same local variable",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "likun104"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/348",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "347",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "TilingContext setter examples discard the graph status",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "likun104"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/347",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "346",
@@ -1652,7 +1704,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/346",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "345",
@@ -1670,7 +1722,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/345",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "344",
@@ -1688,7 +1740,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/344",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "343",
@@ -1704,9 +1756,9 @@
     "assignees": [
       "Dazhou_Cao"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/343",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "342",
@@ -1724,7 +1776,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/342",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "341",
@@ -1742,61 +1794,61 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/341",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "340",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "Stride::GetStride 边界约束说明与实现矛盾",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/340",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "339",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "Stride::SetDimNum 约束说明缺失",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/339",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "338",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "English ContinuousVector SetSize API example is not compilable and documents the wrong failure code",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/338",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "337",
@@ -1814,25 +1866,25 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/337",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "336",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "ExeResGenerationContext::SetSyncResInfos 缺少输入约束",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/336",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "335",
@@ -1850,61 +1902,61 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/335",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "334",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "修正 ComputeNodeInfo 相关简介中的头文件路径",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/334",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "333",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "`GetSizeInBytes` 英文返回值遗漏整数溢出条件",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/333",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "332",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "InferFormatContext::GetRequiredOutputFormat 英文返回值说明错误",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/332",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "331",
@@ -1922,61 +1974,61 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/331",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "330",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "GRAPH_NOT_CHANGED 状态说明覆盖了不变更的图操作",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/330",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "329",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "TensorData 构造函数双语示例缺少 `gert::` 命名空间限定",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/329",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "328",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "Correct const pointer types in the English ExeResGenerationContext shape examples",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/328",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "327",
@@ -1994,7 +2046,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/327",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "326",
@@ -2012,7 +2064,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/326",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "325",
@@ -2030,7 +2082,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/325",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "324",
@@ -2048,7 +2100,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/324",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "323",
@@ -2066,7 +2118,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/323",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "322",
@@ -2084,7 +2136,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/322",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "321",
@@ -2102,7 +2154,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/321",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "320",
@@ -2120,97 +2172,97 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/320",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "319",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "Clarify `ComputeNodeInfo::MutableAttrs` attribute filtering",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/319",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "318",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "ComputeNodeInfo 节点名称和类型示例缺少对象声明且使用错误调用语法",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/318",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "317",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "InferShapeRangeContext 输入 TensorRange 示例遗漏空指针检查",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/317",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "316",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "Shape 构造函数双语示例缺少 `gert::` 命名空间限定",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/316",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "315",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "Document the `ComputeNodeInfo` instance getter out-of-range result",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/315",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "314",
@@ -2228,7 +2280,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/314",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "313",
@@ -2246,7 +2298,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/313",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "312",
@@ -2264,7 +2316,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/312",
-    "working_days_open": 2
+    "working_days_open": 3
   },
   {
     "iid": "311",
@@ -2282,7 +2334,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/311",
-    "working_days_open": 2
+    "working_days_open": 3
   },
   {
     "iid": "310",
@@ -2300,13 +2352,13 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/310",
-    "working_days_open": 2
+    "working_days_open": 3
   },
   {
     "iid": "309",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-01",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "Qianqiuer",
     "author_id": "693d047c3c8bb212864a8673",
     "title": "[Bug-Report|缺陷反馈]: 环境检查忽略 cmake --version 的非零退出状态",
@@ -2314,13 +2366,13 @@
       "bug-report"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "tangqunzhang"
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/309",
-    "working_days_open": 2
+    "working_days_open": 3
   },
   {
     "iid": "308",
@@ -2338,7 +2390,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/metadef/issues/308",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "307",
@@ -2356,7 +2408,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/metadef/issues/307",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "306",
@@ -2376,7 +2428,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/306",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "305",
@@ -2396,7 +2448,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/305",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "304",
@@ -2416,7 +2468,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/304",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "303",
@@ -2436,7 +2488,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/303",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "302",
@@ -2456,7 +2508,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/302",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "301",
@@ -2474,7 +2526,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/301",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "300",
@@ -2492,7 +2544,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/300",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "299",
@@ -2510,7 +2562,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/299",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "298",
@@ -2528,7 +2580,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/298",
-    "working_days_open": 5
+    "working_days_open": 6
   },
   {
     "iid": "297",
@@ -2546,7 +2598,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/297",
-    "working_days_open": 6
+    "working_days_open": 7
   },
   {
     "iid": "296",
@@ -2564,7 +2616,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/296",
-    "working_days_open": 6
+    "working_days_open": 7
   },
   {
     "iid": "295",
@@ -2582,7 +2634,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/295",
-    "working_days_open": 6
+    "working_days_open": 7
   },
   {
     "iid": "294",
@@ -2600,7 +2652,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/294",
-    "working_days_open": 6
+    "working_days_open": 7
   },
   {
     "iid": "293",
@@ -2618,7 +2670,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/293",
-    "working_days_open": 6
+    "working_days_open": 7
   },
   {
     "iid": "292",
@@ -2636,7 +2688,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/292",
-    "working_days_open": 6
+    "working_days_open": 7
   },
   {
     "iid": "291",
@@ -2654,7 +2706,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/291",
-    "working_days_open": 6
+    "working_days_open": 7
   },
   {
     "iid": "290",
@@ -2672,7 +2724,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/290",
-    "working_days_open": 6
+    "working_days_open": 7
   },
   {
     "iid": "289",
@@ -2690,7 +2742,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/289",
-    "working_days_open": 6
+    "working_days_open": 7
   },
   {
     "iid": "288",
@@ -2710,7 +2762,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/metadef/issues/288",
-    "working_days_open": 7
+    "working_days_open": 8
   },
   {
     "iid": "287",
@@ -2730,7 +2782,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/287",
-    "working_days_open": 7
+    "working_days_open": 8
   },
   {
     "iid": "286",
@@ -2748,7 +2800,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/286",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "285",
@@ -2766,7 +2818,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/metadef/issues/285",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "284",
@@ -2786,7 +2838,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/284",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "283",
@@ -2806,7 +2858,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/283",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "282",
@@ -2824,7 +2876,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/282",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "281",
@@ -2840,9 +2892,9 @@
     "assignees": [
       "KenChow"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/281",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "280",
@@ -2862,7 +2914,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/280",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "279",
@@ -2883,7 +2935,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/279",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "278",
@@ -2904,7 +2956,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/278",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "277",
@@ -2925,7 +2977,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/277",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "276",
@@ -2945,7 +2997,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/276",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "275",
@@ -2965,7 +3017,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/275",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "274",
@@ -2986,7 +3038,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/274",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "273",
@@ -3006,7 +3058,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/273",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "272",
@@ -3026,7 +3078,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/272",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "271",
@@ -3046,7 +3098,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/271",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "270",
@@ -3066,7 +3118,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/270",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "269",
@@ -3086,7 +3138,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/269",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "268",
@@ -3107,7 +3159,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/268",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "267",
@@ -3128,7 +3180,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/267",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "266",
@@ -3148,7 +3200,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/266",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "265",
@@ -3168,7 +3220,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/265",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "264",
@@ -3188,7 +3240,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/264",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "263",
@@ -3204,7 +3256,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/263",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "262",
@@ -3222,7 +3274,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/262",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "261",
@@ -3243,7 +3295,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/261",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "260",
@@ -3263,7 +3315,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/260",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "259",
@@ -3281,7 +3333,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/259",
-    "working_days_open": 10
+    "working_days_open": 11
   },
   {
     "iid": "258",
@@ -3301,7 +3353,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/258",
-    "working_days_open": 10
+    "working_days_open": 11
   },
   {
     "iid": "257",
@@ -3321,7 +3373,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/257",
-    "working_days_open": 10
+    "working_days_open": 11
   },
   {
     "iid": "256",
@@ -3341,7 +3393,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/256",
-    "working_days_open": 10
+    "working_days_open": 11
   },
   {
     "iid": "255",
@@ -3361,7 +3413,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/255",
-    "working_days_open": 10
+    "working_days_open": 11
   },
   {
     "iid": "254",
@@ -3379,7 +3431,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/254",
-    "working_days_open": 11
+    "working_days_open": 12
   },
   {
     "iid": "253",
@@ -3397,7 +3449,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/253",
-    "working_days_open": 11
+    "working_days_open": 12
   },
   {
     "iid": "252",
@@ -3415,7 +3467,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/252",
-    "working_days_open": 11
+    "working_days_open": 12
   },
   {
     "iid": "251",
@@ -3433,7 +3485,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/251",
-    "working_days_open": 11
+    "working_days_open": 12
   },
   {
     "iid": "250",
@@ -3451,7 +3503,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/250",
-    "working_days_open": 11
+    "working_days_open": 12
   },
   {
     "iid": "249",
@@ -3471,7 +3523,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/249",
-    "working_days_open": 11
+    "working_days_open": 12
   },
   {
     "iid": "248",
@@ -3489,7 +3541,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/metadef/issues/248",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "247",
@@ -3507,7 +3559,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/metadef/issues/247",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "246",
@@ -3525,7 +3577,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/metadef/issues/246",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "245",
@@ -3543,7 +3595,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/metadef/issues/245",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "244",
@@ -3561,7 +3613,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/244",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "242",
@@ -3579,25 +3631,25 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/242",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "241",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-13",
-    "closed_at": "",
+    "closed_at": "2026-12-03",
     "author": "wuyouqi1",
     "author_id": "68916e2c5e31a8521e9aac3e",
     "title": "[Bug-Report|缺陷反馈]: aarch64 上 aclInit(非空 json) 必现卡顿 60 秒后返回 500000——dump server 线程 128KB 固定栈小于进程静态 TLS 需求导致 pthread_create 返回 EINVAL，请评估调大 IDE_DAEMON_DEFAULT_DETACH_THREAD_ATTR 线程栈",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "chenqian1365"
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/241",
-    "working_days_open": 14
+    "working_days_open": 15
   },
   {
     "iid": "240",
@@ -3615,7 +3667,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/metadef/issues/240",
-    "working_days_open": 15
+    "working_days_open": 16
   },
   {
     "iid": "239",
@@ -3635,7 +3687,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/239",
-    "working_days_open": 16
+    "working_days_open": 17
   },
   {
     "iid": "238",
@@ -3655,7 +3707,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/238",
-    "working_days_open": 16
+    "working_days_open": 17
   },
   {
     "iid": "237",
@@ -3675,7 +3727,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/237",
-    "working_days_open": 17
+    "working_days_open": 18
   },
   {
     "iid": "236",
@@ -3695,7 +3747,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/236",
-    "working_days_open": 17
+    "working_days_open": 18
   },
   {
     "iid": "235",
@@ -3715,7 +3767,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/235",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "234",
@@ -3735,7 +3787,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/234",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "233",
@@ -3753,7 +3805,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/233",
-    "working_days_open": 23
+    "working_days_open": 24
   },
   {
     "iid": "232",
@@ -3773,7 +3825,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/232",
-    "working_days_open": 23
+    "working_days_open": 24
   },
   {
     "iid": "231",
@@ -3793,7 +3845,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/231",
-    "working_days_open": 23
+    "working_days_open": 24
   },
   {
     "iid": "230",
@@ -3813,7 +3865,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/230",
-    "working_days_open": 23
+    "working_days_open": 24
   },
   {
     "iid": "229",
@@ -3833,7 +3885,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/229",
-    "working_days_open": 23
+    "working_days_open": 24
   },
   {
     "iid": "228",
@@ -3853,7 +3905,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/228",
-    "working_days_open": 23
+    "working_days_open": 24
   },
   {
     "iid": "227",
@@ -3873,7 +3925,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/227",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "226",
@@ -3891,7 +3943,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/226",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "225",
@@ -3911,7 +3963,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/225",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "224",
@@ -3929,7 +3981,7 @@
     "assignees": [],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/224",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "223",
@@ -3947,7 +3999,7 @@
     "assignees": [],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/223",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "222",
@@ -3967,7 +4019,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/222",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "221",
@@ -3985,7 +4037,7 @@
     "assignees": [],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/221",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "220",
@@ -4003,7 +4055,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/220",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "219",
@@ -4021,7 +4073,7 @@
     "assignees": [],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/219",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "218",
@@ -4039,7 +4091,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/218",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "217",
@@ -4057,7 +4109,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/217",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "216",
@@ -4075,7 +4127,7 @@
     "assignees": [],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/216",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "215",
@@ -4093,7 +4145,7 @@
     "assignees": [],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/215",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "214",
@@ -4111,7 +4163,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/214",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "213",
@@ -4129,7 +4181,7 @@
     "assignees": [],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/213",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "212",
@@ -4149,7 +4201,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/212",
-    "working_days_open": 32
+    "working_days_open": 33
   },
   {
     "iid": "211",
@@ -4169,7 +4221,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/211",
-    "working_days_open": 32
+    "working_days_open": 33
   },
   {
     "iid": "210",
@@ -4189,7 +4241,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/210",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "209",
@@ -4209,7 +4261,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/209",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "208",
@@ -4229,7 +4281,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/208",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "207",
@@ -4249,7 +4301,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/207",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "206",
@@ -4269,7 +4321,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/206",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "205",
@@ -4289,7 +4341,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/205",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "204",
@@ -4309,7 +4361,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/204",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "203",
@@ -4327,7 +4379,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/203",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "202",
@@ -4348,7 +4400,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/202",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "201",
@@ -4369,7 +4421,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/201",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "200",
@@ -4390,7 +4442,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/200",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "199",
@@ -4411,7 +4463,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/199",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "198",
@@ -4432,7 +4484,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/198",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "197",
@@ -4453,7 +4505,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/197",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "196",
@@ -4474,7 +4526,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/metadef/issues/196",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "195",
@@ -4495,7 +4547,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/195",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "194",
@@ -4516,7 +4568,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/194",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "193",
@@ -4537,7 +4589,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/193",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "192",
@@ -4555,7 +4607,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/192",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "191",
@@ -4573,7 +4625,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/191",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "190",
@@ -4591,7 +4643,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/190",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "189",
@@ -4611,7 +4663,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/189",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "188",
@@ -4631,7 +4683,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/188",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "187",
@@ -4651,7 +4703,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/187",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "186",
@@ -4671,7 +4723,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/186",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "185",
@@ -4689,7 +4741,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/185",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "184",
@@ -4709,7 +4761,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/184",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "182",
@@ -4727,7 +4779,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/182",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "183",
@@ -4747,7 +4799,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/183",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "181",
@@ -4767,7 +4819,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/181",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "180",
@@ -4787,7 +4839,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/180",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "179",
@@ -4807,7 +4859,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/179",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "178",
@@ -4827,7 +4879,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/178",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "177",
@@ -4847,7 +4899,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/177",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "176",
@@ -4867,7 +4919,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/176",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "175",
@@ -4887,7 +4939,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/175",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "174",
@@ -4905,7 +4957,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/174",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "173",
@@ -4925,7 +4977,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/173",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "172",
@@ -4945,7 +4997,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/172",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "171",
@@ -4965,7 +5017,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/171",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "170",
@@ -4985,7 +5037,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/170",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "169",
@@ -5005,7 +5057,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/169",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "168",
@@ -5026,7 +5078,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/168",
-    "working_days_open": 35
+    "working_days_open": 36
   },
   {
     "iid": "167",
@@ -5046,7 +5098,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/167",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "166",
@@ -5066,7 +5118,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/166",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "165",
@@ -5086,7 +5138,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/165",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "164",
@@ -5106,7 +5158,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/164",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "163",
@@ -5126,7 +5178,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/163",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "162",
@@ -5146,7 +5198,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/162",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "161",
@@ -5166,7 +5218,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/161",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "160",
@@ -5186,7 +5238,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/160",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "159",
@@ -5207,7 +5259,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/159",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "158",
@@ -5223,7 +5275,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/158",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "157",
@@ -5244,7 +5296,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/157",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "156",
@@ -5265,7 +5317,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/156",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "155",
@@ -5281,7 +5333,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/155",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "154",
@@ -5302,7 +5354,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/154",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "153",
@@ -5323,7 +5375,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/153",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "152",
@@ -5341,7 +5393,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/152",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "151",
@@ -5362,7 +5414,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/151",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "150",
@@ -5383,7 +5435,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/150",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "149",
@@ -5404,7 +5456,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/149",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "148",
@@ -5425,7 +5477,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/148",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "147",
@@ -5446,7 +5498,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/147",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "146",
@@ -5467,7 +5519,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/146",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "145",
@@ -5488,7 +5540,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/145",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "144",
@@ -5508,7 +5560,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/144",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "143",
@@ -5529,7 +5581,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/143",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "142",
@@ -5550,7 +5602,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/142",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "141",
@@ -5571,7 +5623,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/141",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "140",
@@ -5592,7 +5644,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/140",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "139",
@@ -5612,7 +5664,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/139",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "138",
@@ -5632,7 +5684,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/138",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "137",
@@ -5652,7 +5704,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/137",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "136",
@@ -5672,7 +5724,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/136",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "135",
@@ -5692,7 +5744,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/135",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "134",
@@ -5712,7 +5764,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/134",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "133",
@@ -5732,7 +5784,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/133",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "132",
@@ -5753,7 +5805,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/132",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "131",
@@ -5773,7 +5825,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/131",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "130",
@@ -5794,7 +5846,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/130",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "129",
@@ -5812,7 +5864,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/129",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "128",
@@ -5833,7 +5885,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/128",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "127",
@@ -5853,7 +5905,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/127",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "126",
@@ -5871,7 +5923,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/126",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "125",
@@ -5890,7 +5942,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/metadef/issues/125",
-    "working_days_open": 39
+    "working_days_open": 40
   },
   {
     "iid": "124",
@@ -5908,7 +5960,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/124",
-    "working_days_open": 40
+    "working_days_open": 41
   },
   {
     "iid": "123",
@@ -5928,7 +5980,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/123",
-    "working_days_open": 41
+    "working_days_open": 42
   },
   {
     "iid": "122",
@@ -5946,7 +5998,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/122",
-    "working_days_open": 41
+    "working_days_open": 42
   },
   {
     "iid": "121",
@@ -5966,7 +6018,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/121",
-    "working_days_open": 41
+    "working_days_open": 42
   },
   {
     "iid": "120",
@@ -5987,7 +6039,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/120",
-    "working_days_open": 41
+    "working_days_open": 42
   },
   {
     "iid": "119",
@@ -6008,7 +6060,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/119",
-    "working_days_open": 41
+    "working_days_open": 42
   },
   {
     "iid": "118",
@@ -6029,7 +6081,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/118",
-    "working_days_open": 41
+    "working_days_open": 42
   },
   {
     "iid": "117",
@@ -6049,7 +6101,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/117",
-    "working_days_open": 41
+    "working_days_open": 42
   },
   {
     "iid": "116",
@@ -6067,7 +6119,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/116",
-    "working_days_open": 42
+    "working_days_open": 43
   },
   {
     "iid": "115",
@@ -6088,7 +6140,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/115",
-    "working_days_open": 42
+    "working_days_open": 43
   },
   {
     "iid": "114",
@@ -6106,7 +6158,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/114",
-    "working_days_open": 42
+    "working_days_open": 43
   },
   {
     "iid": "113",
@@ -6125,7 +6177,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/113",
-    "working_days_open": 42
+    "working_days_open": 43
   },
   {
     "iid": "112",
@@ -6146,7 +6198,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/112",
-    "working_days_open": 42
+    "working_days_open": 43
   },
   {
     "iid": "111",
@@ -6166,7 +6218,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/metadef/issues/111",
-    "working_days_open": 43
+    "working_days_open": 44
   },
   {
     "iid": "110",
@@ -6188,7 +6240,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/110",
-    "working_days_open": 43
+    "working_days_open": 44
   },
   {
     "iid": "109",
@@ -6206,7 +6258,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/109",
-    "working_days_open": 44
+    "working_days_open": 45
   },
   {
     "iid": "108",
@@ -6224,7 +6276,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/108",
-    "working_days_open": 45
+    "working_days_open": 46
   },
   {
     "iid": "107",
@@ -6242,7 +6294,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/107",
-    "working_days_open": 47
+    "working_days_open": 48
   },
   {
     "iid": "106",
@@ -6264,7 +6316,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/metadef/issues/106",
-    "working_days_open": 49
+    "working_days_open": 50
   },
   {
     "iid": "105",
@@ -6282,7 +6334,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/metadef/issues/105",
-    "working_days_open": 49
+    "working_days_open": 50
   },
   {
     "iid": "104",
@@ -6302,7 +6354,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/104",
-    "working_days_open": 51
+    "working_days_open": 52
   },
   {
     "iid": "103",
@@ -6322,7 +6374,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/103",
-    "working_days_open": 53
+    "working_days_open": 54
   },
   {
     "iid": "102",
@@ -6342,7 +6394,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/102",
-    "working_days_open": 63
+    "working_days_open": 64
   },
   {
     "iid": "101",
@@ -6362,7 +6414,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/101",
-    "working_days_open": 67
+    "working_days_open": 68
   },
   {
     "iid": "100",
@@ -6383,7 +6435,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/100",
-    "working_days_open": 69
+    "working_days_open": 70
   },
   {
     "iid": "99",
@@ -6404,7 +6456,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/99",
-    "working_days_open": 69
+    "working_days_open": 70
   },
   {
     "iid": "98",
@@ -6422,7 +6474,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/98",
-    "working_days_open": 70
+    "working_days_open": 71
   },
   {
     "iid": "97",
@@ -6442,7 +6494,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/97",
-    "working_days_open": 72
+    "working_days_open": 73
   },
   {
     "iid": "96",
@@ -6462,7 +6514,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/96",
-    "working_days_open": 74
+    "working_days_open": 75
   },
   {
     "iid": "95",
@@ -6482,7 +6534,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/95",
-    "working_days_open": 75
+    "working_days_open": 76
   },
   {
     "iid": "94",
@@ -6502,7 +6554,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/94",
-    "working_days_open": 75
+    "working_days_open": 76
   },
   {
     "iid": "93",
@@ -6522,7 +6574,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/93",
-    "working_days_open": 75
+    "working_days_open": 76
   },
   {
     "iid": "91",
@@ -6542,7 +6594,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/91",
-    "working_days_open": 82
+    "working_days_open": 83
   },
   {
     "iid": "90",
@@ -6560,7 +6612,7 @@
     "assignees": [],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/90",
-    "working_days_open": 84
+    "working_days_open": 85
   },
   {
     "iid": "89",
@@ -6580,7 +6632,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/89",
-    "working_days_open": 96
+    "working_days_open": 97
   },
   {
     "iid": "88",
@@ -6601,7 +6653,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/88",
-    "working_days_open": 96
+    "working_days_open": 97
   },
   {
     "iid": "87",
@@ -6622,7 +6674,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/87",
-    "working_days_open": 96
+    "working_days_open": 97
   },
   {
     "iid": "86",
@@ -6642,7 +6694,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/86",
-    "working_days_open": 97
+    "working_days_open": 98
   },
   {
     "iid": "85",
@@ -6662,7 +6714,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/85",
-    "working_days_open": 99
+    "working_days_open": 100
   },
   {
     "iid": "84",
@@ -6682,7 +6734,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/84",
-    "working_days_open": 99
+    "working_days_open": 100
   },
   {
     "iid": "83",
@@ -6702,7 +6754,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/83",
-    "working_days_open": 99
+    "working_days_open": 100
   },
   {
     "iid": "81",
@@ -6723,7 +6775,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/81",
-    "working_days_open": 111
+    "working_days_open": 112
   },
   {
     "iid": "80",
@@ -6744,7 +6796,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/80",
-    "working_days_open": 111
+    "working_days_open": 112
   },
   {
     "iid": "79",
@@ -6764,7 +6816,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/79",
-    "working_days_open": 111
+    "working_days_open": 112
   },
   {
     "iid": "78",
@@ -6785,7 +6837,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/78",
-    "working_days_open": 115
+    "working_days_open": 116
   },
   {
     "iid": "77",
@@ -6803,7 +6855,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/77",
-    "working_days_open": 126
+    "working_days_open": 127
   },
   {
     "iid": "76",
@@ -6823,7 +6875,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/76",
-    "working_days_open": 129
+    "working_days_open": 130
   },
   {
     "iid": "75",
@@ -6841,7 +6893,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/75",
-    "working_days_open": 132
+    "working_days_open": 133
   },
   {
     "iid": "74",
@@ -6857,7 +6909,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/74",
-    "working_days_open": 133
+    "working_days_open": 134
   },
   {
     "iid": "73",
@@ -6875,7 +6927,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/73",
-    "working_days_open": 134
+    "working_days_open": 135
   },
   {
     "iid": "72",
@@ -6895,7 +6947,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/72",
-    "working_days_open": 138
+    "working_days_open": 139
   },
   {
     "iid": "71",
@@ -6915,7 +6967,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/71",
-    "working_days_open": 142
+    "working_days_open": 143
   },
   {
     "iid": "70",
@@ -6933,7 +6985,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/70",
-    "working_days_open": 147
+    "working_days_open": 148
   },
   {
     "iid": "69",
@@ -6951,7 +7003,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/69",
-    "working_days_open": 147
+    "working_days_open": 148
   },
   {
     "iid": "68",
@@ -6969,7 +7021,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/68",
-    "working_days_open": 151
+    "working_days_open": 152
   },
   {
     "iid": "67",
@@ -6987,7 +7039,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/67",
-    "working_days_open": 155
+    "working_days_open": 156
   },
   {
     "iid": "65",
@@ -7005,7 +7057,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/65",
-    "working_days_open": 160
+    "working_days_open": 161
   },
   {
     "iid": "64",
@@ -7023,7 +7075,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/64",
-    "working_days_open": 162
+    "working_days_open": 163
   },
   {
     "iid": "63",
@@ -7043,7 +7095,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/63",
-    "working_days_open": 166
+    "working_days_open": 167
   },
   {
     "iid": "62",
@@ -7063,7 +7115,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/62",
-    "working_days_open": 170
+    "working_days_open": 171
   },
   {
     "iid": "60",
@@ -7081,7 +7133,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/60",
-    "working_days_open": 174
+    "working_days_open": 175
   },
   {
     "iid": "61",
@@ -7099,7 +7151,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/61",
-    "working_days_open": 174
+    "working_days_open": 175
   },
   {
     "iid": "58",
@@ -7119,7 +7171,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/58",
-    "working_days_open": 176
+    "working_days_open": 177
   },
   {
     "iid": "57",
@@ -7139,7 +7191,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/metadef/issues/57",
-    "working_days_open": 176
+    "working_days_open": 177
   },
   {
     "iid": "56",
@@ -7155,7 +7207,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/56",
-    "working_days_open": 177
+    "working_days_open": 178
   },
   {
     "iid": "54",
@@ -7175,7 +7227,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/metadef/issues/54",
-    "working_days_open": 185
+    "working_days_open": 186
   },
   {
     "iid": "53",
@@ -7195,7 +7247,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/53",
-    "working_days_open": 185
+    "working_days_open": 186
   },
   {
     "iid": "52",
@@ -7215,7 +7267,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/52",
-    "working_days_open": 185
+    "working_days_open": 186
   },
   {
     "iid": "51",
@@ -7234,7 +7286,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/51",
-    "working_days_open": 186
+    "working_days_open": 187
   },
   {
     "iid": "50",
@@ -7252,7 +7304,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/50",
-    "working_days_open": 187
+    "working_days_open": 188
   },
   {
     "iid": "49",
@@ -7270,7 +7322,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/49",
-    "working_days_open": 187
+    "working_days_open": 188
   },
   {
     "iid": "48",
@@ -7288,7 +7340,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/48",
-    "working_days_open": 188
+    "working_days_open": 189
   },
   {
     "iid": "47",
@@ -7304,7 +7356,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/47",
-    "working_days_open": 189
+    "working_days_open": 190
   },
   {
     "iid": "46",
@@ -7324,7 +7376,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/46",
-    "working_days_open": 189
+    "working_days_open": 190
   },
   {
     "iid": "45",
@@ -7344,7 +7396,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/45",
-    "working_days_open": 189
+    "working_days_open": 190
   },
   {
     "iid": "44",
@@ -7362,7 +7414,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/44",
-    "working_days_open": 190
+    "working_days_open": 191
   },
   {
     "iid": "43",
@@ -7380,7 +7432,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/43",
-    "working_days_open": 191
+    "working_days_open": 192
   },
   {
     "iid": "42",
@@ -7399,7 +7451,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/42",
-    "working_days_open": 192
+    "working_days_open": 193
   },
   {
     "iid": "41",
@@ -7417,7 +7469,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/41",
-    "working_days_open": 193
+    "working_days_open": 194
   },
   {
     "iid": "40",
@@ -7435,7 +7487,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/40",
-    "working_days_open": 195
+    "working_days_open": 196
   },
   {
     "iid": "39",
@@ -7453,7 +7505,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/39",
-    "working_days_open": 198
+    "working_days_open": 199
   },
   {
     "iid": "38",
@@ -7473,7 +7525,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/38",
-    "working_days_open": 198
+    "working_days_open": 199
   },
   {
     "iid": "37",
@@ -7493,7 +7545,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/37",
-    "working_days_open": 198
+    "working_days_open": 199
   },
   {
     "iid": "36",
@@ -7513,7 +7565,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/36",
-    "working_days_open": 198
+    "working_days_open": 199
   },
   {
     "iid": "35",
@@ -7531,7 +7583,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/35",
-    "working_days_open": 198
+    "working_days_open": 199
   },
   {
     "iid": "34",
@@ -7551,7 +7603,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/34",
-    "working_days_open": 200
+    "working_days_open": 201
   },
   {
     "iid": "33",
@@ -7571,7 +7623,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/33",
-    "working_days_open": 200
+    "working_days_open": 201
   },
   {
     "iid": "32",
@@ -7591,7 +7643,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/32",
-    "working_days_open": 200
+    "working_days_open": 201
   },
   {
     "iid": "31",
@@ -7607,7 +7659,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/31",
-    "working_days_open": 200
+    "working_days_open": 201
   },
   {
     "iid": "30",
@@ -7623,7 +7675,7 @@
     "assignees": [],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/30",
-    "working_days_open": 200
+    "working_days_open": 201
   },
   {
     "iid": "29",
@@ -7641,7 +7693,7 @@
     "assignees": [],
     "user_notes_count": 9,
     "web_url": "https://gitcode.com/cann/metadef/issues/29",
-    "working_days_open": 201
+    "working_days_open": 202
   },
   {
     "iid": "28",
@@ -7661,7 +7713,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/28",
-    "working_days_open": 202
+    "working_days_open": 203
   },
   {
     "iid": "27",
@@ -7681,7 +7733,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/27",
-    "working_days_open": 203
+    "working_days_open": 204
   },
   {
     "iid": "26",
@@ -7701,7 +7753,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/26",
-    "working_days_open": 203
+    "working_days_open": 204
   },
   {
     "iid": "25",
@@ -7721,7 +7773,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/25",
-    "working_days_open": 203
+    "working_days_open": 204
   },
   {
     "iid": "24",
@@ -7741,7 +7793,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/24",
-    "working_days_open": 203
+    "working_days_open": 204
   },
   {
     "iid": "23",
@@ -7761,7 +7813,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/23",
-    "working_days_open": 203
+    "working_days_open": 204
   },
   {
     "iid": "22",
@@ -7781,7 +7833,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/22",
-    "working_days_open": 203
+    "working_days_open": 204
   },
   {
     "iid": "21",
@@ -7799,7 +7851,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/21",
-    "working_days_open": 204
+    "working_days_open": 205
   },
   {
     "iid": "20",
@@ -7819,7 +7871,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/20",
-    "working_days_open": 206
+    "working_days_open": 207
   },
   {
     "iid": "19",
@@ -7839,7 +7891,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/19",
-    "working_days_open": 206
+    "working_days_open": 207
   },
   {
     "iid": "18",
@@ -7859,7 +7911,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/18",
-    "working_days_open": 206
+    "working_days_open": 207
   },
   {
     "iid": "17",
@@ -7879,7 +7931,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/17",
-    "working_days_open": 206
+    "working_days_open": 207
   },
   {
     "iid": "16",
@@ -7899,7 +7951,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/16",
-    "working_days_open": 206
+    "working_days_open": 207
   },
   {
     "iid": "15",
@@ -7919,7 +7971,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/15",
-    "working_days_open": 206
+    "working_days_open": 207
   },
   {
     "iid": "14",
@@ -7937,7 +7989,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/14",
-    "working_days_open": 206
+    "working_days_open": 207
   },
   {
     "iid": "13",
@@ -7957,7 +8009,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/13",
-    "working_days_open": 206
+    "working_days_open": 207
   },
   {
     "iid": "12",
@@ -7976,7 +8028,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/12",
-    "working_days_open": 206
+    "working_days_open": 207
   },
   {
     "iid": "11",
@@ -7996,7 +8048,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/11",
-    "working_days_open": 207
+    "working_days_open": 208
   },
   {
     "iid": "10",
@@ -8014,7 +8066,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/10",
-    "working_days_open": 207
+    "working_days_open": 208
   },
   {
     "iid": "8",
@@ -8030,7 +8082,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/metadef/issues/8",
-    "working_days_open": 208
+    "working_days_open": 209
   },
   {
     "iid": "7",
@@ -8048,7 +8100,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/7",
-    "working_days_open": 210
+    "working_days_open": 211
   },
   {
     "iid": "6",
@@ -8064,7 +8116,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/6",
-    "working_days_open": 213
+    "working_days_open": 214
   },
   {
     "iid": "5",
@@ -8080,7 +8132,7 @@
     "assignees": [],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/metadef/issues/5",
-    "working_days_open": 216
+    "working_days_open": 217
   },
   {
     "iid": "4",
@@ -8100,7 +8152,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/4",
-    "working_days_open": 216
+    "working_days_open": 217
   },
   {
     "iid": "2",
@@ -8116,7 +8168,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/metadef/issues/2",
-    "working_days_open": 223
+    "working_days_open": 224
   },
   {
     "iid": "1",
@@ -8132,6 +8184,6 @@
     "assignees": [],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/metadef/issues/1",
-    "working_days_open": 237
+    "working_days_open": 238
   }
 ]
