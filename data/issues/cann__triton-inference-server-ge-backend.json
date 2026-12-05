@@ -1,5 +1,59 @@
 [
   {
+    "iid": "89",
+    "state": "opened",
+    "created_at": "2026-12-05",
+    "closed_at": "",
+    "author": "brunhild_0920",
+    "author_id": "6b0170e57eb0be5dc83857d1",
+    "title": "[Bug-Report|缺陷反馈]: CANN开发者共建计划--model_state.cpp 中 ParseModelConfig 丢弃多处 TRITONSERVER_Error* 导致对象泄漏与带错初始化",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/issues/89",
+    "working_days_open": 0
+  },
+  {
+    "iid": "88",
+    "state": "opened",
+    "created_at": "2026-12-05",
+    "closed_at": "",
+    "author": "lingmo_2013",
+    "author_id": "6b0650c0c69c045bfaac0944",
+    "title": "[Bug-Report|缺陷反馈]: CANN开发者共建计划--scheduler.cpp 中 GetRunningCount 直接调用 group_instances.at(group_id) 缺少存在性判断致异常崩溃",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "guoyiwei1111"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/issues/88",
+    "working_days_open": 0
+  },
+  {
+    "iid": "87",
+    "state": "closed",
+    "created_at": "2026-12-05",
+    "closed_at": "2026-12-05",
+    "author": "chenge1",
+    "author_id": "69b8b2b9b21ac22de68bb41b",
+    "title": "[Documentation|文档反馈]: 三处 Triton 启动示例把花括号传入模型仓库路径",
+    "labels": [
+      "documentation"
+    ],
+    "issue_type": "文档",
+    "issue_state": "已完成",
+    "assignees": [
+      "chenge1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/issues/87",
+    "working_days_open": 0
+  },
+  {
     "iid": "86",
     "state": "closed",
     "created_at": "2026-12-04",
@@ -33,7 +87,7 @@
     "assignees": [
       "gxhgxh2475698"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/issues/85",
     "working_days_open": 1
   },

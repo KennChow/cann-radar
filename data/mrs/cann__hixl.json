@@ -1,5 +1,87 @@
 [
   {
+    "iid": 1703,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat]: transfer args pool 改为 client 粒度、无锁并按连接类型映射",
+    "created_at": "2026-12-05",
+    "updated_at": "2026-12-05",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "zhaozhihui",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1703",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "stat/needs-squash"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1702,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: check Python LLM-DataDist parameters (#1054)",
+    "created_at": "2026-12-05",
+    "updated_at": "2026-12-05",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "lugang11",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1702",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1054"
+    ]
+  },
+  {
+    "iid": 1701,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: include gzip-compressed plogs in the HIXL timeline",
+    "created_at": "2026-12-05",
+    "updated_at": "2026-12-05",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Qianqiuer",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1701",
+    "labels": [
+      "ai-co-authored",
+      "cann-cla/yes",
+      "ci-pipeline-failed",
+      "ai-includes-code",
+      "ai-compliance-failed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1144"
+    ]
+  },
+  {
+    "iid": 1700,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat]: 支持按需开启 transfer args pool 并限制最大在途 desc 数",
+    "created_at": "2026-12-05",
+    "updated_at": "2026-12-05",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "zhaozhihui",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1700",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
     "iid": 1699,
     "state": "merged",
     "draft": false,
@@ -185,15 +267,15 @@
     "draft": false,
     "title": "[docs]: document 16-card fullmesh dst_eid and fix codecheck",
     "created_at": "2026-12-03",
-    "updated_at": "2026-12-04",
+    "updated_at": "2026-12-05",
     "merged_at": "",
     "closed_at": "",
     "author": "lugang11",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1690",
     "labels": [
       "stat/needs-squash",
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "cann-cla/yes"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -204,15 +286,15 @@
     "draft": false,
     "title": "[docs]: document 16-card fullmesh dst_eid and fix codecheck",
     "created_at": "2026-12-03",
-    "updated_at": "2026-12-04",
+    "updated_at": "2026-12-05",
     "merged_at": "",
     "closed_at": "",
     "author": "lugang11",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1689",
     "labels": [
       "stat/needs-squash",
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "cann-cla/yes"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -796,7 +878,7 @@
     "draft": false,
     "title": "[feat]: 支持按句柄导出/导入增量元数据",
     "created_at": "2026-12-01",
-    "updated_at": "2026-12-04",
+    "updated_at": "2026-12-05",
     "merged_at": "",
     "closed_at": "",
     "author": "tangjie66",

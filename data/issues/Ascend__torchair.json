@@ -1,5 +1,63 @@
 [
   {
+    "iid": "1097",
+    "state": "opened",
+    "created_at": "2026-12-05",
+    "closed_at": "",
+    "author": "wangzitao_leo",
+    "author_id": "688196a235dc04365328b7bc",
+    "title": "[Feature]: npu_quant_matmul 图模式支持 HIFLOAT4",
+    "labels": [
+      "feature",
+      "requirement",
+      "module: graph-mode"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "TODO",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1097",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1096",
+    "state": "opened",
+    "created_at": "2026-12-05",
+    "closed_at": "",
+    "author": "liuzhuya",
+    "author_id": "672ad2f042621b0ea59a4e87",
+    "title": "[Bug]: 部分环境下静态kernel编译失败",
+    "labels": [
+      "bug"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "TODO",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1096",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1095",
+    "state": "closed",
+    "created_at": "2026-12-05",
+    "closed_at": "2026-12-05",
+    "author": "ling-DT",
+    "author_id": "6822c1d1096b0e7b44aa5974",
+    "title": "CV epilogue reusing MatMul input bypasses non-contiguous access validation",
+    "labels": [
+      "resolved"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "DONE",
+    "assignees": [
+      "ling-DT"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1095",
+    "working_days_open": 0
+  },
+  {
     "iid": "1094",
     "state": "closed",
     "created_at": "2026-12-04",

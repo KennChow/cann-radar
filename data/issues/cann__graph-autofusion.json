@@ -1,5 +1,73 @@
 [
   {
+    "iid": "552",
+    "state": "opened",
+    "created_at": "2026-12-05",
+    "closed_at": "",
+    "author": "meijunzhuge",
+    "author_id": "6b017d751060561c16ce6dd5",
+    "title": "[Bug-Report|缺陷反馈]: CANN开发者共建计划--concat_group_partitioner.cpp 中 bool 函数 InputHasTransposeOrReduce 混用 GE_CHECK_NOTNULL 致判空反转",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/552",
+    "working_days_open": 0
+  },
+  {
+    "iid": "551",
+    "state": "opened",
+    "created_at": "2026-12-05",
+    "closed_at": "",
+    "author": "luohacker_0901",
+    "author_id": "6b03b8f0f156634e11e950e8",
+    "title": "[Bug-Report|缺陷反馈]: CANN开发者共建计划--test_sk_node.cpp 几处 snprintf_s 把 count 写成了 destMax 会直接返回 -1",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/551",
+    "working_days_open": 0
+  },
+  {
+    "iid": "550",
+    "state": "opened",
+    "created_at": "2026-12-05",
+    "closed_at": "",
+    "author": "ling-DT",
+    "author_id": "6822c1d1096b0e7b44aa5974",
+    "title": "[Performance] HF32 单 M 块大权重场景扩大 L1 K 分块以减少搬运循环",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/550",
+    "working_days_open": 0
+  },
+  {
+    "iid": "549",
+    "state": "opened",
+    "created_at": "2026-12-05",
+    "closed_at": "",
+    "author": "chenge1",
+    "author_id": "69b8b2b9b21ac22de68bb41b",
+    "title": "[Documentation|文档反馈]: Docker 部署指南给出的最低版本不支持 --platform",
+    "labels": [
+      "documentation"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "chenge1"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/549",
+    "working_days_open": 0
+  },
+  {
     "iid": "548",
     "state": "opened",
     "created_at": "2026-12-05",
@@ -1555,9 +1623,9 @@
   },
   {
     "iid": "463",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-14",
-    "closed_at": "",
+    "closed_at": "2026-12-05",
     "author": "yelongjian",
     "author_id": "68c76fbe82ee0b00674fab05",
     "title": "[Bug-Report|缺陷反馈]:新增代码未增加代码llt覆盖",
@@ -1565,7 +1633,7 @@
       "bug-report"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "yelongjian",
       "tourse"
