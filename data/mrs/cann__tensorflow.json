@@ -1,18 +1,38 @@
 [
   {
+    "iid": 197,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(npu_device): 默认关闭 local FMK op，避免 TF 算子走 AICPU FMK kernel 崩溃",
+    "created_at": "2026-12-06",
+    "updated_at": "2026-12-06",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "zhou-liang1027",
+    "web_url": "https://gitcode.com/cann/tensorflow/merge_requests/197",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "158"
+    ]
+  },
+  {
     "iid": 196,
     "state": "opened",
     "draft": false,
     "title": "docs: clarify recursive TensorFlow project migration",
     "created_at": "2026-12-04",
-    "updated_at": "2026-12-04",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "chenge1",
     "web_url": "https://gitcode.com/cann/tensorflow/merge_requests/196",
     "labels": [
       "cann-cla/yes",
-      "ci-pipeline-failed"
+      "ci-pipeline-passed"
     ],
     "working_days_open": 1,
     "e2e_issues": [
@@ -21,13 +41,13 @@
   },
   {
     "iid": 195,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(convert_tf2npu): reject output paths resolving inside input",
     "created_at": "2026-12-04",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-06",
     "author": "2301_80657784",
     "web_url": "https://gitcode.com/cann/tensorflow/merge_requests/195",
     "labels": [

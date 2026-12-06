@@ -1,5 +1,44 @@
 [
   {
+    "iid": 6693,
+    "state": "opened",
+    "draft": false,
+    "title": "perf: 优化 AF 运行时执行路径",
+    "created_at": "2026-12-06",
+    "updated_at": "2026-12-06",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "xiebangrui2025",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6693",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6692,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(file_utils): GetBinDataFromFile 校验 tellg() 与 uint32_t 上限",
+    "created_at": "2026-12-06",
+    "updated_at": "2026-12-06",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hw_0086_hrf",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6692",
+    "labels": [
+      "ci-pipeline-failed",
+      "stat/needs-squash",
+      "cann-cla/no"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1038"
+    ]
+  },
+  {
     "iid": 6691,
     "state": "opened",
     "draft": false,
@@ -61,13 +100,13 @@
   },
   {
     "iid": 6688,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(file_utils): GetBinDataFromFile 校验 tellg() 与 uint32_t 上限",
     "created_at": "2026-12-05",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-06",
     "author": "hw_0086_hrf",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6688",
     "labels": [
@@ -104,15 +143,15 @@
     "draft": false,
     "title": "【PR】:  sync develop to master 20261205",
     "created_at": "2026-12-05",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "Jett_Woo",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6686",
     "labels": [
+      "ci-pipeline-passed",
       "stat/needs-squash",
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "cann-cla/yes"
     ],
     "working_days_open": 0,
     "e2e_issues": []
@@ -517,13 +556,13 @@
   },
   {
     "iid": 6665,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "docs: use an absolute path for DataFlow resource configuration",
     "created_at": "2026-12-04",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-06",
     "author": "chenge1",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6665",
     "labels": [
@@ -1586,7 +1625,7 @@
     "draft": false,
     "title": "fix: 优化 EagerOpExecutionContext 中输出张量内存分配逻辑",
     "created_at": "2026-12-03",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "Chang-an-HW",
@@ -1594,6 +1633,7 @@
     "labels": [
       "enhancement",
       "lgtm",
+      "ci-pipeline-passed",
       "cann-cla/yes",
       "approved"
     ],
@@ -3520,15 +3560,15 @@
     "draft": false,
     "title": "docs: 更新自定义算子样例导航和发布链接",
     "created_at": "2026-12-01",
-    "updated_at": "2026-12-04",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "Chang-an-HW",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6517",
     "labels": [
+      "stat/needs-squash",
       "cann-cla/yes",
-      "ci-pipeline-failed",
-      "stat/needs-squash"
+      "ci-pipeline-passed"
     ],
     "working_days_open": 4,
     "e2e_issues": []
@@ -4417,7 +4457,7 @@
     "draft": false,
     "title": "feat: add GE multi-stream advisor CLI and companion skill example",
     "created_at": "2026-12-01",
-    "updated_at": "2026-12-04",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "zhangfan_hanq",
@@ -4425,7 +4465,7 @@
     "labels": [
       "enhancement",
       "cann-cla/yes",
-      "ci-pipeline-failed"
+      "ci-pipeline-passed"
     ],
     "working_days_open": 4,
     "e2e_issues": []
@@ -5312,7 +5352,7 @@
     "draft": false,
     "title": "docs: fix broken AttrValueType relative link in bilingual set_input_attr docs",
     "created_at": "2026-11-30",
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "GitCode_xixi",
@@ -5498,7 +5538,7 @@
     "draft": false,
     "title": "fix(test): validate -j and --cann_3rd_lib_path in tests/run_test.sh",
     "created_at": "2026-11-29",
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "GitCode_xixi",
@@ -17366,13 +17406,14 @@
     "draft": false,
     "title": "【feat】: 融合Pass替换图新节点支持自定义命名",
     "created_at": "2026-11-07",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "kantao1",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5848",
     "labels": [
       "enhancement",
+      "stat/needs-squash",
       "cann-cla/yes"
     ],
     "working_days_open": 20,
@@ -42261,7 +42302,7 @@
     "draft": true,
     "title": "【wip】: testut",
     "created_at": "2026-08-29",
-    "updated_at": "2026-12-04",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "SeasonChu",

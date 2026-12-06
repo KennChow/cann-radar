@@ -1,5 +1,104 @@
 [
   {
+    "iid": 1708,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(example): decoder 循环 malloc 失败时释放已分配块并退出",
+    "created_at": "2026-12-06",
+    "updated_at": "2026-12-06",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_pyX6elFL",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1708",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1146"
+    ]
+  },
+  {
+    "iid": 1707,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(example): d2rd 清理路径非中断 + ParseArgs stoi 补异常捕获",
+    "created_at": "2026-12-06",
+    "updated_at": "2026-12-06",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_pyX6elFL",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1707",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1147"
+    ]
+  },
+  {
+    "iid": 1706,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat]: pool async completion flags and add in-flight notify wait",
+    "created_at": "2026-12-06",
+    "updated_at": "2026-12-06",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "zhaozhihui",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1706",
+    "labels": [
+      "cann-cla/no",
+      "stat/needs-squash",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1705,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: skip directories when resolving benchmark executables",
+    "created_at": "2026-12-06",
+    "updated_at": "2026-12-06",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Qianqiuer",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1705",
+    "labels": [
+      "ai-co-authored",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1704,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: report failed communication plots with their CSV path",
+    "created_at": "2026-12-06",
+    "updated_at": "2026-12-06",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Qianqiuer",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1704",
+    "labels": [
+      "ai-co-authored",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
     "iid": 1703,
     "state": "opened",
     "draft": false,
@@ -45,17 +144,17 @@
     "draft": false,
     "title": "[bugfix]: include gzip-compressed plogs in the HIXL timeline",
     "created_at": "2026-12-05",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "Qianqiuer",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1701",
     "labels": [
-      "ai-co-authored",
       "cann-cla/yes",
-      "ci-pipeline-failed",
-      "ai-includes-code",
-      "ai-compliance-failed"
+      "ai-compliance-successful",
+      "ci-pipeline-passed",
+      "ai-co-authored",
+      "ai-includes-code"
     ],
     "working_days_open": 0,
     "e2e_issues": [
@@ -878,14 +977,14 @@
     "draft": false,
     "title": "[feat]: 支持按句柄导出/导入增量元数据",
     "created_at": "2026-12-01",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "tangjie66",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1660",
     "labels": [
-      "ci-pipeline-failed",
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "ci-pipeline-failed"
     ],
     "working_days_open": 4,
     "e2e_issues": []

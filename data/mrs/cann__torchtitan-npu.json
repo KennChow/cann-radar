@@ -1,5 +1,22 @@
 [
   {
+    "iid": 1488,
+    "state": "closed",
+    "draft": false,
+    "title": "fix(CI): 对齐 NPU Smoke 300s 执行预算与 90s 分布式握手超时",
+    "created_at": "2026-12-06",
+    "updated_at": "2026-12-06",
+    "merged_at": "",
+    "closed_at": "2026-12-06",
+    "author": "depeng1994",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1488",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "59"
+    ]
+  },
+  {
     "iid": 1487,
     "state": "opened",
     "draft": false,
@@ -26,14 +43,15 @@
     "draft": false,
     "title": "[fix] Release Block MX grouped activations under FullAC",
     "created_at": "2026-12-05",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "xuyujun",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1486",
     "labels": [
+      "ci-pipeline-failed",
       "cann-cla/yes",
-      "ci-pipeline-failed"
+      "stat/needs-squash"
     ],
     "working_days_open": 0,
     "e2e_issues": []
@@ -82,7 +100,7 @@
     "draft": true,
     "title": "[WIP][feat] Profile DeepSeek V4.1 remat regions under an 80% NPU memory budget",
     "created_at": "2026-12-04",
-    "updated_at": "2026-12-04",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "mystri",
@@ -176,7 +194,7 @@
     "draft": false,
     "title": "refactor(numerics): precompile log parsing regexes at module scope",
     "created_at": "2026-12-04",
-    "updated_at": "2026-12-04",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "GitCode_xixi",
@@ -326,7 +344,7 @@
     "draft": false,
     "title": "[fix] 修复非有限指标导致的无效精度对齐 JSON 报告",
     "created_at": "2026-12-03",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "merged_at": "",
     "closed_at": "",
     "author": "zhihengyan",
