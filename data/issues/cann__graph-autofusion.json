@@ -1,5 +1,217 @@
 [
   {
+    "iid": "569",
+    "state": "opened",
+    "created_at": "2026-12-10",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug-Report|缺陷反馈]: graph_autofusion 安装与自定义安装脚本在 stdin EOF 下死循环",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "GitCode_xixi"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/569",
+    "working_days_open": 1
+  },
+  {
+    "iid": "568",
+    "state": "opened",
+    "created_at": "2026-12-09",
+    "closed_at": "",
+    "author": "wei_shi",
+    "author_id": "687f05b379db6d209b3b024b",
+    "title": "[Bug-Report|缺陷反馈]: 比较算子 tmp 估算与设备端实现不一致，int32 比较分块起点未 32B 对齐",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "wei_shi"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/568",
+    "working_days_open": 2
+  },
+  {
+    "iid": "567",
+    "state": "opened",
+    "created_at": "2026-12-09",
+    "closed_at": "",
+    "author": "ekinoxe",
+    "author_id": "6752e1398d47db4cdc2db0ad",
+    "title": "[Experience Request|体验需求]: 缺少L0UB路径的2201设备是否支持自动CV融合",
+    "labels": [
+      "requirement"
+    ],
+    "issue_type": "需求",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/567",
+    "working_days_open": 2
+  },
+  {
+    "iid": "566",
+    "state": "opened",
+    "created_at": "2026-12-09",
+    "closed_at": "",
+    "author": "JaydenChu",
+    "author_id": "691533f02c45f3776b17424a",
+    "title": "[Bug][Autofuse] SIMT IndirectLoad 写入 UB 的输出未纳入宿主侧 tiling，缓冲区尺寸为 0 导致 gather 结果被覆盖",
+    "labels": [],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "JaydenChu"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/566",
+    "working_days_open": 2
+  },
+  {
+    "iid": "565",
+    "state": "opened",
+    "created_at": "2026-12-09",
+    "closed_at": "",
+    "author": "gcw_VrYdxeoU",
+    "author_id": "6ab23046910204362ec4be69",
+    "title": "[Bug-Report|缺陷反馈]: 修复共享标量广播导致 RandInt low/high 无法折叠为标量的问题",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "gcw_VrYdxeoU"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/565",
+    "working_days_open": 2
+  },
+  {
+    "iid": "564",
+    "state": "opened",
+    "created_at": "2026-12-09",
+    "closed_at": "",
+    "author": "zqmin",
+    "author_id": "6719bf054af15e11abd4951d",
+    "title": "[Bug][Autofuse] ReduceInitInnerTail 超限退路按 inner_r_align 计算行偏移，大 tile 尾块从第 2 行起组内尾部未补零",
+    "labels": [],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "zqmin"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/564",
+    "working_days_open": 2
+  },
+  {
+    "iid": "563",
+    "state": "closed",
+    "created_at": "2026-12-09",
+    "closed_at": "2026-12-09",
+    "author": "wangdingjun",
+    "author_id": "6a05b5a9c96a6900fc0e1237",
+    "title": "[Bug-Report|缺陷反馈]: ReciprocalExtend 在 Duplicate 之后无 PipeBarrie，导致 Div 读到临时缓冲旧值",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "已完成",
+    "assignees": [
+      "wangdingjun"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/563",
+    "working_days_open": 2
+  },
+  {
+    "iid": "562",
+    "state": "opened",
+    "created_at": "2026-12-09",
+    "closed_at": "",
+    "author": "gcw_V3YyYBt1",
+    "author_id": "68ef093cdf95a9103a88e723",
+    "title": "[Bug-Report|缺陷反馈]: 归约结果被多处引用的结构被误判为归一化环路，切分后多核任务断言失败",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "gcw_V3YyYBt1"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/562",
+    "working_days_open": 2
+  },
+  {
+    "iid": "561",
+    "state": "opened",
+    "created_at": "2026-12-09",
+    "closed_at": "",
+    "author": "wj1026",
+    "author_id": "6a914a5a8f7645779627b84e",
+    "title": "[Bug-Report|缺陷反馈]: 动态 MM N 轴广播融合分块过细导致性能劣化",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "wj1026"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/561",
+    "working_days_open": 2
+  },
+  {
+    "iid": "560",
+    "state": "closed",
+    "created_at": "2026-12-09",
+    "closed_at": "2026-12-09",
+    "author": "zqmin",
+    "author_id": "6719bf054af15e11abd4951d",
+    "title": "[Bug][Autofuse][9.3.0] ReduceInit 按列块补 padding 时 repeat 次数被截断，行数超过 255 时尾块部分行未补零",
+    "labels": [],
+    "issue_type": "缺陷",
+    "issue_state": "已完成",
+    "assignees": [
+      "zqmin"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/560",
+    "working_days_open": 2
+  },
+  {
+    "iid": "559",
+    "state": "opened",
+    "created_at": "2026-12-09",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug-Report|缺陷反馈]: scripts/init_env.sh 未校验 --chip-type 与 --install-path 选项参数值",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "GitCode_xixi"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/559",
+    "working_days_open": 2
+  },
+  {
     "iid": "558",
     "state": "opened",
     "created_at": "2026-12-09",
@@ -17,7 +229,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/558",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "557",
@@ -35,7 +247,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/557",
-    "working_days_open": 2
+    "working_days_open": 3
   },
   {
     "iid": "556",
@@ -55,7 +267,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/556",
-    "working_days_open": 2
+    "working_days_open": 3
   },
   {
     "iid": "555",
@@ -75,7 +287,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/555",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "554",
@@ -95,7 +307,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/554",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "553",
@@ -113,7 +325,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/553",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "552",
@@ -131,7 +343,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/552",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "551",
@@ -149,7 +361,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/551",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "550",
@@ -167,7 +379,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/550",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "549",
@@ -187,7 +399,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/549",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "548",
@@ -205,7 +417,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/548",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "547",
@@ -223,7 +435,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/547",
-    "working_days_open": 4
+    "working_days_open": 5
   },
   {
     "iid": "546",
@@ -241,7 +453,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/546",
-    "working_days_open": 4
+    "working_days_open": 5
   },
   {
     "iid": "545",
@@ -261,7 +473,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/545",
-    "working_days_open": 4
+    "working_days_open": 5
   },
   {
     "iid": "544",
@@ -281,7 +493,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/544",
-    "working_days_open": 5
+    "working_days_open": 6
   },
   {
     "iid": "543",
@@ -299,7 +511,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/543",
-    "working_days_open": 5
+    "working_days_open": 6
   },
   {
     "iid": "542",
@@ -320,7 +532,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/542",
-    "working_days_open": 5
+    "working_days_open": 6
   },
   {
     "iid": "541",
@@ -340,7 +552,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/541",
-    "working_days_open": 5
+    "working_days_open": 6
   },
   {
     "iid": "540",
@@ -360,7 +572,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/540",
-    "working_days_open": 6
+    "working_days_open": 7
   },
   {
     "iid": "539",
@@ -378,7 +590,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/539",
-    "working_days_open": 7
+    "working_days_open": 8
   },
   {
     "iid": "538",
@@ -396,7 +608,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/538",
-    "working_days_open": 7
+    "working_days_open": 8
   },
   {
     "iid": "537",
@@ -414,7 +626,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/537",
-    "working_days_open": 7
+    "working_days_open": 8
   },
   {
     "iid": "536",
@@ -432,7 +644,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/536",
-    "working_days_open": 7
+    "working_days_open": 8
   },
   {
     "iid": "535",
@@ -450,7 +662,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/535",
-    "working_days_open": 7
+    "working_days_open": 8
   },
   {
     "iid": "534",
@@ -468,7 +680,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/534",
-    "working_days_open": 7
+    "working_days_open": 8
   },
   {
     "iid": "533",
@@ -486,7 +698,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/533",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "532",
@@ -504,7 +716,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/532",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "531",
@@ -522,7 +734,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/531",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "530",
@@ -543,7 +755,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/530",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "529",
@@ -561,7 +773,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/529",
-    "working_days_open": 10
+    "working_days_open": 11
   },
   {
     "iid": "526",
@@ -579,7 +791,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/526",
-    "working_days_open": 10
+    "working_days_open": 11
   },
   {
     "iid": "525",
@@ -599,7 +811,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/525",
-    "working_days_open": 11
+    "working_days_open": 12
   },
   {
     "iid": "524",
@@ -619,7 +831,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/524",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "523",
@@ -637,7 +849,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/523",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "522",
@@ -655,7 +867,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/522",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "521",
@@ -673,7 +885,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/521",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "520",
@@ -691,7 +903,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/520",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "519",
@@ -709,7 +921,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/519",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "518",
@@ -727,7 +939,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/518",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "517",
@@ -745,7 +957,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/517",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "516",
@@ -765,7 +977,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/516",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "515",
@@ -785,7 +997,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/515",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "514",
@@ -805,7 +1017,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/514",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "513",
@@ -825,7 +1037,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/513",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "512",
@@ -845,7 +1057,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/512",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "511",
@@ -863,7 +1075,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/511",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "510",
@@ -881,7 +1093,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/510",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "509",
@@ -899,7 +1111,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/509",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "508",
@@ -917,7 +1129,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/508",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "507",
@@ -935,7 +1147,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/507",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "506",
@@ -953,7 +1165,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/506",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "505",
@@ -971,7 +1183,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/505",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "504",
@@ -989,7 +1201,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/504",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "503",
@@ -1007,7 +1219,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/503",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "502",
@@ -1025,7 +1237,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/502",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "501",
@@ -1043,7 +1255,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/501",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "500",
@@ -1061,7 +1273,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/500",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "499",
@@ -1081,7 +1293,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/499",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "498",
@@ -1101,7 +1313,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/498",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "497",
@@ -1119,7 +1331,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/497",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "496",
@@ -1137,7 +1349,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/496",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "495",
@@ -1157,7 +1369,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/495",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "494",
@@ -1175,7 +1387,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/494",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "493",
@@ -1193,7 +1405,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/493",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "492",
@@ -1211,7 +1423,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/492",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "491",
@@ -1231,7 +1443,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/491",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "490",
@@ -1251,7 +1463,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/490",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "489",
@@ -1271,7 +1483,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/489",
-    "working_days_open": 14
+    "working_days_open": 15
   },
   {
     "iid": "488",
@@ -1291,7 +1503,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/488",
-    "working_days_open": 14
+    "working_days_open": 15
   },
   {
     "iid": "487",
@@ -1311,7 +1523,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/487",
-    "working_days_open": 14
+    "working_days_open": 15
   },
   {
     "iid": "486",
@@ -1331,7 +1543,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/486",
-    "working_days_open": 14
+    "working_days_open": 15
   },
   {
     "iid": "485",
@@ -1349,7 +1561,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/485",
-    "working_days_open": 14
+    "working_days_open": 15
   },
   {
     "iid": "484",
@@ -1367,7 +1579,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/484",
-    "working_days_open": 14
+    "working_days_open": 15
   },
   {
     "iid": "483",
@@ -1388,7 +1600,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/483",
-    "working_days_open": 15
+    "working_days_open": 16
   },
   {
     "iid": "482",
@@ -1406,7 +1618,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/482",
-    "working_days_open": 15
+    "working_days_open": 16
   },
   {
     "iid": "481",
@@ -1424,7 +1636,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/481",
-    "working_days_open": 15
+    "working_days_open": 16
   },
   {
     "iid": "480",
@@ -1444,7 +1656,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/480",
-    "working_days_open": 15
+    "working_days_open": 16
   },
   {
     "iid": "479",
@@ -1464,7 +1676,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/479",
-    "working_days_open": 15
+    "working_days_open": 16
   },
   {
     "iid": "478",
@@ -1482,7 +1694,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/478",
-    "working_days_open": 15
+    "working_days_open": 16
   },
   {
     "iid": "477",
@@ -1502,7 +1714,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/477",
-    "working_days_open": 16
+    "working_days_open": 17
   },
   {
     "iid": "476",
@@ -1520,7 +1732,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/476",
-    "working_days_open": 16
+    "working_days_open": 17
   },
   {
     "iid": "475",
@@ -1538,7 +1750,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/475",
-    "working_days_open": 16
+    "working_days_open": 17
   },
   {
     "iid": "474",
@@ -1556,7 +1768,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/474",
-    "working_days_open": 16
+    "working_days_open": 17
   },
   {
     "iid": "473",
@@ -1577,7 +1789,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/473",
-    "working_days_open": 16
+    "working_days_open": 17
   },
   {
     "iid": "472",
@@ -1599,7 +1811,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/472",
-    "working_days_open": 16
+    "working_days_open": 17
   },
   {
     "iid": "471",
@@ -1620,7 +1832,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/471",
-    "working_days_open": 17
+    "working_days_open": 18
   },
   {
     "iid": "470",
@@ -1638,7 +1850,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/470",
-    "working_days_open": 17
+    "working_days_open": 18
   },
   {
     "iid": "469",
@@ -1659,7 +1871,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/469",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "468",
@@ -1680,7 +1892,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/468",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "467",
@@ -1701,7 +1913,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/467",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "466",
@@ -1719,7 +1931,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/466",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "465",
@@ -1737,7 +1949,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/465",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "464",
@@ -1755,7 +1967,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/464",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "463",
@@ -1776,7 +1988,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/463",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "462",
@@ -1796,7 +2008,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/462",
-    "working_days_open": 20
+    "working_days_open": 21
   },
   {
     "iid": "461",
@@ -1816,7 +2028,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/461",
-    "working_days_open": 21
+    "working_days_open": 22
   },
   {
     "iid": "460",
@@ -1837,7 +2049,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/460",
-    "working_days_open": 22
+    "working_days_open": 23
   },
   {
     "iid": "459",
@@ -1857,7 +2069,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/459",
-    "working_days_open": 24
+    "working_days_open": 25
   },
   {
     "iid": "458",
@@ -1878,7 +2090,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/458",
-    "working_days_open": 26
+    "working_days_open": 27
   },
   {
     "iid": "457",
@@ -1899,7 +2111,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/457",
-    "working_days_open": 26
+    "working_days_open": 27
   },
   {
     "iid": "456",
@@ -1920,7 +2132,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/456",
-    "working_days_open": 27
+    "working_days_open": 28
   },
   {
     "iid": "455",
@@ -1940,7 +2152,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/455",
-    "working_days_open": 27
+    "working_days_open": 28
   },
   {
     "iid": "454",
@@ -1961,7 +2173,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/454",
-    "working_days_open": 28
+    "working_days_open": 29
   },
   {
     "iid": "453",
@@ -1979,7 +2191,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/453",
-    "working_days_open": 28
+    "working_days_open": 29
   },
   {
     "iid": "452",
@@ -1999,7 +2211,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/452",
-    "working_days_open": 28
+    "working_days_open": 29
   },
   {
     "iid": "451",
@@ -2020,7 +2232,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/451",
-    "working_days_open": 28
+    "working_days_open": 29
   },
   {
     "iid": "450",
@@ -2038,7 +2250,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/450",
-    "working_days_open": 29
+    "working_days_open": 30
   },
   {
     "iid": "449",
@@ -2054,9 +2266,9 @@
     "assignees": [
       "wsnidie1"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/449",
-    "working_days_open": 29
+    "working_days_open": 30
   },
   {
     "iid": "448",
@@ -2074,7 +2286,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/448",
-    "working_days_open": 29
+    "working_days_open": 30
   },
   {
     "iid": "447",
@@ -2090,9 +2302,9 @@
     "assignees": [
       "hujiawen_kaven"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/447",
-    "working_days_open": 29
+    "working_days_open": 30
   },
   {
     "iid": "446",
@@ -2110,7 +2322,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/446",
-    "working_days_open": 29
+    "working_days_open": 30
   },
   {
     "iid": "445",
@@ -2128,7 +2340,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/445",
-    "working_days_open": 29
+    "working_days_open": 30
   },
   {
     "iid": "444",
@@ -2146,7 +2358,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/444",
-    "working_days_open": 29
+    "working_days_open": 30
   },
   {
     "iid": "443",
@@ -2164,7 +2376,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/443",
-    "working_days_open": 29
+    "working_days_open": 30
   },
   {
     "iid": "442",
@@ -2180,9 +2392,9 @@
     "assignees": [
       "wsnidie1"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/442",
-    "working_days_open": 29
+    "working_days_open": 30
   },
   {
     "iid": "441",
@@ -2202,7 +2414,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/441",
-    "working_days_open": 29
+    "working_days_open": 30
   },
   {
     "iid": "440",
@@ -2222,7 +2434,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/440",
-    "working_days_open": 29
+    "working_days_open": 30
   },
   {
     "iid": "439",
@@ -2240,7 +2452,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/439",
-    "working_days_open": 30
+    "working_days_open": 31
   },
   {
     "iid": "438",
@@ -2260,7 +2472,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/438",
-    "working_days_open": 30
+    "working_days_open": 31
   },
   {
     "iid": "437",
@@ -2280,7 +2492,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/437",
-    "working_days_open": 30
+    "working_days_open": 31
   },
   {
     "iid": "436",
@@ -2300,7 +2512,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/436",
-    "working_days_open": 30
+    "working_days_open": 31
   },
   {
     "iid": "435",
@@ -2320,7 +2532,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/435",
-    "working_days_open": 30
+    "working_days_open": 31
   },
   {
     "iid": "434",
@@ -2340,7 +2552,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/434",
-    "working_days_open": 30
+    "working_days_open": 31
   },
   {
     "iid": "433",
@@ -2358,7 +2570,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/433",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "432",
@@ -2378,7 +2590,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/432",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "431",
@@ -2397,7 +2609,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/431",
-    "working_days_open": 35
+    "working_days_open": 36
   },
   {
     "iid": "430",
@@ -2415,7 +2627,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/430",
-    "working_days_open": 35
+    "working_days_open": 36
   },
   {
     "iid": "429",
@@ -2435,7 +2647,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/429",
-    "working_days_open": 35
+    "working_days_open": 36
   },
   {
     "iid": "428",
@@ -2454,7 +2666,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/428",
-    "working_days_open": 36
+    "working_days_open": 37
   },
   {
     "iid": "427",
@@ -2473,7 +2685,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/427",
-    "working_days_open": 36
+    "working_days_open": 37
   },
   {
     "iid": "426",
@@ -2491,7 +2703,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/426",
-    "working_days_open": 36
+    "working_days_open": 37
   },
   {
     "iid": "425",
@@ -2512,7 +2724,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/425",
-    "working_days_open": 36
+    "working_days_open": 37
   },
   {
     "iid": "424",
@@ -2530,7 +2742,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/424",
-    "working_days_open": 36
+    "working_days_open": 37
   },
   {
     "iid": "423",
@@ -2548,7 +2760,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/423",
-    "working_days_open": 36
+    "working_days_open": 37
   },
   {
     "iid": "422",
@@ -2568,7 +2780,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/422",
-    "working_days_open": 36
+    "working_days_open": 37
   },
   {
     "iid": "421",
@@ -2589,7 +2801,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/421",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "419",
@@ -2608,7 +2820,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/419",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "418",
@@ -2627,7 +2839,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/418",
-    "working_days_open": 38
+    "working_days_open": 39
   },
   {
     "iid": "417",
@@ -2647,7 +2859,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/417",
-    "working_days_open": 39
+    "working_days_open": 40
   },
   {
     "iid": "412",
@@ -2665,7 +2877,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/412",
-    "working_days_open": 39
+    "working_days_open": 40
   },
   {
     "iid": "411",
@@ -2683,7 +2895,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/411",
-    "working_days_open": 39
+    "working_days_open": 40
   },
   {
     "iid": "410",
@@ -2704,7 +2916,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/410",
-    "working_days_open": 41
+    "working_days_open": 42
   },
   {
     "iid": "409",
@@ -2724,7 +2936,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/409",
-    "working_days_open": 42
+    "working_days_open": 43
   },
   {
     "iid": "408",
@@ -2742,7 +2954,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/408",
-    "working_days_open": 42
+    "working_days_open": 43
   },
   {
     "iid": "407",
@@ -2761,7 +2973,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/407",
-    "working_days_open": 43
+    "working_days_open": 44
   },
   {
     "iid": "406",
@@ -2780,7 +2992,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/406",
-    "working_days_open": 43
+    "working_days_open": 44
   },
   {
     "iid": "405",
@@ -2801,7 +3013,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/405",
-    "working_days_open": 43
+    "working_days_open": 44
   },
   {
     "iid": "404",
@@ -2822,7 +3034,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/404",
-    "working_days_open": 43
+    "working_days_open": 44
   },
   {
     "iid": "403",
@@ -2840,7 +3052,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/403",
-    "working_days_open": 44
+    "working_days_open": 45
   },
   {
     "iid": "402",
@@ -2858,7 +3070,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/402",
-    "working_days_open": 44
+    "working_days_open": 45
   },
   {
     "iid": "401",
@@ -2879,7 +3091,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/401",
-    "working_days_open": 44
+    "working_days_open": 45
   },
   {
     "iid": "400",
@@ -2897,7 +3109,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/400",
-    "working_days_open": 44
+    "working_days_open": 45
   },
   {
     "iid": "399",
@@ -2917,7 +3129,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/399",
-    "working_days_open": 45
+    "working_days_open": 46
   },
   {
     "iid": "398",
@@ -2937,7 +3149,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/398",
-    "working_days_open": 45
+    "working_days_open": 46
   },
   {
     "iid": "397",
@@ -2955,7 +3167,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/397",
-    "working_days_open": 45
+    "working_days_open": 46
   },
   {
     "iid": "396",
@@ -2974,7 +3186,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/396",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "395",
@@ -2994,7 +3206,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/395",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "394",
@@ -3014,7 +3226,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/394",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "393",
@@ -3035,7 +3247,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/393",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "392",
@@ -3053,7 +3265,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/392",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "391",
@@ -3073,7 +3285,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/391",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "390",
@@ -3095,7 +3307,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/390",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "389",
@@ -3114,7 +3326,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/389",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "388",
@@ -3135,7 +3347,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/388",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "387",
@@ -3156,7 +3368,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/387",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "386",
@@ -3177,7 +3389,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/386",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "385",
@@ -3198,7 +3410,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/385",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "384",
@@ -3219,7 +3431,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/384",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "383",
@@ -3240,7 +3452,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/383",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "382",
@@ -3261,7 +3473,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/382",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "381",
@@ -3282,7 +3494,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/381",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "380",
@@ -3300,7 +3512,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/380",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "379",
@@ -3321,7 +3533,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/379",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "378",
@@ -3342,7 +3554,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/378",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "377",
@@ -3363,7 +3575,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/377",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "376",
@@ -3383,7 +3595,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/376",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "375",
@@ -3403,7 +3615,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/375",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "374",
@@ -3422,7 +3634,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/374",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "373",
@@ -3441,7 +3653,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/373",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "372",
@@ -3461,7 +3673,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/372",
-    "working_days_open": 47
+    "working_days_open": 48
   },
   {
     "iid": "371",
@@ -3479,7 +3691,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/371",
-    "working_days_open": 47
+    "working_days_open": 48
   },
   {
     "iid": "370",
@@ -3497,7 +3709,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/370",
-    "working_days_open": 47
+    "working_days_open": 48
   },
   {
     "iid": "369",
@@ -3515,7 +3727,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/369",
-    "working_days_open": 47
+    "working_days_open": 48
   },
   {
     "iid": "368",
@@ -3533,7 +3745,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/368",
-    "working_days_open": 47
+    "working_days_open": 48
   },
   {
     "iid": "367",
@@ -3553,7 +3765,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/367",
-    "working_days_open": 47
+    "working_days_open": 48
   },
   {
     "iid": "366",
@@ -3571,7 +3783,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/366",
-    "working_days_open": 47
+    "working_days_open": 48
   },
   {
     "iid": "365",
@@ -3589,7 +3801,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/365",
-    "working_days_open": 48
+    "working_days_open": 49
   },
   {
     "iid": "364",
@@ -3607,7 +3819,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/364",
-    "working_days_open": 48
+    "working_days_open": 49
   },
   {
     "iid": "363",
@@ -3625,7 +3837,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/363",
-    "working_days_open": 48
+    "working_days_open": 49
   },
   {
     "iid": "362",
@@ -3646,7 +3858,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/362",
-    "working_days_open": 49
+    "working_days_open": 50
   },
   {
     "iid": "361",
@@ -3666,7 +3878,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/361",
-    "working_days_open": 49
+    "working_days_open": 50
   },
   {
     "iid": "360",
@@ -3686,7 +3898,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/360",
-    "working_days_open": 49
+    "working_days_open": 50
   },
   {
     "iid": "359",
@@ -3706,7 +3918,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/359",
-    "working_days_open": 49
+    "working_days_open": 50
   },
   {
     "iid": "358",
@@ -3724,7 +3936,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/358",
-    "working_days_open": 49
+    "working_days_open": 50
   },
   {
     "iid": "357",
@@ -3742,7 +3954,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/357",
-    "working_days_open": 49
+    "working_days_open": 50
   },
   {
     "iid": "356",
@@ -3763,7 +3975,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/356",
-    "working_days_open": 50
+    "working_days_open": 51
   },
   {
     "iid": "355",
@@ -3783,7 +3995,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/355",
-    "working_days_open": 50
+    "working_days_open": 51
   },
   {
     "iid": "354",
@@ -3804,7 +4016,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/354",
-    "working_days_open": 51
+    "working_days_open": 52
   },
   {
     "iid": "353",
@@ -3823,7 +4035,7 @@
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/353",
-    "working_days_open": 51
+    "working_days_open": 52
   },
   {
     "iid": "352",
@@ -3844,7 +4056,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/352",
-    "working_days_open": 51
+    "working_days_open": 52
   },
   {
     "iid": "351",
@@ -3862,7 +4074,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/351",
-    "working_days_open": 51
+    "working_days_open": 52
   },
   {
     "iid": "350",
@@ -3882,7 +4094,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/350",
-    "working_days_open": 51
+    "working_days_open": 52
   },
   {
     "iid": "349",
@@ -3902,7 +4114,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/349",
-    "working_days_open": 51
+    "working_days_open": 52
   },
   {
     "iid": "348",
@@ -3922,7 +4134,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/348",
-    "working_days_open": 52
+    "working_days_open": 53
   },
   {
     "iid": "347",
@@ -3940,7 +4152,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/347",
-    "working_days_open": 52
+    "working_days_open": 53
   },
   {
     "iid": "346",
@@ -3958,7 +4170,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/346",
-    "working_days_open": 52
+    "working_days_open": 53
   },
   {
     "iid": "345",
@@ -3979,7 +4191,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/345",
-    "working_days_open": 52
+    "working_days_open": 53
   },
   {
     "iid": "344",
@@ -4000,7 +4212,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/344",
-    "working_days_open": 52
+    "working_days_open": 53
   },
   {
     "iid": "343",
@@ -4020,7 +4232,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/343",
-    "working_days_open": 52
+    "working_days_open": 53
   },
   {
     "iid": "342",
@@ -4040,7 +4252,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/342",
-    "working_days_open": 53
+    "working_days_open": 54
   },
   {
     "iid": "341",
@@ -4060,7 +4272,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/341",
-    "working_days_open": 53
+    "working_days_open": 54
   },
   {
     "iid": "340",
@@ -4080,7 +4292,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/340",
-    "working_days_open": 53
+    "working_days_open": 54
   },
   {
     "iid": "339",
@@ -4100,7 +4312,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/339",
-    "working_days_open": 53
+    "working_days_open": 54
   },
   {
     "iid": "338",
@@ -4120,7 +4332,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/338",
-    "working_days_open": 53
+    "working_days_open": 54
   },
   {
     "iid": "337",
@@ -4140,7 +4352,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/337",
-    "working_days_open": 53
+    "working_days_open": 54
   },
   {
     "iid": "336",
@@ -4160,7 +4372,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/336",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "335",
@@ -4180,7 +4392,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/335",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "334",
@@ -4200,7 +4412,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/334",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "333",
@@ -4220,7 +4432,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/333",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "332",
@@ -4240,7 +4452,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/332",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "331",
@@ -4260,7 +4472,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/331",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "330",
@@ -4280,7 +4492,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/330",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "329",
@@ -4298,7 +4510,7 @@
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/329",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "328",
@@ -4318,7 +4530,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/328",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "327",
@@ -4339,7 +4551,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/327",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "326",
@@ -4359,7 +4571,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/326",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "325",
@@ -4380,7 +4592,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/325",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "324",
@@ -4398,7 +4610,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/324",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "323",
@@ -4418,7 +4630,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/323",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "322",
@@ -4438,7 +4650,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/322",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "321",
@@ -4458,7 +4670,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/321",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "320",
@@ -4476,7 +4688,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/320",
-    "working_days_open": 56
+    "working_days_open": 57
   },
   {
     "iid": "319",
@@ -4496,7 +4708,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/319",
-    "working_days_open": 56
+    "working_days_open": 57
   },
   {
     "iid": "318",
@@ -4516,7 +4728,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/318",
-    "working_days_open": 57
+    "working_days_open": 58
   },
   {
     "iid": "317",
@@ -4534,7 +4746,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/317",
-    "working_days_open": 58
+    "working_days_open": 59
   },
   {
     "iid": "316",
@@ -4552,7 +4764,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/316",
-    "working_days_open": 58
+    "working_days_open": 59
   },
   {
     "iid": "315",
@@ -4572,7 +4784,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/315",
-    "working_days_open": 58
+    "working_days_open": 59
   },
   {
     "iid": "314",
@@ -4592,7 +4804,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/314",
-    "working_days_open": 58
+    "working_days_open": 59
   },
   {
     "iid": "313",
@@ -4612,7 +4824,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/313",
-    "working_days_open": 58
+    "working_days_open": 59
   },
   {
     "iid": "312",
@@ -4632,7 +4844,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/312",
-    "working_days_open": 59
+    "working_days_open": 60
   },
   {
     "iid": "311",
@@ -4652,7 +4864,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/311",
-    "working_days_open": 59
+    "working_days_open": 60
   },
   {
     "iid": "310",
@@ -4673,7 +4885,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/310",
-    "working_days_open": 61
+    "working_days_open": 62
   },
   {
     "iid": "309",
@@ -4694,7 +4906,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/309",
-    "working_days_open": 61
+    "working_days_open": 62
   },
   {
     "iid": "308",
@@ -4715,7 +4927,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/308",
-    "working_days_open": 61
+    "working_days_open": 62
   },
   {
     "iid": "307",
@@ -4736,7 +4948,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/307",
-    "working_days_open": 61
+    "working_days_open": 62
   },
   {
     "iid": "306",
@@ -4756,7 +4968,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/306",
-    "working_days_open": 62
+    "working_days_open": 63
   },
   {
     "iid": "305",
@@ -4777,7 +4989,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/305",
-    "working_days_open": 63
+    "working_days_open": 64
   },
   {
     "iid": "304",
@@ -4797,7 +5009,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/304",
-    "working_days_open": 63
+    "working_days_open": 64
   },
   {
     "iid": "303",
@@ -4818,7 +5030,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/303",
-    "working_days_open": 64
+    "working_days_open": 65
   },
   {
     "iid": "302",
@@ -4836,7 +5048,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/302",
-    "working_days_open": 64
+    "working_days_open": 65
   },
   {
     "iid": "301",
@@ -4856,7 +5068,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/301",
-    "working_days_open": 64
+    "working_days_open": 65
   },
   {
     "iid": "299",
@@ -4874,7 +5086,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/299",
-    "working_days_open": 64
+    "working_days_open": 65
   },
   {
     "iid": "298",
@@ -4894,7 +5106,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/298",
-    "working_days_open": 66
+    "working_days_open": 67
   },
   {
     "iid": "297",
@@ -4912,7 +5124,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/297",
-    "working_days_open": 66
+    "working_days_open": 67
   },
   {
     "iid": "296",
@@ -4932,7 +5144,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/296",
-    "working_days_open": 67
+    "working_days_open": 68
   },
   {
     "iid": "295",
@@ -4950,7 +5162,7 @@
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/295",
-    "working_days_open": 68
+    "working_days_open": 69
   },
   {
     "iid": "294",
@@ -4970,7 +5182,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/294",
-    "working_days_open": 68
+    "working_days_open": 69
   },
   {
     "iid": "293",
@@ -4988,7 +5200,7 @@
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/293",
-    "working_days_open": 68
+    "working_days_open": 69
   },
   {
     "iid": "292",
@@ -5006,7 +5218,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/292",
-    "working_days_open": 69
+    "working_days_open": 70
   },
   {
     "iid": "291",
@@ -5026,7 +5238,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/291",
-    "working_days_open": 69
+    "working_days_open": 70
   },
   {
     "iid": "290",
@@ -5047,7 +5259,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/290",
-    "working_days_open": 70
+    "working_days_open": 71
   },
   {
     "iid": "289",
@@ -5067,7 +5279,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/289",
-    "working_days_open": 70
+    "working_days_open": 71
   },
   {
     "iid": "288",
@@ -5088,7 +5300,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/288",
-    "working_days_open": 70
+    "working_days_open": 71
   },
   {
     "iid": "287",
@@ -5110,7 +5322,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/287",
-    "working_days_open": 71
+    "working_days_open": 72
   },
   {
     "iid": "286",
@@ -5128,7 +5340,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/286",
-    "working_days_open": 72
+    "working_days_open": 73
   },
   {
     "iid": "285",
@@ -5148,7 +5360,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/285",
-    "working_days_open": 73
+    "working_days_open": 74
   },
   {
     "iid": "284",
@@ -5168,7 +5380,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/284",
-    "working_days_open": 73
+    "working_days_open": 74
   },
   {
     "iid": "283",
@@ -5188,7 +5400,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/283",
-    "working_days_open": 73
+    "working_days_open": 74
   },
   {
     "iid": "282",
@@ -5209,7 +5421,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/282",
-    "working_days_open": 73
+    "working_days_open": 74
   },
   {
     "iid": "281",
@@ -5229,7 +5441,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/281",
-    "working_days_open": 73
+    "working_days_open": 74
   },
   {
     "iid": "280",
@@ -5247,7 +5459,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/280",
-    "working_days_open": 74
+    "working_days_open": 75
   },
   {
     "iid": "279",
@@ -5267,7 +5479,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/279",
-    "working_days_open": 74
+    "working_days_open": 75
   },
   {
     "iid": "278",
@@ -5287,7 +5499,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/278",
-    "working_days_open": 74
+    "working_days_open": 75
   },
   {
     "iid": "277",
@@ -5307,7 +5519,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/277",
-    "working_days_open": 75
+    "working_days_open": 76
   },
   {
     "iid": "276",
@@ -5327,7 +5539,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/276",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "275",
@@ -5347,7 +5559,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/275",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "274",
@@ -5367,7 +5579,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/274",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "273",
@@ -5387,7 +5599,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/273",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "272",
@@ -5407,7 +5619,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/272",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "271",
@@ -5427,7 +5639,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/271",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "270",
@@ -5447,7 +5659,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/270",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "269",
@@ -5467,7 +5679,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/269",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "268",
@@ -5487,7 +5699,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/268",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "267",
@@ -5507,7 +5719,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/267",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "266",
@@ -5527,7 +5739,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/266",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "265",
@@ -5547,7 +5759,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/265",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "264",
@@ -5567,7 +5779,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/264",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "263",
@@ -5588,7 +5800,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/263",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "262",
@@ -5608,7 +5820,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/262",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "261",
@@ -5628,7 +5840,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/261",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "260",
@@ -5646,7 +5858,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/260",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "259",
@@ -5664,7 +5876,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/259",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "258",
@@ -5682,7 +5894,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/258",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "257",
@@ -5702,7 +5914,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/257",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "256",
@@ -5720,7 +5932,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/256",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "255",
@@ -5738,7 +5950,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/255",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "254",
@@ -5756,7 +5968,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/254",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "253",
@@ -5774,7 +5986,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/253",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "251",
@@ -5792,7 +6004,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/251",
-    "working_days_open": 78
+    "working_days_open": 79
   },
   {
     "iid": "250",
@@ -5810,7 +6022,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/250",
-    "working_days_open": 78
+    "working_days_open": 79
   },
   {
     "iid": "249",
@@ -5828,7 +6040,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/249",
-    "working_days_open": 78
+    "working_days_open": 79
   },
   {
     "iid": "248",
@@ -5846,7 +6058,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/248",
-    "working_days_open": 78
+    "working_days_open": 79
   },
   {
     "iid": "247",
@@ -5868,7 +6080,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/247",
-    "working_days_open": 79
+    "working_days_open": 80
   },
   {
     "iid": "246",
@@ -5886,7 +6098,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/246",
-    "working_days_open": 79
+    "working_days_open": 80
   },
   {
     "iid": "245",
@@ -5904,7 +6116,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/245",
-    "working_days_open": 79
+    "working_days_open": 80
   },
   {
     "iid": "244",
@@ -5922,7 +6134,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/244",
-    "working_days_open": 79
+    "working_days_open": 80
   },
   {
     "iid": "243",
@@ -5942,7 +6154,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/243",
-    "working_days_open": 79
+    "working_days_open": 80
   },
   {
     "iid": "242",
@@ -5963,7 +6175,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/242",
-    "working_days_open": 79
+    "working_days_open": 80
   },
   {
     "iid": "241",
@@ -5981,7 +6193,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/241",
-    "working_days_open": 80
+    "working_days_open": 81
   },
   {
     "iid": "240",
@@ -6001,7 +6213,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/240",
-    "working_days_open": 80
+    "working_days_open": 81
   },
   {
     "iid": "239",
@@ -6022,7 +6234,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/239",
-    "working_days_open": 81
+    "working_days_open": 82
   },
   {
     "iid": "238",
@@ -6041,7 +6253,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/238",
-    "working_days_open": 81
+    "working_days_open": 82
   },
   {
     "iid": "237",
@@ -6062,7 +6274,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/237",
-    "working_days_open": 82
+    "working_days_open": 83
   },
   {
     "iid": "236",
@@ -6083,7 +6295,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/236",
-    "working_days_open": 82
+    "working_days_open": 83
   },
   {
     "iid": "235",
@@ -6103,7 +6315,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/235",
-    "working_days_open": 83
+    "working_days_open": 84
   },
   {
     "iid": "234",
@@ -6124,7 +6336,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/234",
-    "working_days_open": 84
+    "working_days_open": 85
   },
   {
     "iid": "233",
@@ -6145,7 +6357,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/233",
-    "working_days_open": 85
+    "working_days_open": 86
   },
   {
     "iid": "232",
@@ -6166,7 +6378,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/232",
-    "working_days_open": 85
+    "working_days_open": 86
   },
   {
     "iid": "231",
@@ -6184,7 +6396,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/231",
-    "working_days_open": 85
+    "working_days_open": 86
   },
   {
     "iid": "230",
@@ -6205,7 +6417,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/230",
-    "working_days_open": 86
+    "working_days_open": 87
   },
   {
     "iid": "229",
@@ -6226,7 +6438,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/229",
-    "working_days_open": 86
+    "working_days_open": 87
   },
   {
     "iid": "228",
@@ -6244,7 +6456,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/228",
-    "working_days_open": 87
+    "working_days_open": 88
   },
   {
     "iid": "227",
@@ -6264,7 +6476,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/227",
-    "working_days_open": 87
+    "working_days_open": 88
   },
   {
     "iid": "226",
@@ -6285,7 +6497,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/226",
-    "working_days_open": 87
+    "working_days_open": 88
   },
   {
     "iid": "225",
@@ -6306,7 +6518,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/225",
-    "working_days_open": 88
+    "working_days_open": 89
   },
   {
     "iid": "224",
@@ -6327,7 +6539,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/224",
-    "working_days_open": 88
+    "working_days_open": 89
   },
   {
     "iid": "223",
@@ -6347,7 +6559,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/223",
-    "working_days_open": 89
+    "working_days_open": 90
   },
   {
     "iid": "222",
@@ -6368,7 +6580,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/222",
-    "working_days_open": 90
+    "working_days_open": 91
   },
   {
     "iid": "221",
@@ -6388,7 +6600,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/221",
-    "working_days_open": 90
+    "working_days_open": 91
   },
   {
     "iid": "220",
@@ -6408,7 +6620,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/220",
-    "working_days_open": 90
+    "working_days_open": 91
   },
   {
     "iid": "219",
@@ -6429,7 +6641,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/219",
-    "working_days_open": 91
+    "working_days_open": 92
   },
   {
     "iid": "218",
@@ -6450,7 +6662,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/218",
-    "working_days_open": 91
+    "working_days_open": 92
   },
   {
     "iid": "217",
@@ -6469,7 +6681,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/217",
-    "working_days_open": 91
+    "working_days_open": 92
   },
   {
     "iid": "216",
@@ -6489,7 +6701,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/216",
-    "working_days_open": 91
+    "working_days_open": 92
   },
   {
     "iid": "215",
@@ -6509,7 +6721,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/215",
-    "working_days_open": 92
+    "working_days_open": 93
   },
   {
     "iid": "214",
@@ -6529,7 +6741,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/214",
-    "working_days_open": 92
+    "working_days_open": 93
   },
   {
     "iid": "213",
@@ -6547,7 +6759,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/213",
-    "working_days_open": 93
+    "working_days_open": 94
   },
   {
     "iid": "211",
@@ -6567,7 +6779,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/211",
-    "working_days_open": 93
+    "working_days_open": 94
   },
   {
     "iid": "210",
@@ -6585,7 +6797,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/210",
-    "working_days_open": 93
+    "working_days_open": 94
   },
   {
     "iid": "209",
@@ -6605,7 +6817,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/209",
-    "working_days_open": 96
+    "working_days_open": 97
   },
   {
     "iid": "208",
@@ -6625,7 +6837,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/208",
-    "working_days_open": 96
+    "working_days_open": 97
   },
   {
     "iid": "207",
@@ -6645,7 +6857,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/207",
-    "working_days_open": 96
+    "working_days_open": 97
   },
   {
     "iid": "206",
@@ -6665,7 +6877,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/206",
-    "working_days_open": 96
+    "working_days_open": 97
   },
   {
     "iid": "205",
@@ -6685,7 +6897,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/205",
-    "working_days_open": 96
+    "working_days_open": 97
   },
   {
     "iid": "204",
@@ -6706,7 +6918,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/204",
-    "working_days_open": 96
+    "working_days_open": 97
   },
   {
     "iid": "203",
@@ -6724,7 +6936,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/203",
-    "working_days_open": 96
+    "working_days_open": 97
   },
   {
     "iid": "202",
@@ -6745,7 +6957,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/202",
-    "working_days_open": 96
+    "working_days_open": 97
   },
   {
     "iid": "201",
@@ -6766,7 +6978,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/201",
-    "working_days_open": 97
+    "working_days_open": 98
   },
   {
     "iid": "200",
@@ -6786,7 +6998,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/200",
-    "working_days_open": 98
+    "working_days_open": 99
   },
   {
     "iid": "199",
@@ -6806,7 +7018,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/199",
-    "working_days_open": 98
+    "working_days_open": 99
   },
   {
     "iid": "198",
@@ -6827,7 +7039,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/198",
-    "working_days_open": 98
+    "working_days_open": 99
   },
   {
     "iid": "197",
@@ -6845,7 +7057,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/197",
-    "working_days_open": 98
+    "working_days_open": 99
   },
   {
     "iid": "196",
@@ -6865,7 +7077,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/196",
-    "working_days_open": 98
+    "working_days_open": 99
   },
   {
     "iid": "195",
@@ -6886,7 +7098,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/195",
-    "working_days_open": 99
+    "working_days_open": 100
   },
   {
     "iid": "194",
@@ -6906,7 +7118,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/194",
-    "working_days_open": 99
+    "working_days_open": 100
   },
   {
     "iid": "192",
@@ -6928,7 +7140,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/192",
-    "working_days_open": 99
+    "working_days_open": 100
   },
   {
     "iid": "191",
@@ -6948,7 +7160,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/191",
-    "working_days_open": 99
+    "working_days_open": 100
   },
   {
     "iid": "190",
@@ -6969,7 +7181,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/190",
-    "working_days_open": 99
+    "working_days_open": 100
   },
   {
     "iid": "189",
@@ -6990,7 +7202,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/189",
-    "working_days_open": 100
+    "working_days_open": 101
   },
   {
     "iid": "188",
@@ -7012,7 +7224,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/188",
-    "working_days_open": 100
+    "working_days_open": 101
   },
   {
     "iid": "187",
@@ -7032,7 +7244,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/187",
-    "working_days_open": 101
+    "working_days_open": 102
   },
   {
     "iid": "186",
@@ -7052,7 +7264,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/186",
-    "working_days_open": 101
+    "working_days_open": 102
   },
   {
     "iid": "185",
@@ -7073,7 +7285,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/185",
-    "working_days_open": 102
+    "working_days_open": 103
   },
   {
     "iid": "184",
@@ -7094,7 +7306,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/184",
-    "working_days_open": 103
+    "working_days_open": 104
   },
   {
     "iid": "183",
@@ -7115,7 +7327,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/183",
-    "working_days_open": 103
+    "working_days_open": 104
   },
   {
     "iid": "182",
@@ -7133,7 +7345,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/182",
-    "working_days_open": 103
+    "working_days_open": 104
   },
   {
     "iid": "181",
@@ -7154,7 +7366,7 @@
     ],
     "user_notes_count": 7,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/181",
-    "working_days_open": 103
+    "working_days_open": 104
   },
   {
     "iid": "180",
@@ -7174,7 +7386,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/180",
-    "working_days_open": 104
+    "working_days_open": 105
   },
   {
     "iid": "179",
@@ -7195,7 +7407,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/179",
-    "working_days_open": 104
+    "working_days_open": 105
   },
   {
     "iid": "178",
@@ -7216,7 +7428,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/178",
-    "working_days_open": 104
+    "working_days_open": 105
   },
   {
     "iid": "177",
@@ -7234,7 +7446,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/177",
-    "working_days_open": 104
+    "working_days_open": 105
   },
   {
     "iid": "176",
@@ -7255,7 +7467,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/176",
-    "working_days_open": 104
+    "working_days_open": 105
   },
   {
     "iid": "175",
@@ -7275,7 +7487,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/175",
-    "working_days_open": 104
+    "working_days_open": 105
   },
   {
     "iid": "174",
@@ -7295,7 +7507,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/174",
-    "working_days_open": 106
+    "working_days_open": 107
   },
   {
     "iid": "173",
@@ -7317,7 +7529,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/173",
-    "working_days_open": 106
+    "working_days_open": 107
   },
   {
     "iid": "172",
@@ -7339,7 +7551,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/172",
-    "working_days_open": 106
+    "working_days_open": 107
   },
   {
     "iid": "171",
@@ -7359,7 +7571,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/171",
-    "working_days_open": 106
+    "working_days_open": 107
   },
   {
     "iid": "170",
@@ -7379,7 +7591,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/170",
-    "working_days_open": 108
+    "working_days_open": 109
   },
   {
     "iid": "169",
@@ -7400,7 +7612,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/169",
-    "working_days_open": 108
+    "working_days_open": 109
   },
   {
     "iid": "168",
@@ -7421,7 +7633,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/168",
-    "working_days_open": 108
+    "working_days_open": 109
   },
   {
     "iid": "167",
@@ -7442,7 +7654,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/167",
-    "working_days_open": 108
+    "working_days_open": 109
   },
   {
     "iid": "166",
@@ -7462,7 +7674,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/166",
-    "working_days_open": 109
+    "working_days_open": 110
   },
   {
     "iid": "165",
@@ -7483,7 +7695,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/165",
-    "working_days_open": 109
+    "working_days_open": 110
   },
   {
     "iid": "164",
@@ -7501,7 +7713,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/164",
-    "working_days_open": 109
+    "working_days_open": 110
   },
   {
     "iid": "163",
@@ -7521,7 +7733,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/163",
-    "working_days_open": 109
+    "working_days_open": 110
   },
   {
     "iid": "162",
@@ -7542,7 +7754,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/162",
-    "working_days_open": 109
+    "working_days_open": 110
   },
   {
     "iid": "161",
@@ -7562,7 +7774,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/161",
-    "working_days_open": 109
+    "working_days_open": 110
   },
   {
     "iid": "160",
@@ -7582,7 +7794,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/160",
-    "working_days_open": 109
+    "working_days_open": 110
   },
   {
     "iid": "159",
@@ -7602,7 +7814,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/159",
-    "working_days_open": 111
+    "working_days_open": 112
   },
   {
     "iid": "158",
@@ -7622,7 +7834,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/158",
-    "working_days_open": 111
+    "working_days_open": 112
   },
   {
     "iid": "157",
@@ -7642,7 +7854,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/157",
-    "working_days_open": 111
+    "working_days_open": 112
   },
   {
     "iid": "156",
@@ -7660,7 +7872,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/156",
-    "working_days_open": 112
+    "working_days_open": 113
   },
   {
     "iid": "155",
@@ -7678,7 +7890,7 @@
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/155",
-    "working_days_open": 113
+    "working_days_open": 114
   },
   {
     "iid": "154",
@@ -7698,7 +7910,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/154",
-    "working_days_open": 113
+    "working_days_open": 114
   },
   {
     "iid": "153",
@@ -7718,7 +7930,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/153",
-    "working_days_open": 113
+    "working_days_open": 114
   },
   {
     "iid": "152",
@@ -7738,7 +7950,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/152",
-    "working_days_open": 114
+    "working_days_open": 115
   },
   {
     "iid": "151",
@@ -7758,7 +7970,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/151",
-    "working_days_open": 114
+    "working_days_open": 115
   },
   {
     "iid": "150",
@@ -7778,7 +7990,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/150",
-    "working_days_open": 114
+    "working_days_open": 115
   },
   {
     "iid": "149",
@@ -7798,7 +8010,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/149",
-    "working_days_open": 114
+    "working_days_open": 115
   },
   {
     "iid": "148",
@@ -7818,7 +8030,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/148",
-    "working_days_open": 114
+    "working_days_open": 115
   },
   {
     "iid": "147",
@@ -7838,7 +8050,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/147",
-    "working_days_open": 115
+    "working_days_open": 116
   },
   {
     "iid": "146",
@@ -7858,7 +8070,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/146",
-    "working_days_open": 116
+    "working_days_open": 117
   },
   {
     "iid": "145",
@@ -7879,7 +8091,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/145",
-    "working_days_open": 116
+    "working_days_open": 117
   },
   {
     "iid": "144",
@@ -7899,7 +8111,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/144",
-    "working_days_open": 116
+    "working_days_open": 117
   },
   {
     "iid": "143",
@@ -7917,7 +8129,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/143",
-    "working_days_open": 116
+    "working_days_open": 117
   },
   {
     "iid": "141",
@@ -7938,7 +8150,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/141",
-    "working_days_open": 117
+    "working_days_open": 118
   },
   {
     "iid": "140",
@@ -7956,7 +8168,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/140",
-    "working_days_open": 118
+    "working_days_open": 119
   },
   {
     "iid": "139",
@@ -7976,7 +8188,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/139",
-    "working_days_open": 118
+    "working_days_open": 119
   },
   {
     "iid": "138",
@@ -7996,7 +8208,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/138",
-    "working_days_open": 118
+    "working_days_open": 119
   },
   {
     "iid": "137",
@@ -8016,7 +8228,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/137",
-    "working_days_open": 118
+    "working_days_open": 119
   },
   {
     "iid": "136",
@@ -8037,7 +8249,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/136",
-    "working_days_open": 119
+    "working_days_open": 120
   },
   {
     "iid": "135",
@@ -8055,7 +8267,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/135",
-    "working_days_open": 119
+    "working_days_open": 120
   },
   {
     "iid": "134",
@@ -8075,7 +8287,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/134",
-    "working_days_open": 119
+    "working_days_open": 120
   },
   {
     "iid": "133",
@@ -8096,7 +8308,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/133",
-    "working_days_open": 119
+    "working_days_open": 120
   },
   {
     "iid": "132",
@@ -8117,7 +8329,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/132",
-    "working_days_open": 119
+    "working_days_open": 120
   },
   {
     "iid": "131",
@@ -8139,7 +8351,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/131",
-    "working_days_open": 119
+    "working_days_open": 120
   },
   {
     "iid": "130",
@@ -8159,7 +8371,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/130",
-    "working_days_open": 121
+    "working_days_open": 122
   },
   {
     "iid": "129",
@@ -8179,7 +8391,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/129",
-    "working_days_open": 121
+    "working_days_open": 122
   },
   {
     "iid": "128",
@@ -8199,7 +8411,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/128",
-    "working_days_open": 121
+    "working_days_open": 122
   },
   {
     "iid": "127",
@@ -8219,7 +8431,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/127",
-    "working_days_open": 121
+    "working_days_open": 122
   },
   {
     "iid": "126",
@@ -8239,7 +8451,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/126",
-    "working_days_open": 121
+    "working_days_open": 122
   },
   {
     "iid": "125",
@@ -8260,7 +8472,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/125",
-    "working_days_open": 121
+    "working_days_open": 122
   },
   {
     "iid": "124",
@@ -8281,7 +8493,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/124",
-    "working_days_open": 122
+    "working_days_open": 123
   },
   {
     "iid": "123",
@@ -8301,7 +8513,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/123",
-    "working_days_open": 122
+    "working_days_open": 123
   },
   {
     "iid": "122",
@@ -8322,7 +8534,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/122",
-    "working_days_open": 122
+    "working_days_open": 123
   },
   {
     "iid": "121",
@@ -8342,7 +8554,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/121",
-    "working_days_open": 122
+    "working_days_open": 123
   },
   {
     "iid": "120",
@@ -8360,7 +8572,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/120",
-    "working_days_open": 122
+    "working_days_open": 123
   },
   {
     "iid": "119",
@@ -8380,7 +8592,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/119",
-    "working_days_open": 122
+    "working_days_open": 123
   },
   {
     "iid": "118",
@@ -8401,7 +8613,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/118",
-    "working_days_open": 123
+    "working_days_open": 124
   },
   {
     "iid": "117",
@@ -8419,7 +8631,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/117",
-    "working_days_open": 123
+    "working_days_open": 124
   },
   {
     "iid": "114",
@@ -8439,7 +8651,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/114",
-    "working_days_open": 123
+    "working_days_open": 124
   },
   {
     "iid": "113",
@@ -8460,7 +8672,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/113",
-    "working_days_open": 123
+    "working_days_open": 124
   },
   {
     "iid": "112",
@@ -8481,7 +8693,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/112",
-    "working_days_open": 123
+    "working_days_open": 124
   },
   {
     "iid": "111",
@@ -8502,7 +8714,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/111",
-    "working_days_open": 123
+    "working_days_open": 124
   },
   {
     "iid": "110",
@@ -8522,7 +8734,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/110",
-    "working_days_open": 124
+    "working_days_open": 125
   },
   {
     "iid": "109",
@@ -8542,7 +8754,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/109",
-    "working_days_open": 124
+    "working_days_open": 125
   },
   {
     "iid": "108",
@@ -8562,7 +8774,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/108",
-    "working_days_open": 124
+    "working_days_open": 125
   },
   {
     "iid": "107",
@@ -8582,7 +8794,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/107",
-    "working_days_open": 125
+    "working_days_open": 126
   },
   {
     "iid": "106",
@@ -8603,7 +8815,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/106",
-    "working_days_open": 125
+    "working_days_open": 126
   },
   {
     "iid": "105",
@@ -8624,7 +8836,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/105",
-    "working_days_open": 125
+    "working_days_open": 126
   },
   {
     "iid": "104",
@@ -8644,7 +8856,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/104",
-    "working_days_open": 125
+    "working_days_open": 126
   },
   {
     "iid": "103",
@@ -8665,7 +8877,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/103",
-    "working_days_open": 127
+    "working_days_open": 128
   },
   {
     "iid": "102",
@@ -8685,7 +8897,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/102",
-    "working_days_open": 127
+    "working_days_open": 128
   },
   {
     "iid": "101",
@@ -8706,7 +8918,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/101",
-    "working_days_open": 127
+    "working_days_open": 128
   },
   {
     "iid": "100",
@@ -8726,7 +8938,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/100",
-    "working_days_open": 127
+    "working_days_open": 128
   },
   {
     "iid": "99",
@@ -8746,7 +8958,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/99",
-    "working_days_open": 127
+    "working_days_open": 128
   },
   {
     "iid": "98",
@@ -8766,7 +8978,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/98",
-    "working_days_open": 127
+    "working_days_open": 128
   },
   {
     "iid": "97",
@@ -8787,7 +8999,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/97",
-    "working_days_open": 127
+    "working_days_open": 128
   },
   {
     "iid": "96",
@@ -8808,7 +9020,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/96",
-    "working_days_open": 127
+    "working_days_open": 128
   },
   {
     "iid": "95",
@@ -8828,7 +9040,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/95",
-    "working_days_open": 127
+    "working_days_open": 128
   },
   {
     "iid": "94",
@@ -8848,7 +9060,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/94",
-    "working_days_open": 128
+    "working_days_open": 129
   },
   {
     "iid": "93",
@@ -8868,7 +9080,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/93",
-    "working_days_open": 129
+    "working_days_open": 130
   },
   {
     "iid": "92",
@@ -8889,7 +9101,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/92",
-    "working_days_open": 129
+    "working_days_open": 130
   },
   {
     "iid": "91",
@@ -8910,7 +9122,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/91",
-    "working_days_open": 129
+    "working_days_open": 130
   },
   {
     "iid": "90",
@@ -8930,7 +9142,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/90",
-    "working_days_open": 130
+    "working_days_open": 131
   },
   {
     "iid": "89",
@@ -8950,7 +9162,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/89",
-    "working_days_open": 130
+    "working_days_open": 131
   },
   {
     "iid": "88",
@@ -8970,7 +9182,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/88",
-    "working_days_open": 130
+    "working_days_open": 131
   },
   {
     "iid": "87",
@@ -8990,7 +9202,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/87",
-    "working_days_open": 130
+    "working_days_open": 131
   },
   {
     "iid": "86",
@@ -9008,7 +9220,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/86",
-    "working_days_open": 130
+    "working_days_open": 131
   },
   {
     "iid": "85",
@@ -9028,7 +9240,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/85",
-    "working_days_open": 130
+    "working_days_open": 131
   },
   {
     "iid": "84",
@@ -9049,7 +9261,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/84",
-    "working_days_open": 131
+    "working_days_open": 132
   },
   {
     "iid": "83",
@@ -9069,7 +9281,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/83",
-    "working_days_open": 131
+    "working_days_open": 132
   },
   {
     "iid": "82",
@@ -9090,7 +9302,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/82",
-    "working_days_open": 131
+    "working_days_open": 132
   },
   {
     "iid": "81",
@@ -9111,7 +9323,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/81",
-    "working_days_open": 131
+    "working_days_open": 132
   },
   {
     "iid": "80",
@@ -9131,7 +9343,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/80",
-    "working_days_open": 132
+    "working_days_open": 133
   },
   {
     "iid": "79",
@@ -9151,7 +9363,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/79",
-    "working_days_open": 132
+    "working_days_open": 133
   },
   {
     "iid": "78",
@@ -9171,7 +9383,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/78",
-    "working_days_open": 132
+    "working_days_open": 133
   },
   {
     "iid": "77",
@@ -9191,7 +9403,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/77",
-    "working_days_open": 132
+    "working_days_open": 133
   },
   {
     "iid": "76",
@@ -9211,7 +9423,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/76",
-    "working_days_open": 132
+    "working_days_open": 133
   },
   {
     "iid": "75",
@@ -9231,7 +9443,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/75",
-    "working_days_open": 132
+    "working_days_open": 133
   },
   {
     "iid": "74",
@@ -9249,7 +9461,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/74",
-    "working_days_open": 132
+    "working_days_open": 133
   },
   {
     "iid": "73",
@@ -9269,7 +9481,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/73",
-    "working_days_open": 132
+    "working_days_open": 133
   },
   {
     "iid": "72",
@@ -9290,7 +9502,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/72",
-    "working_days_open": 133
+    "working_days_open": 134
   },
   {
     "iid": "71",
@@ -9310,7 +9522,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/71",
-    "working_days_open": 133
+    "working_days_open": 134
   },
   {
     "iid": "60",
@@ -9330,7 +9542,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/60",
-    "working_days_open": 133
+    "working_days_open": 134
   },
   {
     "iid": "59",
@@ -9350,7 +9562,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/59",
-    "working_days_open": 134
+    "working_days_open": 135
   },
   {
     "iid": "58",
@@ -9371,7 +9583,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/58",
-    "working_days_open": 134
+    "working_days_open": 135
   },
   {
     "iid": "52",
@@ -9391,7 +9603,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/52",
-    "working_days_open": 138
+    "working_days_open": 139
   },
   {
     "iid": "51",
@@ -9412,7 +9624,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/51",
-    "working_days_open": 142
+    "working_days_open": 143
   },
   {
     "iid": "50",
@@ -9430,7 +9642,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/50",
-    "working_days_open": 148
+    "working_days_open": 149
   },
   {
     "iid": "49",
@@ -9448,7 +9660,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/49",
-    "working_days_open": 150
+    "working_days_open": 151
   },
   {
     "iid": "48",
@@ -9469,7 +9681,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/48",
-    "working_days_open": 153
+    "working_days_open": 154
   },
   {
     "iid": "47",
@@ -9489,7 +9701,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/47",
-    "working_days_open": 153
+    "working_days_open": 154
   },
   {
     "iid": "46",
@@ -9509,7 +9721,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/46",
-    "working_days_open": 153
+    "working_days_open": 154
   },
   {
     "iid": "45",
@@ -9530,7 +9742,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/45",
-    "working_days_open": 153
+    "working_days_open": 154
   },
   {
     "iid": "44",
@@ -9550,7 +9762,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/44",
-    "working_days_open": 155
+    "working_days_open": 156
   },
   {
     "iid": "43",
@@ -9568,7 +9780,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/43",
-    "working_days_open": 156
+    "working_days_open": 157
   },
   {
     "iid": "42",
@@ -9588,7 +9800,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/42",
-    "working_days_open": 156
+    "working_days_open": 157
   },
   {
     "iid": "41",
@@ -9609,7 +9821,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/41",
-    "working_days_open": 161
+    "working_days_open": 162
   },
   {
     "iid": "40",
@@ -9629,7 +9841,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/40",
-    "working_days_open": 162
+    "working_days_open": 163
   },
   {
     "iid": "38",
@@ -9647,7 +9859,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/38",
-    "working_days_open": 167
+    "working_days_open": 168
   },
   {
     "iid": "37",
@@ -9667,7 +9879,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/37",
-    "working_days_open": 167
+    "working_days_open": 168
   },
   {
     "iid": "36",
@@ -9687,7 +9899,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/36",
-    "working_days_open": 167
+    "working_days_open": 168
   },
   {
     "iid": "35",
@@ -9703,7 +9915,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/35",
-    "working_days_open": 168
+    "working_days_open": 169
   },
   {
     "iid": "34",
@@ -9721,7 +9933,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/34",
-    "working_days_open": 171
+    "working_days_open": 172
   },
   {
     "iid": "33",
@@ -9742,7 +9954,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/33",
-    "working_days_open": 172
+    "working_days_open": 173
   },
   {
     "iid": "32",
@@ -9760,7 +9972,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/32",
-    "working_days_open": 190
+    "working_days_open": 191
   },
   {
     "iid": "31",
@@ -9776,7 +9988,7 @@
     "assignees": [],
     "user_notes_count": 6,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/31",
-    "working_days_open": 200
+    "working_days_open": 201
   },
   {
     "iid": "30",
@@ -9794,7 +10006,7 @@
     "assignees": [],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/30",
-    "working_days_open": 200
+    "working_days_open": 201
   },
   {
     "iid": "29",
@@ -9810,7 +10022,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/29",
-    "working_days_open": 200
+    "working_days_open": 201
   },
   {
     "iid": "28",
@@ -9830,7 +10042,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/28",
-    "working_days_open": 204
+    "working_days_open": 205
   },
   {
     "iid": "27",
@@ -9848,7 +10060,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/27",
-    "working_days_open": 204
+    "working_days_open": 205
   },
   {
     "iid": "26",
@@ -9866,7 +10078,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/26",
-    "working_days_open": 204
+    "working_days_open": 205
   },
   {
     "iid": "25",
@@ -9884,7 +10096,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/25",
-    "working_days_open": 204
+    "working_days_open": 205
   },
   {
     "iid": "24",
@@ -9902,7 +10114,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/24",
-    "working_days_open": 211
+    "working_days_open": 212
   },
   {
     "iid": "23",
@@ -9922,7 +10134,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/23",
-    "working_days_open": 211
+    "working_days_open": 212
   },
   {
     "iid": "22",
@@ -9938,7 +10150,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/22",
-    "working_days_open": 219
+    "working_days_open": 220
   },
   {
     "iid": "21",
@@ -9954,7 +10166,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/21",
-    "working_days_open": 223
+    "working_days_open": 224
   },
   {
     "iid": "20",
@@ -9974,7 +10186,7 @@
     ],
     "user_notes_count": 6,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/20",
-    "working_days_open": 224
+    "working_days_open": 225
   },
   {
     "iid": "19",
@@ -9992,7 +10204,7 @@
     ],
     "user_notes_count": 8,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/19",
-    "working_days_open": 224
+    "working_days_open": 225
   },
   {
     "iid": "18",
@@ -10010,7 +10222,7 @@
     ],
     "user_notes_count": 7,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/18",
-    "working_days_open": 224
+    "working_days_open": 225
   },
   {
     "iid": "17",
@@ -10030,7 +10242,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/17",
-    "working_days_open": 224
+    "working_days_open": 225
   },
   {
     "iid": "16",
@@ -10048,7 +10260,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/16",
-    "working_days_open": 224
+    "working_days_open": 225
   },
   {
     "iid": "15",
@@ -10066,7 +10278,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/15",
-    "working_days_open": 224
+    "working_days_open": 225
   },
   {
     "iid": "14",
@@ -10084,7 +10296,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/14",
-    "working_days_open": 224
+    "working_days_open": 225
   },
   {
     "iid": "13",
@@ -10102,7 +10314,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/13",
-    "working_days_open": 249
+    "working_days_open": 250
   },
   {
     "iid": "12",
@@ -10120,7 +10332,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/12",
-    "working_days_open": 249
+    "working_days_open": 250
   },
   {
     "iid": "11",
@@ -10140,7 +10352,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/11",
-    "working_days_open": 255
+    "working_days_open": 256
   },
   {
     "iid": "10",
@@ -10158,7 +10370,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/10",
-    "working_days_open": 256
+    "working_days_open": 257
   },
   {
     "iid": "9",
@@ -10176,7 +10388,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/9",
-    "working_days_open": 264
+    "working_days_open": 265
   },
   {
     "iid": "8",
@@ -10194,7 +10406,7 @@
     ],
     "user_notes_count": 16,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/8",
-    "working_days_open": 265
+    "working_days_open": 266
   },
   {
     "iid": "7",
@@ -10213,7 +10425,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/7",
-    "working_days_open": 266
+    "working_days_open": 267
   },
   {
     "iid": "6",
@@ -10233,7 +10445,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/6",
-    "working_days_open": 269
+    "working_days_open": 270
   },
   {
     "iid": "5",
@@ -10254,7 +10466,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/5",
-    "working_days_open": 272
+    "working_days_open": 273
   },
   {
     "iid": "4",
@@ -10274,7 +10486,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/4",
-    "working_days_open": 275
+    "working_days_open": 276
   },
   {
     "iid": "3",
@@ -10294,7 +10506,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/3",
-    "working_days_open": 275
+    "working_days_open": 276
   },
   {
     "iid": "2",
@@ -10314,7 +10526,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/2",
-    "working_days_open": 275
+    "working_days_open": 276
   },
   {
     "iid": "1",
@@ -10335,6 +10547,6 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/1",
-    "working_days_open": 276
+    "working_days_open": 277
   }
 ]
