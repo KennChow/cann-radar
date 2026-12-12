@@ -1,5 +1,96 @@
 [
   {
+    "iid": 1554,
+    "state": "opened",
+    "draft": true,
+    "title": "[WIP][feat] Support block-wise FP8 activation storage on Ascend",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "leedongkun30-arch",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1554",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1553,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat](tilelang): drive V4.1 mHC pre/apply from the open-source TileKernels raw kernels",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "yyyyxxxxxx",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1553",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1552,
+    "state": "closed",
+    "draft": false,
+    "title": "probe-b",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "2026-12-12",
+    "author": "yyyyxxxxxx",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1552",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1551,
+    "state": "opened",
+    "draft": true,
+    "title": "[WIP][feat] Add a DeepSeek V4.1 24-expert A5 block-FP8 local compile recipe",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "mystri",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1551",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1550,
+    "state": "opened",
+    "draft": false,
+    "title": "[fix] Fix PyPTO LI/LIG cu_seqlens cache invalidation and empty-batch guards",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "pan-boyi",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1550",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "249"
+    ]
+  },
+  {
     "iid": 1549,
     "state": "opened",
     "draft": false,
@@ -28,25 +119,27 @@
     "author": "mr_fisher",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1548",
     "labels": [
-      "cann-cla/no"
+      "cann-cla/yes"
     ],
     "working_days_open": 1,
     "e2e_issues": []
   },
   {
     "iid": 1547,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
-    "title": "[fix] cp8-swap-engram-host-mem",
+    "title": "[fix] DeepSeek-V4.1 Engram: bound Host sparse grad accumulation and chunk SparseAdam updates",
     "created_at": "2026-12-11",
-    "updated_at": "2026-12-11",
-    "merged_at": "",
+    "updated_at": "2026-12-12",
+    "merged_at": "2026-12-12",
     "closed_at": "",
     "author": "YueGuoDora",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1547",
     "labels": [
       "cann-cla/yes",
-      "stat/needs-squash"
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -63,42 +156,48 @@
     "author": "hitwdy",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1546",
     "labels": [
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "ci-pipeline-passed"
     ],
     "working_days_open": 1,
     "e2e_issues": []
   },
   {
     "iid": 1545,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[feat][perf] Support compiled NovaSwap activation offload, pinned slab cache and Muon swap config",
     "created_at": "2026-12-11",
-    "updated_at": "2026-12-11",
-    "merged_at": "",
+    "updated_at": "2026-12-12",
+    "merged_at": "2026-12-12",
     "closed_at": "",
     "author": "hitwdy",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1545",
     "labels": [
-      "ci-pipeline-failed",
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm"
     ],
     "working_days_open": 1,
     "e2e_issues": []
   },
   {
     "iid": 1544,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
-    "title": "[feat][perf] Support FQN-selected matmul shapes and MoE grouped_mm in SelectiveAC",
+    "title": "[feat][perf] Support FQN-selected matmul shapes and MoE grouped_mm W1/W3 in SelectiveAC",
     "created_at": "2026-12-11",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "hitwdy",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1544",
     "labels": [
-      "cann-cla/yes"
+      "approved",
+      "lgtm",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -106,8 +205,8 @@
   {
     "iid": 1543,
     "state": "opened",
-    "draft": true,
-    "title": "[WIP][perf] Host Engram async D2H, incremental dense accumulator and SparseAdam overlap",
+    "draft": false,
+    "title": "[perf] Host Engram async D2H, incremental dense accumulator and SparseAdam overlap",
     "created_at": "2026-12-11",
     "updated_at": "2026-12-11",
     "merged_at": "",
@@ -115,25 +214,28 @@
     "author": "hitwdy",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1543",
     "labels": [
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "ci-pipeline-passed"
     ],
     "working_days_open": 1,
     "e2e_issues": []
   },
   {
     "iid": 1542,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[perf] DeepSeek-V4/V4.1 CP single-gather cmp_k/idx_k and fast CPU metadata",
     "created_at": "2026-12-11",
-    "updated_at": "2026-12-11",
-    "merged_at": "",
+    "updated_at": "2026-12-12",
+    "merged_at": "2026-12-12",
     "closed_at": "",
     "author": "hitwdy",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1542",
     "labels": [
       "cann-cla/yes",
-      "ci-pipeline-failed"
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -150,7 +252,6 @@
     "author": "wanlinan",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1541",
     "labels": [
-      "stat/needs-squash",
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
@@ -159,17 +260,20 @@
   },
   {
     "iid": 1540,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "[feat] DeepSeek-V4.1 Engram: transfer Torch Host lookups in activation dtype and avoid FullAC lookup recompute",
     "created_at": "2026-12-11",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-12",
     "author": "xuyujun",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1540",
     "labels": [
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "approved",
+      "ci-pipeline-passed",
+      "stat/needs-squash"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -214,7 +318,7 @@
     "draft": true,
     "title": "[WIP]feat/bert",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "huangjiaxin_1",
@@ -309,9 +413,9 @@
     "author": "MissingPompeii",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1532",
     "labels": [
-      "stat/needs-squash",
       "cann-cla/yes",
-      "ci-pipeline-failed"
+      "stat/needs-squash",
+      "ci-pipeline-passed"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -369,7 +473,6 @@
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1529",
     "labels": [
       "cann-cla/yes",
-      "ci-pipeline-passed",
       "stat/needs-squash"
     ],
     "working_days_open": 2,
@@ -381,28 +484,28 @@
     "draft": false,
     "title": "[test] Run the quantized DeepSeek-V4 cases in the A5 integration job",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "mystri",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1528",
     "labels": [
-      "stat/needs-squash",
       "cann-cla/yes",
-      "ci-pipeline-failed"
+      "ci-pipeline-failed",
+      "stat/needs-squash"
     ],
     "working_days_open": 2,
     "e2e_issues": []
   },
   {
     "iid": 1527,
-    "state": "opened",
+    "state": "closed",
     "draft": true,
     "title": "[WIP][feat] Reuse LM head gradient storage in chunked loss",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "zhenyu10",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1527",
     "labels": [
@@ -414,19 +517,21 @@
   },
   {
     "iid": 1526,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[perf] isolate CP communication process group from DP/FSDP",
     "created_at": "2026-12-10",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "hitwdy",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1526",
     "labels": [
-      "cann-cla/yes",
+      "lgtm",
+      "ci-pipeline-passed",
       "stat/needs-squash",
-      "ci-pipeline-passed"
+      "cann-cla/yes",
+      "approved"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -471,17 +576,18 @@
   {
     "iid": 1523,
     "state": "opened",
-    "draft": true,
-    "title": "[WIP][feat] Reuse the FP32 LM Head gradient accumulator in GraphTrainer",
+    "draft": false,
+    "title": "[feat] Reuse the FP32 LM Head gradient accumulator in GraphTrainer",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "zhenyu10",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1523",
     "labels": [
-      "stat/needs-squash",
-      "cann-cla/yes"
+      "ci-pipeline-passed",
+      "cann-cla/yes",
+      "approved"
     ],
     "working_days_open": 2,
     "e2e_issues": [
@@ -596,7 +702,7 @@
     "draft": true,
     "title": "[WIP][feat] WIP: 自动生成 Muon 分桶",
     "created_at": "2026-12-09",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "NoGood",
@@ -666,9 +772,9 @@
     "iid": 1513,
     "state": "opened",
     "draft": false,
-    "title": "feat/cpu-offload-040-muon-overlap",
+    "title": "[feat] cpu-offload support muon overlap",
     "created_at": "2026-12-09",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "YueGuoDora",
@@ -813,13 +919,14 @@
     "draft": false,
     "title": "[feat](engram) v2: zero-D2H cache token passed through the compiled block",
     "created_at": "2026-12-08",
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "weixin_69877254",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1505",
     "labels": [
-      "cann-cla/yes"
+      "stat/needs-squash",
+      "cann-cla/no"
     ],
     "working_days_open": 4,
     "e2e_issues": []
@@ -865,15 +972,15 @@
     "draft": false,
     "title": "feat(moe): add BF16 MegaMoE support for DeepSeek V4 and V4.1 in eager and GraphTrainer",
     "created_at": "2026-12-08",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "jizewei",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1502",
     "labels": [
       "cann-cla/yes",
-      "ci-pipeline-passed",
-      "stat/needs-squash"
+      "stat/needs-squash",
+      "ci-pipeline-passed"
     ],
     "working_days_open": 4,
     "e2e_issues": [
@@ -948,17 +1055,18 @@
   },
   {
     "iid": 1497,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[feat] reuse upstream TorchTitan 0.4.0 EMA directly on Ascend NPU",
     "created_at": "2026-12-08",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "jiangna1111",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1497",
     "labels": [
       "approved",
+      "lgtm",
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
@@ -1440,19 +1548,21 @@
   },
   {
     "iid": 1472,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[feat] Add Qwen3.5 mixed quantization and A5 attention support",
     "created_at": "2026-12-04",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "lyj_love_code",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1472",
     "labels": [
       "stat/needs-squash",
       "cann-cla/yes",
-      "ci-pipeline-running"
+      "approved",
+      "lgtm",
+      "ci-pipeline-passed"
     ],
     "working_days_open": 6,
     "e2e_issues": []
@@ -2628,16 +2738,16 @@
     "iid": 1413,
     "state": "opened",
     "draft": false,
-    "title": "[feat][agent] (6/10) add training memory tuning skill",
+    "title": "[feat][agent] (6/10) add training memory recompute tuning skill",
     "created_at": "2026-11-28",
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "hitwdy",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1413",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "cann-cla/yes"
     ],
     "working_days_open": 10,
     "e2e_issues": []

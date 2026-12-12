@@ -1,18 +1,77 @@
 [
   {
+    "iid": 1046,
+    "state": "merged",
+    "draft": false,
+    "title": "test: 补充 list_list 属性尺寸计算的 UT 用例",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "2026-12-12",
+    "closed_at": "",
+    "author": "yelongjian",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/1046",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1045,
+    "state": "opened",
+    "draft": false,
+    "title": "【fix】:修复 `OpAICPUDef` 和 `OpHostCPUDef` 在 `impl_` 内存分配失败或为空时可能发生空指针解引用的问题",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "huxj153",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/1045",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "307"
+    ]
+  },
+  {
+    "iid": 1044,
+    "state": "opened",
+    "draft": false,
+    "title": "流水线安全修复",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "songchangxia",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/1044",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
     "iid": 1043,
     "state": "opened",
     "draft": false,
     "title": "【PR】:  sync develop to master 20261210",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "Jett_Woo",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1043",
     "labels": [
+      "stat/needs-squash",
       "cann-cla/yes",
-      "stat/needs-squash"
+      "ci-pipeline-passed"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -23,7 +82,7 @@
     "draft": false,
     "title": "fix(third_party): 离线三方件下载源对齐 cmake master-066 在线口径",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_UQE6G7Ro",
@@ -136,7 +195,7 @@
     "draft": false,
     "title": "fix: 处理算子库加载失败时mmDlerror为空(#443)",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "Dazhou_Cao",
@@ -163,6 +222,7 @@
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1035",
     "labels": [
       "cann-cla/yes",
+      "lgtm",
       "ci-pipeline-passed"
     ],
     "working_days_open": 2,
@@ -584,13 +644,14 @@
     "draft": false,
     "title": "docs: fix gert Shape dimension access examples",
     "created_at": "2026-12-04",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "gxhgxh2475698",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1014",
     "labels": [
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "stat/needs-squash"
     ],
     "working_days_open": 6,
     "e2e_issues": [
@@ -727,7 +788,7 @@
     "draft": false,
     "title": "[PR]: docs(metadef): rename duplicate variables in DataFormatToFormat example",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "KaranocaVe",
@@ -739,7 +800,8 @@
     ],
     "working_days_open": 8,
     "e2e_issues": [
-      "396"
+      "396",
+      "460"
     ]
   },
   {
@@ -748,7 +810,7 @@
     "draft": false,
     "title": "[PR]: docs(metadef): qualify Build example types with gert::",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "KaranocaVe",
@@ -760,7 +822,8 @@
     ],
     "working_days_open": 8,
     "e2e_issues": [
-      "395"
+      "395",
+      "460"
     ]
   },
   {
@@ -769,7 +832,7 @@
     "draft": false,
     "title": "[PR]: docs(metadef): correct default-constructed Tensor/TensorV2 member values",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "KaranocaVe",
@@ -781,7 +844,8 @@
     ],
     "working_days_open": 8,
     "e2e_issues": [
-      "393"
+      "393",
+      "460"
     ]
   },
   {
@@ -790,7 +854,7 @@
     "draft": false,
     "title": "[PR]: docs(metadef): document GetShapeSize overflow sentinel",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "KaranocaVe",
@@ -801,7 +865,8 @@
     ],
     "working_days_open": 8,
     "e2e_issues": [
-      "392"
+      "392",
+      "460"
     ]
   },
   {
@@ -1189,13 +1254,13 @@
   },
   {
     "iid": 985,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(package): 安装脚本交互循环遇到 EOF 时终止而不是无限重试",
     "created_at": "2026-12-02",
     "updated_at": "2026-12-11",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "yampolskiy",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/985",
     "labels": [
@@ -3082,14 +3147,14 @@
     "draft": false,
     "title": "MetaDef Docker quick-install minimum version is incompatible with `--platform`",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "KaranocaVe",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/892",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "stat/needs-squash",
+      "cann-cla/yes"
     ],
     "working_days_open": 8,
     "e2e_issues": [
@@ -4032,16 +4097,18 @@
   },
   {
     "iid": 845,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "docs(shape): describe the initializer-list constructor rank limit",
     "created_at": "2026-11-30",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "Qianqiuer",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/845",
     "labels": [
+      "approved",
+      "lgtm",
       "stat/needs-squash",
       "cann-cla/yes",
       "ci-pipeline-passed"
@@ -6103,24 +6170,24 @@
     ]
   },
   {
-    "iid": 746,
+    "iid": 747,
     "state": "opened",
     "draft": false,
-    "title": "TensorData::Release returns a manager for a null address",
+    "title": "2026 11 15 Metadef Get Format Name Negative Enum Contract Scan Wave16 01",
     "created_at": "2026-11-18",
     "updated_at": "2026-11-20",
     "merged_at": "",
     "closed_at": "",
     "author": "KaranocaVe",
-    "web_url": "https://gitcode.com/cann/metadef/merge_requests/746",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/747",
     "labels": [
-      "cann-cla/yes",
       "ci-pipeline-passed",
+      "cann-cla/yes",
       "stat/needs-squash"
     ],
     "working_days_open": 18,
     "e2e_issues": [
-      "253"
+      "252"
     ]
   },
   {

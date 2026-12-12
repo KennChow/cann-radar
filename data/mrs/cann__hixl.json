@@ -1,5 +1,122 @@
 [
   {
+    "iid": 1776,
+    "state": "opened",
+    "draft": false,
+    "title": "[docs]: 离线三方件下载地址与在线下载地址对齐(#1193)",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "tangjie66",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1776",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "1193"
+    ]
+  },
+  {
+    "iid": 1775,
+    "state": "opened",
+    "draft": false,
+    "title": "[test]: add A5 ub_ctp pre-smoke with embedded fullmesh",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "lugang11",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1775",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1774,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: log ibverbs NIC names and update the 1825 version",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "lugang11",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1774",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1773,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: propagate benchmark report failures (#1192)",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1773",
+    "labels": [
+      "cann-cla/yes",
+      "stat/needs-squash"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "1192"
+    ]
+  },
+  {
+    "iid": 1772,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: make empty copy_blocks a no-op (#1191)",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1772",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "1191"
+    ]
+  },
+  {
+    "iid": 1771,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: reject incomplete KV benchmark rank results (#1190)",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1771",
+    "labels": [
+      "cann-cla/yes",
+      "stat/needs-squash"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "1190"
+    ]
+  },
+  {
     "iid": 1770,
     "state": "opened",
     "draft": false,
@@ -72,8 +189,8 @@
     "author": "shiguangke",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1767",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "stat/needs-squash",
+      "cann-cla/yes"
     ],
     "working_days_open": 1,
     "e2e_issues": [
@@ -112,8 +229,8 @@
     "author": "shiguangke",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1765",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "stat/needs-squash",
+      "cann-cla/yes"
     ],
     "working_days_open": 1,
     "e2e_issues": [
@@ -173,7 +290,7 @@
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1762",
     "labels": [
       "cann-cla/yes",
-      "ci-pipeline-passed"
+      "stat/needs-squash"
     ],
     "working_days_open": 1,
     "e2e_issues": [
@@ -274,8 +391,8 @@
     "author": "shiguangke",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1757",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "stat/needs-squash",
+      "cann-cla/yes"
     ],
     "working_days_open": 1,
     "e2e_issues": [
@@ -314,8 +431,8 @@
     "author": "shiguangke",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1755",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "stat/needs-squash",
+      "cann-cla/yes"
     ],
     "working_days_open": 1,
     "e2e_issues": [
@@ -428,7 +545,7 @@
     "draft": false,
     "title": "[bugfix]: use monotonic time for KV thread startup timeout",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "shiguangke",
@@ -439,7 +556,6 @@
     ],
     "working_days_open": 2,
     "e2e_issues": [
-      "1162",
       "1167"
     ]
   },
@@ -489,15 +605,15 @@
     "draft": false,
     "title": "[bugfix]: use worker monotonic clock for KV release timeout",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "shiguangke",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1746",
     "labels": [
       "stat/needs-squash",
-      "cann-cla/yes",
-      "ci-pipeline-failed"
+      "ci-pipeline-failed",
+      "cann-cla/yes"
     ],
     "working_days_open": 2,
     "e2e_issues": [
@@ -510,7 +626,7 @@
     "draft": false,
     "title": "fix(third_party): 离线三方件下载源对齐 cmake master-066 在线口径",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_UQE6G7Ro",
@@ -607,14 +723,14 @@
     "draft": false,
     "title": "[bugfix]: stop installer prompts on stdin EOF",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "shiguangke",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1740",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-failed"
+      "ci-pipeline-failed",
+      "cann-cla/yes"
     ],
     "working_days_open": 2,
     "e2e_issues": [
@@ -682,18 +798,20 @@
   },
   {
     "iid": 1736,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[bugfix]: hixl_benchmark ub_mem 下 Host 侧 1G 大页 buffer 的申请与映射长度向上取整到 1 GiB(#1158)",
     "created_at": "2026-12-10",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "A-Liuhao",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1736",
     "labels": [
       "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm"
     ],
     "working_days_open": 2,
     "e2e_issues": [

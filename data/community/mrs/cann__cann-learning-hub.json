@@ -1,5 +1,148 @@
 [
   {
+    "iid": 1768,
+    "state": "opened",
+    "draft": false,
+    "title": "modify 01 02 chapter",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "YANXI_ZHAO",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1768",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1767,
+    "state": "opened",
+    "draft": false,
+    "title": "docs: 恢复 DeepSeek V4 超节点实践的 AutoFuse 训练资料入口",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_Z57idahf",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1767",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "1193"
+    ]
+  },
+  {
+    "iid": 1766,
+    "state": "merged",
+    "draft": false,
+    "title": "docs(blogs): 修正 SAM 投机解码训练文章中 Qwen3 配方链接及其显示文字（关联 #1164）",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
+    "closed_at": "",
+    "author": "Saturday22266",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1766",
+    "labels": [
+      "approved",
+      "lgtm",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "1164"
+    ]
+  },
+  {
+    "iid": 1765,
+    "state": "merged",
+    "draft": false,
+    "title": "fix(quick_start): 补全入门课第 4 题参考答案的 cpu_time 与 npu_time 计时（关联 #1147）",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
+    "closed_at": "",
+    "author": "Saturday22266",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1765",
+    "labels": [
+      "approved",
+      "lgtm",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "1147"
+    ]
+  },
+  {
+    "iid": 1764,
+    "state": "merged",
+    "draft": false,
+    "title": "docs(ascendc_operator_development): 03.02 补充 msOpGen 官方文档链接说明",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
+    "closed_at": "",
+    "author": "Saturday22266",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1764",
+    "labels": [
+      "lgtm",
+      "approved",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "1183"
+    ]
+  },
+  {
+    "iid": 1763,
+    "state": "merged",
+    "draft": false,
+    "title": "fix(workflows): keep environment.json parseable when dependencies are missing",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
+    "closed_at": "",
+    "author": "liyuhao21",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1763",
+    "labels": [
+      "stat/needs-squash",
+      "approved",
+      "lgtm",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "1073"
+    ]
+  },
+  {
+    "iid": 1762,
+    "state": "merged",
+    "draft": false,
+    "title": "fix(sparse): 修复 generate_long_tail_matrix 在 nnz 超出可达范围时的死循环（关联 #1074）",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
+    "closed_at": "",
+    "author": "Saturday22266",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1762",
+    "labels": [
+      "approved",
+      "lgtm",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "1074"
+    ]
+  },
+  {
     "iid": 1761,
     "state": "opened",
     "draft": false,
@@ -177,17 +320,19 @@
   },
   {
     "iid": 1752,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "docs(robot_dev): Lab8_2 参考资料改指向仓库现有内容 (#1041)",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
-    "merged_at": "",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "picy2008",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1752",
     "labels": [
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "approved",
+      "lgtm"
     ],
     "working_days_open": 2,
     "e2e_issues": [
@@ -332,17 +477,19 @@
   },
   {
     "iid": 1744,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix(hw_sys): 更新 Lecture2 参考资料中失效的昇腾产品介绍链接 (#1039)",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
-    "merged_at": "",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "picy2008",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1744",
     "labels": [
-      "cann-cla/yes"
+      "cann-cla/yes",
+      "approved",
+      "lgtm"
     ],
     "working_days_open": 2,
     "e2e_issues": [
@@ -693,13 +840,13 @@
   },
   {
     "iid": 1726,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix: sana_video json_file 读取改用 with 上下文管理器并显式 encoding (#1176)",
     "created_at": "2026-12-07",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-12",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-12",
     "author": "gcw_g4GeJCEm",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1726",
     "labels": [
@@ -1102,13 +1249,13 @@
   },
   {
     "iid": 1706,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "docs: 修复 SAM 投机解码训练文章的 Qwen3 配方入口",
     "created_at": "2026-12-04",
-    "updated_at": "2026-12-04",
+    "updated_at": "2026-12-11",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "gcw_Z57idahf",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1706",
     "labels": [
@@ -2696,7 +2843,7 @@
     "draft": false,
     "title": "新增 PyPTO 零基础算子开发课程",
     "created_at": "2026-11-27",
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_q9Js1dXQ",
@@ -3434,18 +3581,20 @@
   },
   {
     "iid": 1589,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "docs(ai_computing_embedded_system): 移除 Lab4_1 中指向不存在图片的引用",
     "created_at": "2026-11-21",
-    "updated_at": "2026-11-22",
-    "merged_at": "",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "gcw_uZ9OegMF",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1589",
     "labels": [
       "cann-cla/yes",
-      "stat/needs-squash"
+      "stat/needs-squash",
+      "lgtm",
+      "approved"
     ],
     "working_days_open": 15,
     "e2e_issues": [

@@ -1,5 +1,41 @@
 [
   {
+    "iid": "1194",
+    "state": "opened",
+    "created_at": "2026-12-12",
+    "closed_at": "",
+    "author": "kaku_sun",
+    "author_id": "672d6718ae148c7b7665219e",
+    "title": "[Bug] quick_start/cann_basics/04_npu_practice.ipynb 第4题 NPU 卷积计时缺少 warmup，加速比测得 0.0x",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "Saturday22266"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/1194",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1193",
+    "state": "opened",
+    "created_at": "2026-12-11",
+    "closed_at": "",
+    "author": "gcw_Z57idahf",
+    "author_id": "6a9a202b63ecda5a857cfa43",
+    "title": "恢复 DeepSeek V4 超节点实践的 AutoFuse 训练资料入口",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "Saturday22266"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/1193",
+    "working_days_open": 1
+  },
+  {
     "iid": "1192",
     "state": "opened",
     "created_at": "2026-12-11",
@@ -205,9 +241,9 @@
   },
   {
     "iid": "1181",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-08",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "zjun0",
     "author_id": "67919de4486a2e49301cb19f",
     "title": "[Bug-Report|缺陷反馈]: 仓库存在错误提交文件“1”",
@@ -215,11 +251,11 @@
       "bug-report"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "Saturday22266"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/1181",
     "working_days_open": 4
   },
@@ -245,9 +281,9 @@
   },
   {
     "iid": "1179",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-08",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "zjun0",
     "author_id": "67919de4486a2e49301cb19f",
     "title": "[Documentation|文档反馈]:文档内部的链接失效",
@@ -255,11 +291,11 @@
       "documentation"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "Saturday22266"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/1179",
     "working_days_open": 4
   },
@@ -532,37 +568,37 @@
   },
   {
     "iid": "1164",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-04",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "gcw_Z57idahf",
     "author_id": "6a9a202b63ecda5a857cfa43",
     "title": "[Documentation|文档反馈]: 修复 SAM 投机解码训练文章的 Qwen3 配方入口",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "进行中",
+    "issue_state": "已完成",
     "assignees": [
       "Saturday22266"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/1164",
     "working_days_open": 6
   },
   {
     "iid": "1163",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-04",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "qiuzhengyang",
     "author_id": "6a017682bcbe8a65a4da2d38",
     "title": "[Bug] Qwen RMSNorm 参考实现的 torch 注解无法解析",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "Saturday22266"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/1163",
     "working_days_open": 6
   },
@@ -2178,9 +2214,9 @@
   },
   {
     "iid": "1073",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-21",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "2301_80657784",
     "author_id": "66ea2c15d73db31c9e0cdcc8",
     "title": "[Bug-Report|缺陷反馈]: CANN 开发者共建计划--verify_environment.sh 在依赖缺失时生成无法解析的 environment.json",
@@ -2189,12 +2225,13 @@
       "Accepted"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "ink_polymer",
+      "Saturday22266",
       "lin_2009"
     ],
-    "user_notes_count": 5,
+    "user_notes_count": 6,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/1073",
     "working_days_open": 15
   },
@@ -2382,19 +2419,20 @@
   },
   {
     "iid": "1062",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-21",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "JerryJiao0628",
     "author_id": "672d6aa8fbbddc0c2008a855",
     "title": "[Documentation|文档反馈]: 3 处失效的 GitHub 外链（robot_localization 仓库转移 / prime-rl wordle 目录调整 / torchtitan FSDP 文档迁移）",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
-      "ink_polymer"
+      "ink_polymer",
+      "Saturday22266"
     ],
-    "user_notes_count": 4,
+    "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/1062",
     "working_days_open": 15
   },
@@ -2420,19 +2458,20 @@
   },
   {
     "iid": "1060",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-20",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "JerryJiao0628",
     "author_id": "672d6aa8fbbddc0c2008a855",
     "title": "[Documentation|文档反馈]: pyasc 01_add/02_add_framework README 算子规格表格存在多余闭合标签 </tr>",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
-      "ink_polymer"
+      "ink_polymer",
+      "Saturday22266"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/1060",
     "working_days_open": 16
   },
@@ -2450,9 +2489,10 @@
     "issue_type": "任务",
     "issue_state": "已完成",
     "assignees": [
-      "ink_polymer"
+      "ink_polymer",
+      "Saturday22266"
     ],
-    "user_notes_count": 3,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/1059",
     "working_days_open": 16
   },
@@ -2778,9 +2818,9 @@
   },
   {
     "iid": "1041",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-19",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "gcw_h1SlvTBJ",
     "author_id": "6874fc1470f8532fca30ccb8",
     "title": "CANN开发者共建计划--[Bug-Report|缺陷反馈]: Lab6_2/Lab8_2 引用的 exp6/exp8 实验配套目录与课件未随仓库发布",
@@ -2788,12 +2828,13 @@
       "bug-report"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "chenmingyu",
-      "ink_polymer"
+      "ink_polymer",
+      "Saturday22266"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/1041",
     "working_days_open": 17
   },
@@ -2820,9 +2861,9 @@
   },
   {
     "iid": "1039",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-19",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "gcw_h1SlvTBJ",
     "author_id": "6874fc1470f8532fca30ccb8",
     "title": "CANN开发者共建计划--[Bug-Report|缺陷反馈]: Lecture2 智能硬件系统课件中「昇腾产品介绍」链接 hiascend.com/hardware 返回 404",
@@ -2830,12 +2871,13 @@
       "bug-report"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "chenmingyu",
-      "ink_polymer"
+      "ink_polymer",
+      "Saturday22266"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/1039",
     "working_days_open": 17
   },
@@ -3031,20 +3073,21 @@
   },
   {
     "iid": "1029",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-18",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "abulu",
     "author_id": "68efb03b16d3ad59e2fe15c5",
     "title": "【CANN开发者共建计划】[Documentation|文档反馈]: standalone test",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "ink_polymer",
-      "abulu"
+      "abulu",
+      "Saturday22266"
     ],
-    "user_notes_count": 3,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/1029",
     "working_days_open": 18
   },
@@ -4459,7 +4502,7 @@
     "assignees": [
       "ink_polymer"
     ],
-    "user_notes_count": 3,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/953",
     "working_days_open": 26
   },
@@ -4699,19 +4742,20 @@
   },
   {
     "iid": "939",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-05",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "2401_83497829",
     "author_id": "67b6e9486b45590b5ace6e0a",
     "title": "[Documentation|文档反馈]:加速计算课程大纲把 quick_start/first_operator_api_call 写成 tutorials/，指向不存在的目录",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "进行中",
+    "issue_state": "已完成",
     "assignees": [
-      "ink_polymer"
+      "ink_polymer",
+      "Saturday22266"
     ],
-    "user_notes_count": 3,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/939",
     "working_days_open": 27
   },
@@ -4891,9 +4935,10 @@
     "issue_state": "已完成",
     "assignees": [
       "ink_polymer",
-      "Ethan_Zou"
+      "Ethan_Zou",
+      "Saturday22266"
     ],
-    "user_notes_count": 3,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/929",
     "working_days_open": 30
   },
@@ -4917,19 +4962,20 @@
   },
   {
     "iid": "927",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-10-31",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "Endles_open_775",
     "author_id": "66752ba9a9f3b171989954b4",
     "title": "CANN 开发者共建计划--[Course-Feedback|课程反馈]: RAG 教程 split_document 将代码块内注释误识别为章节标题",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "进行中",
+    "issue_state": "已完成",
     "assignees": [
-      "ink_polymer"
+      "ink_polymer",
+      "Saturday22266"
     ],
-    "user_notes_count": 4,
+    "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/cann-learning-hub/issues/927",
     "working_days_open": 30
   },

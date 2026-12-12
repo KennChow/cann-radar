@@ -1,5 +1,135 @@
 [
   {
+    "iid": "579",
+    "state": "opened",
+    "created_at": "2026-12-11",
+    "closed_at": "",
+    "author": "ling-DT",
+    "author_id": "6822c1d1096b0e7b44aa5974",
+    "title": "[需求] CV融合适配FP32高精度MatMul BF16x9模板",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "ling-DT"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/579",
+    "working_days_open": 1
+  },
+  {
+    "iid": "578",
+    "state": "opened",
+    "created_at": "2026-12-11",
+    "closed_at": "",
+    "author": "gcw_EkTYFH3T",
+    "author_id": "6acf2fa09a10192f3355abd3",
+    "title": "[Bug-Report|缺陷反馈]: NWA 格式转换未去除 C0 补齐通道，合法的非对齐 C 被误报 SHAPE_MISMATCH",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "gcw_EkTYFH3T"
+    ],
+    "user_notes_count": 3,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/578",
+    "working_days_open": 1
+  },
+  {
+    "iid": "577",
+    "state": "opened",
+    "created_at": "2026-12-11",
+    "closed_at": "",
+    "author": "wangdingjun",
+    "author_id": "6a05b5a9c96a6900fc0e1237",
+    "title": "[Bug-Report|缺陷反馈]: TensorAlloc 局部声明导致跨作用域张量引用未声明，生成 kernel 编译失败",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "wangdingjun"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/577",
+    "working_days_open": 1
+  },
+  {
+    "iid": "576",
+    "state": "opened",
+    "created_at": "2026-12-11",
+    "closed_at": "",
+    "author": "wangdingjun",
+    "author_id": "6a05b5a9c96a6900fc0e1237",
+    "title": "[Bug-Report|缺陷反馈]: Broadcast 输入张量参与复用规划导致 workspace 错位",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "wangdingjun"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/576",
+    "working_days_open": 1
+  },
+  {
+    "iid": "575",
+    "state": "opened",
+    "created_at": "2026-12-11",
+    "closed_at": "",
+    "author": "gcw_UQE6G7Ro",
+    "author_id": "688de7df99bb701beaeeb544",
+    "title": "三方件离线下载链接老旧化整改",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/575",
+    "working_days_open": 1
+  },
+  {
+    "iid": "574",
+    "state": "opened",
+    "created_at": "2026-12-11",
+    "closed_at": "",
+    "author": "zqmin",
+    "author_id": "6719bf054af15e11abd4951d",
+    "title": "[Bug-Report|缺陷反馈]: norm 重计算模板强制选择条件的字节数按 int32 相乘，大张量下 host 编译整型溢出报错",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "zqmin"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/574",
+    "working_days_open": 1
+  },
+  {
+    "iid": "573",
+    "state": "opened",
+    "created_at": "2026-12-11",
+    "closed_at": "",
+    "author": "gcw_V3YyYBt1",
+    "author_id": "68ef093cdf95a9103a88e723",
+    "title": "[Bug-Report|缺陷反馈]: Softmax 融合算子计算错误：归约结果被当作完整向量使用",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "gcw_V3YyYBt1"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/graph-autofusion/issues/573",
+    "working_days_open": 1
+  },
+  {
     "iid": "572",
     "state": "opened",
     "created_at": "2026-12-10",

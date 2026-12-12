@@ -1,15 +1,417 @@
 [
   {
-    "iid": 3812,
+    "iid": 3848,
     "state": "opened",
     "draft": false,
-    "title": "fix: NormRecompute 场景跳过 reduce 通用切分，修复重算任务与通用分区冲突",
+    "title": "fix docs(mlir): 修正 bridge 模块注释并与实现对齐",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gaoshuer1",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3848",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-running"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3847,
+    "state": "opened",
+    "draft": false,
+    "title": "chore: [仅打包验证] GAF develop 单行注释调整",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wj1026",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3847",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3846,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 修复 Load 前移导致 TQue 连续入队引发的 kernel 死循环，并收敛 Broadcast 输入生命周期",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wangdingjun",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3846",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3845,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: ReduceInit 在 repeat 间隔超过 255 时的两条补零退路出错，大 tile 尾块的残留数据被计入 reduce 结果",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "zqmin",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3845",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "BUILD-SUCC",
+      "lgtm"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "564",
+      "557"
+    ]
+  },
+  {
+    "iid": 3844,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: SIMT 融合体 Relu 标量表达式改用 C 接口 fmaxf 并前置 NaN 守卫（仅 950 系列），修 relu将 NaN set成 0",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wangyichao0421",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3844",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "lgtm"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3843,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 整行归约结果被二元逐元素算子直接使用时按 UB 标量取值-代码同步",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "JaydenChu",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3843",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "BUILD-SUCC",
+      "lgtm"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3842,
+    "state": "opened",
+    "draft": false,
+    "title": "feat: [9.2.0] 回合 PR3303 int64/uint64 支持、PR3759 bit掩码优化与 PR3833 Logical tmp 按tile分配",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wei_shi",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3842",
+    "labels": [
+      "cann-cla/yes",
+      "stat/needs-squash",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3841,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: [9.3.0] Broadcast 输入张量标记为不可复用，修复复用错位导致的 workspace 问题（同步 develop!3812）",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wangdingjun",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3841",
+    "labels": [
+      "cann-cla/yes",
+      "BUILD-SUCC",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "576"
+    ]
+  },
+  {
+    "iid": 3840,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】: 修复 Compare 算子标量广播及跨行计算错误",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "chupeng1996",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3840",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "SC-SUCC",
+      "BUILD-SUCC"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3839,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: [9.3.0] 回合 Compare 算子标量广播及跨行计算错误修复",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Ren_Jie",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3839",
+    "labels": [
+      "cann-cla/yes",
+      "stat/needs-squash"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3838,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 保护 tiling 产物事务和错误处理",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "zhang_shengjie",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3838",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3837,
+    "state": "opened",
+    "draft": false,
+    "title": "feat: CV融合适配FP32高精度MatMul BF16x9模板",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "ling-DT",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3837",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "579"
+    ]
+  },
+  {
+    "iid": 3836,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: [9.3.0] 修复v35 concat split偏移越界与store负src_stride下溢(cherry-pick aee57086)",
     "created_at": "2026-12-11",
     "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
-    "author": "wangdingjun",
-    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3812",
+    "author": "Jett_Woo",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3836",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3835,
+    "state": "closed",
+    "draft": false,
+    "title": "refactor: 抽取store负步长改写共享helper并补ResolveDiffDim回归UT",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "2026-12-11",
+    "author": "Jett_Woo",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3835",
+    "labels": [],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3834,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 兼容 BMM 批次驻留 stride 参数传递",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "ling-DT",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3834",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3833,
+    "state": "opened",
+    "draft": false,
+    "title": "perf: LogicalAnd/LogicalOr 的 tmp 按 tile 大小分配并同步修正 ATT 性能公式",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wei_shi",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3833",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3832,
+    "state": "closed",
+    "draft": false,
+    "title": "fix: [9.3.0] 修复v35 concat split偏移越界与store负src_stride下溢(cherry-pick)",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "2026-12-11",
+    "author": "Jett_Woo",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3832",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3831,
+    "state": "merged",
+    "draft": false,
+    "title": "fix: 修复v35 concat split偏移越界与store负src_stride下溢",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
+    "closed_at": "",
+    "author": "Jett_Woo",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3831",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3830,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】:  sync develop to master 20261211",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Jett_Woo",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3830",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3829,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(nwa): drop C0 padding before dump comparison",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_EkTYFH3T",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3829",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "578"
+    ]
+  },
+  {
+    "iid": 3828,
+    "state": "closed",
+    "draft": false,
+    "title": "fix: 修复v35 concat split偏移越界与store负src_stride下溢",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "2026-12-11",
+    "author": "Jett_Woo",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3828",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3827,
+    "state": "closed",
+    "draft": false,
+    "title": "fix: 修复v35 split concat store源行窄于目标行时src_stride下溢越界",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "2026-12-11",
+    "author": "Jett_Woo",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3827",
     "labels": [
       "cann-cla/yes",
       "ci-pipeline-failed"
@@ -18,13 +420,313 @@
     "e2e_issues": []
   },
   {
-    "iid": 3811,
+    "iid": 3826,
     "state": "opened",
+    "draft": false,
+    "title": "fix: 标量广播折叠跳过 reduce 源，修复二元算子越界读取 reduce 结果",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hamburgerbobo",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3826",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3825,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】: 简要描述",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "SeasonChu",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3825",
+    "labels": [
+      "enhancement",
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3824,
+    "state": "merged",
+    "draft": false,
+    "title": "【PR】: fix(autofuse): Rand/Randn性能优化",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
+    "closed_at": "",
+    "author": "gcw_EkH8PCdp",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3824",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "lgtm",
+      "approved",
+      "enhancement",
+      "stat/needs-squash"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3823,
+    "state": "opened",
+    "draft": false,
+    "title": "fix：FindRoot 改为迭代并增加环检测，避免父映射成环导致栈溢出",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_VrYdxeoU",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3823",
+    "labels": [
+      "cann-cla/yes",
+      "enhancement",
+      "stat/needs-squash"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3822,
+    "state": "opened",
+    "draft": false,
+    "title": "fix：FindRoot 改为迭代并增加环检测，避免父映射成环导致栈溢出",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_VrYdxeoU",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3822",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "enhancement",
+      "stat/needs-squash"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3821,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: FindRoot 改为迭代查找，修复悬空节点引发的无限递归栈溢出",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hamburgerbobo",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3821",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3820,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: [9.3.0] 广播 workspace 打分修正 + 退化广播轴合并 + 多 reduce R-core 优化（基于 develop）",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "czways",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3820",
+    "labels": [
+      "stat/needs-squash",
+      "ci-pipeline-failed",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3819,
+    "state": "merged",
+    "draft": false,
+    "title": "fix: [9.3.0] 回合 PR!3767（修复 AR 归约重复计算循环轴导致的结果错位）",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
+    "closed_at": "",
+    "author": "Ren_Jie",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3819",
+    "labels": [
+      "lgtm",
+      "BUILD-SUCC",
+      "approved",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3818,
+    "state": "merged",
+    "draft": false,
+    "title": "fix: [9.3.0] norm 重计算模板打分函数的字节数按 64 位相乘，修复大张量下 host 编译整型溢出报错（同步 PR!3777）",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
+    "closed_at": "",
+    "author": "zqmin",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3818",
+    "labels": [
+      "cann-cla/yes",
+      "approved",
+      "BUILD-SUCC",
+      "lgtm",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "574"
+    ]
+  },
+  {
+    "iid": 3817,
+    "state": "opened",
+    "draft": false,
+    "title": "流水线安全修复",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "songchangxia",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3817",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3816,
+    "state": "merged",
+    "draft": false,
+    "title": "feat: [9.3.0] 回合 PR!3759（比较结果保持bit掩码直接作为Select条件，省去bit/字节掩码往返转换）",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
+    "closed_at": "",
+    "author": "wei_shi",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3816",
+    "labels": [
+      "approved",
+      "BUILD-SUCC",
+      "stat/needs-squash",
+      "SC-SUCC",
+      "cann-cla/yes",
+      "lgtm",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3815,
+    "state": "merged",
+    "draft": false,
+    "title": "fix: 兼容 Blaze 全载 kernel 的批次驻留调度接口",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
+    "closed_at": "",
+    "author": "ling-DT",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3815",
+    "labels": [
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3814,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 保护 ATT 主线模板语义",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "zhang_shengjie",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3814",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3813,
+    "state": "opened",
+    "draft": false,
+    "title": "debug: 增加 AF_DEBUG_TILING 环境变量打印各阶段运行时 tiling（临时定位用，不合入）",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "JaydenChu",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3813",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-failed",
+      "stat/needs-squash"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3812,
+    "state": "merged",
+    "draft": false,
+    "title": "fix: Broadcast 输入张量标记为不可复用，修复复用错位导致的 workspace 问题",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
+    "closed_at": "",
+    "author": "wangdingjun",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3812",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "576"
+    ]
+  },
+  {
+    "iid": 3811,
+    "state": "merged",
     "draft": false,
     "title": "fix: [9.3.0] 修复 Tensor UB CV 融合遗漏 L0 M 子块（同步 !3707）",
     "created_at": "2026-12-11",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "ling-DT",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3811",
@@ -32,6 +734,7 @@
       "SC-SUCC",
       "BUILD-SUCC",
       "lgtm",
+      "approved",
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
@@ -42,34 +745,39 @@
   },
   {
     "iid": 3810,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix: [9.3.0] 广播 workspace 打分修正 + 退化广播轴合并 + 多 reduce R-core（VF 39 条 + reduce 5 条 af>=noaf）",
     "created_at": "2026-12-11",
     "updated_at": "2026-12-11",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "czways",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3810",
-    "labels": [],
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/no"
+    ],
     "working_days_open": 1,
     "e2e_issues": []
   },
   {
     "iid": 3809,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix(att): 限定 tradeoff 跳过搜核的范围",
     "created_at": "2026-12-11",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "zhang_shengjie",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3809",
     "labels": [
+      "lgtm",
       "stat/needs-squash",
       "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "approved"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -170,21 +878,26 @@
   },
   {
     "iid": 3803,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: [9.3.0] 张量声明收口到 SiteAllocTensorDefine，修复跨作用域张量引用未声明问题（同步 develop!3741）",
     "created_at": "2026-12-11",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "wangdingjun",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3803",
     "labels": [
+      "lgtm",
+      "BUILD-SUCC",
+      "approved",
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
     "working_days_open": 1,
-    "e2e_issues": []
+    "e2e_issues": [
+      "577"
+    ]
   },
   {
     "iid": 3802,
@@ -267,12 +980,13 @@
     "draft": false,
     "title": "fix(schedule): remove the split-concat store template skip for sub-32B inputs",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "hamburgerbobo",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3798",
     "labels": [
+      "BUILD-SUCC",
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
@@ -281,16 +995,17 @@
   },
   {
     "iid": 3797,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: [9.3.0] 静态 UB 模板过滤对无意义的求值结果不再打印错误日志（cherry-pick !3786）",
     "created_at": "2026-12-10",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "gcw_V3YyYBt1",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3797",
     "labels": [
+      "approved",
       "cann-cla/yes",
       "SC-SUCC",
       "ci-pipeline-passed",
@@ -322,18 +1037,19 @@
   },
   {
     "iid": 3795,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: 补全 test_index_expr_arange_schema 链接依赖，并在构建文档中补充 lcov 依赖",
     "created_at": "2026-12-10",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "yixiqin",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3795",
     "labels": [
       "cann-cla/yes",
       "ci-pipeline-passed",
+      "approved",
       "lgtm"
     ],
     "working_days_open": 2,
@@ -360,22 +1076,26 @@
   },
   {
     "iid": 3793,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: 整行归约结果被二元逐元素算子直接使用时按 UB 标量取值",
     "created_at": "2026-12-10",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "JaydenChu",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3793",
     "labels": [
+      "approved",
+      "lgtm",
       "stat/needs-squash",
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
     "working_days_open": 2,
-    "e2e_issues": []
+    "e2e_issues": [
+      "573"
+    ]
   },
   {
     "iid": 3792,
@@ -402,7 +1122,7 @@
     "draft": false,
     "title": "fix(third_party): 离线三方件下载源对齐 cmake master-066 在线口径",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_UQE6G7Ro",
@@ -454,20 +1174,22 @@
   },
   {
     "iid": 3788,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
-    "title": "fix(att): 修复 WhereExtend 尾块漏算并完善错误处理",
+    "title": "fix(att): 修复A2/3 WhereExtend 尾块漏算并完善错误处理&更新脚本及文档",
     "created_at": "2026-12-10",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "zhang_shengjie",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3788",
     "labels": [
       "stat/needs-squash",
       "cann-cla/yes",
-      "ci-pipeline-failed",
-      "enhancement"
+      "ci-pipeline-passed",
+      "approved",
+      "enhancement",
+      "lgtm"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -620,12 +1342,13 @@
     "draft": false,
     "title": "【PR】: fix: FloorDiv 内部操作数按接口 dtype 计算后再升精度，修复与子图外 fp16 标量舍入不一致导致的精度错误",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "hamburgerbobo",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3780",
     "labels": [
+      "ci-pipeline-passed",
       "cann-cla/yes",
       "stat/needs-squash"
     ],
@@ -713,12 +1436,12 @@
   },
   {
     "iid": 3775,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[9.3.0] fix: 修复 MM/BMM 输出广播的 UB 候选和 callback 容量绑定",
     "created_at": "2026-12-10",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "ling-DT",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3775",
@@ -727,7 +1450,8 @@
       "ci-pipeline-passed",
       "lgtm",
       "SC-SUCC",
-      "BUILD-SUCC"
+      "BUILD-SUCC",
+      "approved"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -920,37 +1644,44 @@
   },
   {
     "iid": 3765,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "【PR】:  sync develop to master 20261210",
     "created_at": "2026-12-10",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "Jett_Woo",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3765",
     "labels": [
       "cann-cla/yes",
       "stat/needs-squash",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm"
     ],
     "working_days_open": 2,
     "e2e_issues": []
   },
   {
     "iid": 3764,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: double-tile Mean 收尾 Muls 归一化跨循环可见张量，修复缩放引用循环内局部变量导致的编译错误",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
-    "merged_at": "",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "gcw_VrYdxeoU",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3764",
     "labels": [
+      "lgtm",
+      "approved",
+      "enhancement",
       "cann-cla/yes",
-      "enhancement"
+      "ci-pipeline-passed",
+      "stat/needs-squash",
+      "BUILD-SUCC"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -1003,14 +1734,14 @@
     "draft": false,
     "title": "chore: empty PR to 9.3.0 (trigger build)",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "Ren_Jie",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3761",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "cann-cla/yes"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -1124,14 +1855,12 @@
     "draft": false,
     "title": "chore: 9.3.0 空占位 PR（无代码变更）",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "wangdingjun",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3755",
-    "labels": [
-      "ci-pipeline-failed"
-    ],
+    "labels": [],
     "working_days_open": 2,
     "e2e_issues": []
   },
@@ -1156,20 +1885,22 @@
   },
   {
     "iid": 3753,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: [9.3.0] 回合 PR!3706 / PR!3737 / PR!3773（L3 UB 多行 tile 优化 + SIMT 融合组 primary-first 修复 + 非 Norm SK gather index 物化）",
     "created_at": "2026-12-10",
     "updated_at": "2026-12-11",
-    "merged_at": "",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "wangyichao0421",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3753",
     "labels": [
-      "BUILD-SUCC",
+      "approved",
       "cann-cla/yes",
       "stat/needs-squash",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "lgtm",
+      "BUILD-SUCC"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -1586,17 +2317,19 @@
   },
   {
     "iid": 3732,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: ReduceInit 在 repeat 间隔超过 255 时的两条补零退路出错，大 tile 尾块的残留数据被计入 reduce 结果",
     "created_at": "2026-12-09",
-    "updated_at": "2026-12-09",
-    "merged_at": "",
+    "updated_at": "2026-12-11",
+    "merged_at": "2026-12-11",
     "closed_at": "",
     "author": "zqmin",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3732",
     "labels": [
       "ci-pipeline-passed",
+      "lgtm",
+      "approved",
       "cann-cla/yes"
     ],
     "working_days_open": 3,
@@ -2395,13 +3128,13 @@
   },
   {
     "iid": 3692,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix: SIMT 融合组成员先于主成员时的发射顺序、内存复用与输入偏移，修复 gather 融合结果错误",
     "created_at": "2026-12-08",
-    "updated_at": "2026-12-08",
+    "updated_at": "2026-12-12",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-12",
     "author": "zqmin",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3692",
     "labels": [
@@ -2707,13 +3440,13 @@
   },
   {
     "iid": 3677,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix: AscendC 扩展接口补充向量流水屏障，并修复 Compare 浮点 NE 尾部掩码位未写入",
     "created_at": "2026-12-08",
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-12",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-12",
     "author": "zqmin",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3677",
     "labels": [
@@ -5639,7 +6372,7 @@
     "draft": false,
     "title": "【fix】: Rename binary files when operator names are too long",
     "created_at": "2026-12-04",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "Achilles_d",
@@ -8068,7 +8801,7 @@
     "draft": false,
     "title": "fix: 修正图解析器错误日志的格式化参数",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "weixin_425213531",
@@ -8644,7 +9377,7 @@
     "draft": false,
     "title": "docs: AGENTS.md 增加 Markdown 硬换行",
     "created_at": "2026-12-01",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "qq_40517592",
@@ -9418,13 +10151,13 @@
   },
   {
     "iid": 3347,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "【PR】: perf(autofuse): vectorize seeded Rand and Randn Philox",
     "created_at": "2026-11-30",
     "updated_at": "2026-12-11",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "gcw_EkH8PCdp",
     "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3347",
     "labels": [
@@ -9564,7 +10297,7 @@
     "draft": false,
     "title": "revert(att): 回退 PR #3322",
     "created_at": "2026-11-30",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "2026-12-01",
     "author": "zhang_shengjie",
@@ -11750,7 +12483,7 @@
     "draft": false,
     "title": "ci: develop baseline package (empty commit)",
     "created_at": "2026-11-25",
-    "updated_at": "2026-12-08",
+    "updated_at": "2026-12-11",
     "merged_at": "",
     "closed_at": "",
     "author": "wangyichao0421",
@@ -13416,6 +14149,24 @@
       "ci-pipeline-passed",
       "lgtm",
       "approved"
+    ],
+    "working_days_open": 15,
+    "e2e_issues": []
+  },
+  {
+    "iid": 3149,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】: perf: 索引链 int64 收窄 int32，恢复 VF 64 lane 并行",
+    "created_at": "2026-11-21",
+    "updated_at": "2026-11-25",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wei_shi",
+    "web_url": "https://gitcode.com/cann/graph-autofusion/merge_requests/3149",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
     ],
     "working_days_open": 15,
     "e2e_issues": []
@@ -21654,7 +22405,7 @@
     "draft": false,
     "title": "fix(skills): whitelist af-reg-ascir in .gitignore",
     "created_at": "2026-11-02",
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "wang_bo",
@@ -21665,7 +22416,9 @@
       "ci-pipeline-passed"
     ],
     "working_days_open": 30,
-    "e2e_issues": []
+    "e2e_issues": [
+      "431"
+    ]
   },
   {
     "iid": 2737,

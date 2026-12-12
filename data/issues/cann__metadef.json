@@ -1,5 +1,80 @@
 [
   {
+    "iid": "460",
+    "state": "opened",
+    "created_at": "2026-12-11",
+    "closed_at": "",
+    "author": "KaranocaVe",
+    "author_id": "682829bcddc3c54994a73773",
+    "title": "【文档汇总】GERT/GE API 文档问题汇总（#392/#393/#395/#396）",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "KaranocaVe",
+      "jikai-tyler"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/metadef/issues/460",
+    "working_days_open": 1
+  },
+  {
+    "iid": "459",
+    "state": "opened",
+    "created_at": "2026-12-11",
+    "closed_at": "",
+    "author": "gcw_UQE6G7Ro",
+    "author_id": "688de7df99bb701beaeeb544",
+    "title": "三方件离线下载链接老旧化整改",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "jikai-tyler"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/metadef/issues/459",
+    "working_days_open": 1
+  },
+  {
+    "iid": "458",
+    "state": "opened",
+    "created_at": "2026-12-11",
+    "closed_at": "",
+    "author": "dc686868",
+    "author_id": "67a72ce5358e2823fa573f62",
+    "title": "[Documentation|文档反馈]: 英文侧缺少算子符号化推导（SymbolShape/SymbolTensor/InferSymbolContext）32 篇 API 文档",
+    "labels": [],
+    "issue_type": "文档",
+    "issue_state": "待办的",
+    "assignees": [
+      "jikai-tyler"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/metadef/issues/458",
+    "working_days_open": 1
+  },
+  {
+    "iid": "457",
+    "state": "opened",
+    "created_at": "2026-12-11",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug-Report|缺陷反馈]: scripts/package/metadef/scripts/ 下 install.sh 等 4 个打包脚本未给 dirname $(readlink -f \"$0\") 加引号，路径含空格时失败",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "jikai-tyler"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/metadef/issues/457",
+    "working_days_open": 1
+  },
+  {
     "iid": "456",
     "state": "opened",
     "created_at": "2026-12-10",
@@ -1115,37 +1190,37 @@
   },
   {
     "iid": "396",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "Fix duplicate declarations in the English `DataFormatToFormat` example",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "autumn982"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/396",
     "working_days_open": 8
   },
   {
     "iid": "395",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "修正 OpInferDataTypeContextBuilder::Build 双语示例的类型限定",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "autumn982"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/395",
     "working_days_open": 8
   },
@@ -1169,37 +1244,37 @@
   },
   {
     "iid": "393",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "GERT Tensor constructors document initialized defaults as undefined",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "autumn982"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/393",
     "working_days_open": 8
   },
   {
     "iid": "392",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "`gert::Shape::GetShapeSize` English page omits the overflow sentinel",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "autumn982"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/metadef/issues/392",
     "working_days_open": 8
   },
@@ -2100,7 +2175,7 @@
     "assignees": [
       "Dazhou_Cao"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/343",
     "working_days_open": 8
   },
@@ -2749,7 +2824,7 @@
     "issue_type": "任务",
     "issue_state": "待办的",
     "assignees": [
-      "xiebangrui2025"
+      "huxj153"
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/metadef/issues/307",
@@ -2757,9 +2832,9 @@
   },
   {
     "iid": "306",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-30",
-    "closed_at": "",
+    "closed_at": "2026-12-11",
     "author": "Qianqiuer",
     "author_id": "693d047c3c8bb212864a8673",
     "title": "[Documentation|文档反馈]: Shape 列表构造文档遗漏秩上限及超限结果",
@@ -2767,7 +2842,7 @@
       "documentation"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "xiebangrui2025"
     ],
