@@ -1,5 +1,86 @@
 [
   {
+    "iid": "1128",
+    "state": "opened",
+    "created_at": "2026-12-12",
+    "closed_at": "",
+    "author": "qizihao777",
+    "author_id": "6ab4df994bd1db2e1d2dc930",
+    "title": "[Feature]: npugraph_ex的 ShapesSpec 在线适配",
+    "labels": [
+      "feature"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "TODO",
+    "assignees": [
+      "qizihao777"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1128",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1127",
+    "state": "opened",
+    "created_at": "2026-12-12",
+    "closed_at": "",
+    "author": "qizihao777",
+    "author_id": "6ab4df994bd1db2e1d2dc930",
+    "title": "[Feature]: TorchAir 在线 GE 的 `ShapesSpec` 适配",
+    "labels": [
+      "feature"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "TODO",
+    "assignees": [
+      "qizihao777"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1127",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1126",
+    "state": "opened",
+    "created_at": "2026-12-12",
+    "closed_at": "",
+    "author": "qizihao777",
+    "author_id": "6ab4df994bd1db2e1d2dc930",
+    "title": "[Feature]:ShapesSpec 缓存与阶段产物恢复",
+    "labels": [
+      "feature"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "TODO",
+    "assignees": [
+      "qizihao777"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1126",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1125",
+    "state": "closed",
+    "created_at": "2026-12-12",
+    "closed_at": "2026-12-12",
+    "author": "ling-DT",
+    "author_id": "6822c1d1096b0e7b44aa5974",
+    "title": "[Bug]: AscendC 高维 BMM 恢复丢失方阵转置寻址导致 fallback 精度错误",
+    "labels": [
+      "bug",
+      "resolved"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "DONE",
+    "assignees": [
+      "ling-DT"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1125",
+    "working_days_open": 0
+  },
+  {
     "iid": "1124",
     "state": "closed",
     "created_at": "2026-12-11",
@@ -2129,7 +2210,7 @@
     "closed_at": "",
     "author": "qizihao777",
     "author_id": "6ab4df994bd1db2e1d2dc930",
-    "title": "[Feature]: torch.compile/make_fx适配dynamic_spec",
+    "title": "[Feature]: Inductor的 ShapesSpec`在线适配",
     "labels": [
       "feature"
     ],

@@ -1,5 +1,45 @@
 [
   {
+    "iid": 1556,
+    "state": "opened",
+    "draft": false,
+    "title": "[fix] use actual log interval for elapsed_time_per_step",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_EkTYFH3T",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1556",
+    "labels": [
+      "ci-pipeline-passed",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "157",
+      "256"
+    ]
+  },
+  {
+    "iid": 1555,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat] DeepSeek-V4.1: add opt-in cann_ops_transformer.flash_attn override for ViT on A5",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "xuyujun",
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1555",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
     "iid": 1554,
     "state": "opened",
     "draft": true,
@@ -148,16 +188,15 @@
     "iid": 1546,
     "state": "opened",
     "draft": false,
-    "title": "[perf][config] Add DeepSeek-V4.1 64K 8p A5 perf config/script and env-overridable stream knobs",
+    "title": "[perf][config] Tune DeepSeek-V4.1 1M A5 script and add 64K 8p A5 perf config/script",
     "created_at": "2026-12-11",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "hitwdy",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1546",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "cann-cla/yes"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -314,13 +353,13 @@
   },
   {
     "iid": 1537,
-    "state": "opened",
+    "state": "closed",
     "draft": true,
     "title": "[WIP]feat/bert",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-12",
     "author": "huangjiaxin_1",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1537",
     "labels": [
@@ -368,17 +407,18 @@
   {
     "iid": 1534,
     "state": "opened",
-    "draft": true,
-    "title": "[WIP]feat/moonep-mxfp8-integration",
+    "draft": false,
+    "title": "feat/moonep-mxfp8-integration",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "huangjiaxin_1",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1534",
     "labels": [
       "stat/needs-squash",
-      "cann-cla/yes"
+      "cann-cla/no",
+      "ci-pipeline-failed"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -407,15 +447,14 @@
     "draft": false,
     "title": "refactor(moonep):重构moonep高精路径算子接入代码",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "MissingPompeii",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1532",
     "labels": [
       "cann-cla/yes",
-      "stat/needs-squash",
-      "ci-pipeline-passed"
+      "stat/needs-squash"
     ],
     "working_days_open": 2,
     "e2e_issues": []
@@ -484,14 +523,14 @@
     "draft": false,
     "title": "[test] Run the quantized DeepSeek-V4 cases in the A5 integration job",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "mystri",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1528",
     "labels": [
       "cann-cla/yes",
-      "ci-pipeline-failed",
+      "ci-pipeline-passed",
       "stat/needs-squash"
     ],
     "working_days_open": 2,
@@ -2705,14 +2744,15 @@
     "draft": false,
     "title": "[feat][agent] (8/10) add training graph optimization skill",
     "created_at": "2026-11-28",
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "hitwdy",
     "web_url": "https://gitcode.com/cann/torchtitan-npu/merge_requests/1415",
     "labels": [
       "cann-cla/yes",
-      "stat/needs-squash"
+      "stat/needs-squash",
+      "ci-pipeline-failed"
     ],
     "working_days_open": 10,
     "e2e_issues": []

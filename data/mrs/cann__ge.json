@@ -1,5 +1,743 @@
 [
   {
+    "iid": 6887,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: validate GraphBuilder tensor ownership (#1087)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6887",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1087"
+    ]
+  },
+  {
+    "iid": 6886,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】: fix(examples): check tellg bounds, malloc status and read completion in ReadBinFile",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6886",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1088"
+    ]
+  },
+  {
+    "iid": 6885,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: guard negative tellg() before size_t conversion in EsCreateEsCTensorFromFile",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6885",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1059"
+    ]
+  },
+  {
+    "iid": 6884,
+    "state": "opened",
+    "draft": false,
+    "title": "docs: clarify GraphBuilder uint value ranges (#1086)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6884",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1086"
+    ]
+  },
+  {
+    "iid": 6883,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: reject PyPy in native wheel matrix",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6883",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1085"
+    ]
+  },
+  {
+    "iid": 6882,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: exclude shape broadcast ops from HCCL classification (#1084)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6882",
+    "labels": [
+      "enhancement",
+      "stat/needs-squash",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1084"
+    ]
+  },
+  {
+    "iid": 6881,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: validate build_fwk parallel jobs (#1083)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6881",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1083"
+    ]
+  },
+  {
+    "iid": 6880,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: reject negative profiling warmup counts (#1082)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6880",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1082"
+    ]
+  },
+  {
+    "iid": 6879,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: reject invalid init_env options (#1081)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6879",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1081"
+    ]
+  },
+  {
+    "iid": 6878,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: initialize RTS LLT for default packaging (#1080)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6878",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1080"
+    ]
+  },
+  {
+    "iid": 6877,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: reject out-of-range AttrValue integers (#1079)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6877",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1079"
+    ]
+  },
+  {
+    "iid": 6876,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: reject out-of-range variable indices (#1078)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6876",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1078"
+    ]
+  },
+  {
+    "iid": 6875,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: return success from pydflow test help (#1077)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6875",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1077"
+    ]
+  },
+  {
+    "iid": 6874,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: reject out-of-range integer Tensor data (#1076)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6874",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1076"
+    ]
+  },
+  {
+    "iid": 6873,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: validate Node port index range (#1075)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6873",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1075"
+    ]
+  },
+  {
+    "iid": 6872,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: reject empty CANN install path (#1074)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6872",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1074"
+    ]
+  },
+  {
+    "iid": 6871,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: reject invalid Autofuse test module values (#1073)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6871",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1073"
+    ]
+  },
+  {
+    "iid": 6870,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: validate Python dependency versions (#1072)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6870",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1072"
+    ]
+  },
+  {
+    "iid": 6869,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: reject negative DFlow device counts (#1071)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6869",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "686",
+      "1071"
+    ]
+  },
+  {
+    "iid": 6868,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: validate G++ minimum version in environment check (#1070)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6868",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1070"
+    ]
+  },
+  {
+    "iid": 6867,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: reject empty tokens in DFlow device lists (#1069)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6867",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1069"
+    ]
+  },
+  {
+    "iid": 6866,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: clean up partial ACL datasets on failure (#1068)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6866",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1068"
+    ]
+  },
+  {
+    "iid": 6865,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: report elapsed time correctly in DFlow performance sample (#1067)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6865",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1067"
+    ]
+  },
+  {
+    "iid": 6864,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: avoid multiplying dynamic batch buffer size twice (#1066)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6864",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1066"
+    ]
+  },
+  {
+    "iid": 6863,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: release per-file buffers after dynamic batch copies (#1065)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6863",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-failed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1065"
+    ]
+  },
+  {
+    "iid": 6862,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: reject oversized binary files before int32 narrowing (#1064)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6862",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1064"
+    ]
+  },
+  {
+    "iid": 6861,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: terminate multi-stream autotune command process groups (#1063)",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "shiguangke",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6861",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1063"
+    ]
+  },
+  {
+    "iid": 6860,
+    "state": "merged",
+    "draft": false,
+    "title": "fix: 修复 Cast 布尔符号值参与数值比较导致 AF 编译卡死",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "2026-12-12",
+    "closed_at": "",
+    "author": "SeasonChu",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6860",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "lgtm",
+      "approved"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6859,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】: 修复fusion_common中针对maxaicorenum以及maxvectornum的处理",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "jsong27",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6859",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6858,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】: fix: 精度提升流程插入的 Cast 增加 IR 属性标记，供 AutoFuse 区分自动插入与模型自带的 Cast",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "hamburgerbobo",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6858",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6857,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】: 修复fusion_common中针对maxaicorenum以及maxvectornum的处理",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "jsong27",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6857",
+    "labels": [
+      "enhancement",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6856,
+    "state": "merged",
+    "draft": false,
+    "title": "fix: 修复混合精度融合后 FP16 舍入丢失导致的精度问题",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "2026-12-12",
+    "closed_at": "",
+    "author": "luo-lipeng",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6856",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm",
+      "enhancement"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6855,
+    "state": "merged",
+    "draft": false,
+    "title": "fix: 修正 multi_stream_advisor 版权头与协议模板不匹配的问题",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "2026-12-12",
+    "closed_at": "",
+    "author": "yelongjian",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6855",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6854,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】: sync develop to master 1212",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "yangyongqiang0606",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6854",
+    "labels": [
+      "cann-cla/yes",
+      "enhancement",
+      "stat/needs-squash"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6853,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 兼容未提供 kContextInfo 槽场景的 MallocOutputTensor 输出复用",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Chang-an-HW",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6853",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6852,
+    "state": "opened",
+    "draft": false,
+    "title": "fix: 修正 Autofuse AIV_ONLY 二次 tiling 启动数单位",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "ling-DT",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6852",
+    "labels": [
+      "stat/needs-squash",
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 6851,
+    "state": "opened",
+    "draft": false,
+    "title": "ci: 合并 LLT 小任务，去掉重复任务和重复用例",
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "yelongjian",
+    "web_url": "https://gitcode.com/cann/ge/merge_requests/6851",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "114"
+    ]
+  },
+  {
     "iid": 6850,
     "state": "opened",
     "draft": false,
@@ -38,13 +776,13 @@
   },
   {
     "iid": 6848,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "[CI验证勿合入] test: ST 用例分片并行，验证 LLT 耗时优化",
     "created_at": "2026-12-12",
     "updated_at": "2026-12-12",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-12",
     "author": "yelongjian",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6848",
     "labels": [
@@ -86,46 +824,48 @@
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6846",
     "labels": [
       "enhancement",
-      "cann-cla/yes",
-      "ci-pipeline-failed"
+      "ci-pipeline-failed",
+      "cann-cla/yes"
     ],
     "working_days_open": 0,
     "e2e_issues": []
   },
   {
     "iid": 6845,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: 修复 JIT 执行期符号化缺少 Data index",
     "created_at": "2026-12-12",
     "updated_at": "2026-12-12",
-    "merged_at": "",
+    "merged_at": "2026-12-12",
     "closed_at": "",
     "author": "luo-lipeng",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6845",
     "labels": [
       "enhancement",
       "cann-cla/yes",
-      "stat/needs-squash",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "approved",
+      "lgtm"
     ],
     "working_days_open": 0,
     "e2e_issues": []
   },
   {
     "iid": 6844,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: 修复归一化算子 lowering 中单元素规约维问题",
     "created_at": "2026-12-12",
     "updated_at": "2026-12-12",
-    "merged_at": "",
+    "merged_at": "2026-12-12",
     "closed_at": "",
     "author": "luo-lipeng",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6844",
     "labels": [
       "cann-cla/yes",
       "enhancement",
+      "approved",
       "ci-pipeline-passed",
       "lgtm"
     ],
@@ -134,13 +874,13 @@
   },
   {
     "iid": 6843,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix: guard negative tellg() before size_t conversion in EsCreateEsCTensorFromFile",
     "created_at": "2026-12-12",
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-13",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-13",
     "author": "GitCode_xixi",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6843",
     "labels": [
@@ -154,13 +894,13 @@
   },
   {
     "iid": 6842,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "[CI验证勿合入] 空PR: 验证当前门禁 LLT 阶段耗时",
     "created_at": "2026-12-12",
     "updated_at": "2026-12-12",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-12",
     "author": "yelongjian",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6842",
     "labels": [
@@ -190,16 +930,18 @@
   },
   {
     "iid": 6840,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: guard 运行时整数求值加宽到 128 位，修复 INT64_MAX 哨兵值溢出导致的 Guard 误判",
     "created_at": "2026-12-12",
     "updated_at": "2026-12-12",
-    "merged_at": "",
+    "merged_at": "2026-12-12",
     "closed_at": "",
     "author": "SeasonChu",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6840",
     "labels": [
+      "BUILD-SUCC",
+      "approved",
       "enhancement",
       "stat/needs-squash",
       "cann-cla/yes",
@@ -232,12 +974,12 @@
   },
   {
     "iid": 6838,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "【fix】: kPromoteTypesLookupMap是static，运行时toolkit中的符号会覆盖ops中的符号",
     "created_at": "2026-12-11",
-    "updated_at": "2026-12-11",
-    "merged_at": "",
+    "updated_at": "2026-12-12",
+    "merged_at": "2026-12-12",
     "closed_at": "",
     "author": "kantao1",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6838",
@@ -246,7 +988,9 @@
       "cann-cla/yes",
       "SC-SUCC",
       "ci-pipeline-passed",
-      "BUILD-SUCC"
+      "BUILD-SUCC",
+      "lgtm",
+      "approved"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -272,12 +1016,12 @@
   },
   {
     "iid": 6836,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix:大常量直连NetOutput时，不访问输出anchor",
     "created_at": "2026-12-11",
     "updated_at": "2026-12-12",
-    "merged_at": "",
+    "merged_at": "2026-12-12",
     "closed_at": "",
     "author": "joyboyzzZ",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6836",
@@ -285,6 +1029,7 @@
       "enhancement",
       "ci-pipeline-passed",
       "BUILD-SUCC",
+      "approved",
       "lgtm",
       "cann-cla/yes"
     ],
@@ -374,12 +1119,12 @@
   },
   {
     "iid": 6831,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: 修复同步 RunGraph 的 JIT 执行路径",
     "created_at": "2026-12-11",
     "updated_at": "2026-12-12",
-    "merged_at": "",
+    "merged_at": "2026-12-12",
     "closed_at": "",
     "author": "SeasonChu",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6831",
@@ -387,6 +1132,8 @@
       "ci-pipeline-passed",
       "enhancement",
       "stat/needs-squash",
+      "lgtm",
+      "approved",
       "cann-cla/yes"
     ],
     "working_days_open": 1,
@@ -450,13 +1197,13 @@
   },
   {
     "iid": 6827,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "【PR】:  ParseJsonByKey",
     "created_at": "2026-12-11",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-12",
     "author": "handong12138",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6827",
     "labels": [
@@ -500,9 +1247,9 @@
     "author": "luo-lipeng",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6825",
     "labels": [
-      "enhancement",
       "cann-cla/yes",
-      "ci-pipeline-running"
+      "ci-pipeline-passed",
+      "enhancement"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -527,18 +1274,20 @@
   },
   {
     "iid": 6823,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "perf：优化多输入 H2D 拷贝路径选择",
     "created_at": "2026-12-11",
     "updated_at": "2026-12-12",
-    "merged_at": "",
+    "merged_at": "2026-12-12",
     "closed_at": "",
     "author": "xiebangrui2025",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6823",
     "labels": [
+      "approved",
       "cann-cla/yes",
-      "ci-pipeline-passed"
+      "ci-pipeline-passed",
+      "lgtm"
     ],
     "working_days_open": 1,
     "e2e_issues": []
@@ -1080,16 +1829,18 @@
   },
   {
     "iid": 6795,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "【PR】:  sync develop to master 20261210",
     "created_at": "2026-12-10",
     "updated_at": "2026-12-12",
-    "merged_at": "",
+    "merged_at": "2026-12-12",
     "closed_at": "",
     "author": "Jett_Woo",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6795",
     "labels": [
+      "lgtm",
+      "approved",
       "stat/needs-squash",
       "cann-cla/yes",
       "ci-pipeline-passed"
@@ -2116,8 +2867,8 @@
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6744",
     "labels": [
       "stat/needs-squash",
+      "ci-pipeline-failed",
       "enhancement",
-      "ci-pipeline-running",
       "cann-cla/yes"
     ],
     "working_days_open": 4,
@@ -3200,13 +3951,13 @@
   },
   {
     "iid": 6691,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(pyge): reject graph IDs outside the uint32 range",
     "created_at": "2026-12-05",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-13",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-13",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6691",
     "labels": [
@@ -3594,7 +4345,7 @@
     "draft": false,
     "title": "同步 master 分支到 develop",
     "created_at": "2026-12-05",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "youyx",
@@ -4055,13 +4806,14 @@
     "draft": false,
     "title": "feat: OM2 静态模型 host 小输入合并拷贝",
     "created_at": "2026-12-04",
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "wuzheng-hw",
     "web_url": "https://gitcode.com/cann/ge/merge_requests/6650",
     "labels": [
       "cann-cla/yes",
+      "stat/needs-squash",
       "ci-pipeline-failed"
     ],
     "working_days_open": 6,
@@ -10338,7 +11090,7 @@
     "labels": [
       "stat/needs-squash",
       "cann-cla/yes",
-      "ci-pipeline-failed"
+      "ci-pipeline-passed"
     ],
     "working_days_open": 11,
     "e2e_issues": []
@@ -20647,9 +21399,9 @@
     "web_url": "https://gitcode.com/cann/ge/merge_requests/5848",
     "labels": [
       "enhancement",
-      "stat/needs-squash",
       "cann-cla/yes",
-      "ci-pipeline-running"
+      "ci-pipeline-passed",
+      "stat/needs-squash"
     ],
     "working_days_open": 25,
     "e2e_issues": []
@@ -45979,7 +46731,7 @@
     "draft": true,
     "title": "[WIP]fix: 修复 FE 测试 ComputeGraph 生命周期问题",
     "created_at": "2026-08-27",
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "Mexyy",

@@ -33,7 +33,7 @@
     "labels": [
       "enhancement",
       "cann-cla/yes",
-      "ci-pipeline-failed"
+      "ci-pipeline-passed"
     ],
     "working_days_open": 1,
     "e2e_issues": [
@@ -133,13 +133,13 @@
   },
   {
     "iid": 1039,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix: 统一内部错误码到 9999 段，将 E18888 整改为 E19999",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-12",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-12",
     "author": "yelongjian",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1039",
     "labels": [
@@ -620,7 +620,7 @@
     "draft": false,
     "title": "[bugfix]: stop coverage when the lcov version probe fails",
     "created_at": "2026-12-04",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "merged_at": "",
     "closed_at": "",
     "author": "Qianqiuer",
@@ -631,7 +631,8 @@
       "ci-pipeline-passed",
       "cann-cla/yes",
       "stat/needs-squash",
-      "ai-includes-code"
+      "ai-includes-code",
+      "lgtm"
     ],
     "working_days_open": 6,
     "e2e_issues": [
@@ -871,13 +872,13 @@
   },
   {
     "iid": 1003,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "[PR]: docs(metadef): raise Docker minimum version to 17.09 in quick install",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-12",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-12",
     "author": "KaranocaVe",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1003",
     "labels": [

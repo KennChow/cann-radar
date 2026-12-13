@@ -1,5 +1,539 @@
 [
   {
+    "iid": "1088",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug-Report|缺陷反馈]: Utils::ReadBinFile 将 tellg 直接转为 uint32_t 导致失败回绕为 4GiB 分配及大文件截断",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "GitCode_xixi"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/1088",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1087",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: GraphBuilder 属性与控制依赖接口未校验 TensorHolder 所属 builder",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "shiguangke"
+    ],
+    "user_notes_count": 3,
+    "web_url": "https://gitcode.com/cann/ge/issues/1087",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1086",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Documentation|文档反馈]: GraphBuilder uint32/uint64 API 文档未说明取值范围",
+    "labels": [],
+    "issue_type": "文档",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1086",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1085",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "Python 原生扩展矩阵将 PyPy 错误标记为 CPython",
+    "labels": [],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1085",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1084",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: BroadcastArgs 被静态归类为 HCCL",
+    "labels": [],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1084",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1083",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: build_fwk.sh 未校验 -j 线程数",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1083",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1082",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: 多流分析器接受负 drop_first 并只保留末尾样本",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1082",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1081",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: init_env.sh 对未知参数继续执行默认安装",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1",
+      "shiguangke"
+    ],
+    "user_notes_count": 3,
+    "web_url": "https://gitcode.com/cann/ge/issues/1081",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1080",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: build.sh默认构建未生成软件包",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1080",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1079",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: AttrValue.set_int 对超出 int64 范围的整数静默回绕",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1",
+      "shiguangke"
+    ],
+    "user_notes_count": 3,
+    "web_url": "https://gitcode.com/cann/ge/issues/1079",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1078",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: GraphBuilder.create_variable 的超范围索引被 int32 静默回绕",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1078",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1077",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: pydflow 测试脚本 --help 打印用法后返回失败状态",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1",
+      "shiguangke"
+    ],
+    "user_notes_count": 3,
+    "web_url": "https://gitcode.com/cann/ge/issues/1077",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1076",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: Tensor 整数数据超出声明类型范围时被静默截断",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1",
+      "shiguangke"
+    ],
+    "user_notes_count": 3,
+    "web_url": "https://gitcode.com/cann/ge/issues/1076",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1075",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: Node 输入/输出属性索引超出 uint32 范围时静默回绕",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1075",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1074",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: 空 --install-path 会静默回退到默认安装目录",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1",
+      "shiguangke"
+    ],
+    "user_notes_count": 3,
+    "web_url": "https://gitcode.com/cann/ge/issues/1074",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1073",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: run_autofuse_test.sh 对无效 --module 值返回成功",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1073",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1072",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: init_env.sh 依赖检查忽略最低版本并误用导入名",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1072",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1071",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: DFlow NUMA 工具将负 --total-dev 静默回退为自动探测",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1",
+      "shiguangke"
+    ],
+    "user_notes_count": 3,
+    "web_url": "https://gitcode.com/cann/ge/issues/1071",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1070",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: check_env.sh 未校验 G++ 最低版本导致误报通过",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1070",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1069",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: DFlow NUMA 配置工具静默忽略设备列表中的空项",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 3,
+    "web_url": "https://gitcode.com/cann/ge/issues/1069",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1068",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: 离线样例 dataset 构建失败时遗留 Device buffer 和 dataset",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1",
+      "shiguangke"
+    ],
+    "user_notes_count": 3,
+    "web_url": "https://gitcode.com/cann/ge/issues/1068",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1067",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: DFlow 性能样例微秒换算把结束时间戳与起始时间戳相乘",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1",
+      "shiguangke"
+    ],
+    "user_notes_count": 3,
+    "web_url": "https://gitcode.com/cann/ge/issues/1067",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1066",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: 动态批处理样例输入缓冲区重复乘 batch 维",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1066",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1065",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: 动态批处理输入拷贝未释放每文件临时缓冲区",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1065",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1064",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: ReadBytesFromBinaryFile 文件长度窄化后可能静默截断",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1",
+      "shiguangke"
+    ],
+    "user_notes_count": 3,
+    "web_url": "https://gitcode.com/cann/ge/issues/1064",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1063",
+    "state": "opened",
+    "created_at": "2026-12-13",
+    "closed_at": "",
+    "author": "shiguangke",
+    "author_id": "6983ee09856d9157f9c79bbd",
+    "title": "[Bug-Report|缺陷反馈]: 多流自动寻优超时后仍有被测命令的子进程存活",
+    "labels": [
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "lidaoming1",
+      "shiguangke"
+    ],
+    "user_notes_count": 4,
+    "web_url": "https://gitcode.com/cann/ge/issues/1063",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1062",
+    "state": "opened",
+    "created_at": "2026-12-12",
+    "closed_at": "",
+    "author": "xiebangrui2025",
+    "author_id": "68f6011b49a2234f8cc7d912",
+    "title": "perf: 优化 9.3.0 AF 运行时执行路径",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "xiebangrui2025"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/1062",
+    "working_days_open": 0
+  },
+  {
     "iid": "1060",
     "state": "opened",
     "created_at": "2026-12-12",
@@ -34,7 +568,7 @@
       "yelongjian",
       "GitCode_xixi"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/ge/issues/1059",
     "working_days_open": 0
   },
@@ -72,7 +606,7 @@
     "assignees": [
       "jikai-tyler"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/ge/issues/1057",
     "working_days_open": 1
   },
