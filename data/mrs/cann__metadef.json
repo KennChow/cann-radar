@@ -1,21 +1,125 @@
 [
   {
-    "iid": 1047,
+    "iid": 1053,
     "state": "opened",
+    "draft": false,
+    "title": "【PR】: 修改CODEOWNERS管控docs目录审核人",
+    "created_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "sophia1213",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/1053",
+    "labels": [],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1052,
+    "state": "opened",
+    "draft": false,
+    "title": "【PR】:  sync develop to master 20261215",
+    "created_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Jett_Woo",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/1052",
+    "labels": [],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1051,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(check-env): warn when the optional lcov version probe fails",
+    "created_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Qianqiuer",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/1051",
+    "labels": [],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1050,
+    "state": "closed",
+    "draft": false,
+    "title": "docs: 补充英文 OutputTensorDesc 参数表中的 dtype 说明",
+    "created_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "merged_at": "",
+    "closed_at": "2026-12-15",
+    "author": "Chang-an-HW",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/1050",
+    "labels": [
+      "cann-cla/yes"
+    ],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "463"
+    ]
+  },
+  {
+    "iid": 1049,
+    "state": "merged",
+    "draft": false,
+    "title": "【PR】:  sync develop to master 20261214",
+    "created_at": "2026-12-14",
+    "updated_at": "2026-12-15",
+    "merged_at": "2026-12-15",
+    "closed_at": "",
+    "author": "Jett_Woo",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/1049",
+    "labels": [
+      "stat/needs-squash"
+    ],
+    "working_days_open": 2,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1048,
+    "state": "merged",
+    "draft": false,
+    "title": "fix: 二进制文件读取不完整时返回失败",
+    "created_at": "2026-12-14",
+    "updated_at": "2026-12-15",
+    "merged_at": "2026-12-15",
+    "closed_at": "",
+    "author": "du-hua1024",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/1048",
+    "labels": [
+      "cann-cla/yes",
+      "stat/needs-squash",
+      "ci-pipeline-passed"
+    ],
+    "working_days_open": 2,
+    "e2e_issues": [
+      "462"
+    ]
+  },
+  {
+    "iid": 1047,
+    "state": "merged",
     "draft": false,
     "title": "fix(build): track header and generator dependencies for host stubs",
     "created_at": "2026-12-14",
     "updated_at": "2026-12-14",
-    "merged_at": "",
+    "merged_at": "2026-12-14",
     "closed_at": "",
     "author": "Qianqiuer",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1047",
     "labels": [
+      "approved",
+      "lgtm",
       "ai-co-authored",
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 1,
+    "working_days_open": 2,
     "e2e_issues": [
       "461"
     ]
@@ -37,7 +141,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 1,
+    "working_days_open": 2,
     "e2e_issues": []
   },
   {
@@ -46,17 +150,16 @@
     "draft": false,
     "title": "【fix】:修复 `OpAICPUDef` 和 `OpHostCPUDef` 在 `impl_` 内存分配失败或为空时可能发生空指针解引用的问题",
     "created_at": "2026-12-11",
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-15",
     "merged_at": "",
     "closed_at": "",
     "author": "huxj153",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1045",
     "labels": [
       "enhancement",
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "cann-cla/yes"
     ],
-    "working_days_open": 2,
+    "working_days_open": 3,
     "e2e_issues": [
       "307"
     ]
@@ -75,7 +178,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 2,
+    "working_days_open": 3,
     "e2e_issues": []
   },
   {
@@ -96,7 +199,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 3,
+    "working_days_open": 4,
     "e2e_issues": []
   },
   {
@@ -113,7 +216,7 @@
     "labels": [
       "cann-cla/no"
     ],
-    "working_days_open": 3,
+    "working_days_open": 4,
     "e2e_issues": []
   },
   {
@@ -133,25 +236,24 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 3,
+    "working_days_open": 4,
     "e2e_issues": []
   },
   {
     "iid": 1040,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "fix: 修正 GE_CHK_RT_RET 宏日志中的动词形式",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
-    "merged_at": "",
+    "updated_at": "2026-12-15",
+    "merged_at": "2026-12-15",
     "closed_at": "",
     "author": "yelongjian",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1040",
     "labels": [
-      "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 3,
+    "working_days_open": 4,
     "e2e_issues": []
   },
   {
@@ -169,7 +271,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 3,
+    "working_days_open": 4,
     "e2e_issues": []
   },
   {
@@ -187,7 +289,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 3,
+    "working_days_open": 4,
     "e2e_issues": []
   },
   {
@@ -207,7 +309,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 3,
+    "working_days_open": 4,
     "e2e_issues": [
       "455"
     ]
@@ -227,7 +329,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 3,
+    "working_days_open": 4,
     "e2e_issues": [
       "443"
     ]
@@ -238,17 +340,16 @@
     "draft": false,
     "title": "fix: 修正OmOppDir创建和删除失败日志(#442)",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-15",
     "merged_at": "",
     "closed_at": "",
     "author": "Dazhou_Cao",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1035",
     "labels": [
       "cann-cla/yes",
-      "lgtm",
-      "ci-pipeline-passed"
+      "lgtm"
     ],
-    "working_days_open": 3,
+    "working_days_open": 4,
     "e2e_issues": [
       "442"
     ]
@@ -259,34 +360,32 @@
     "draft": false,
     "title": "docs: 修正gert Shape示例的常量限定与越界访问(#440)",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-15",
     "merged_at": "",
     "closed_at": "",
     "author": "Dazhou_Cao",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1034",
-    "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed"
-    ],
-    "working_days_open": 3,
+    "labels": [],
+    "working_days_open": 4,
     "e2e_issues": []
   },
   {
     "iid": 1033,
     "state": "opened",
     "draft": false,
-    "title": "refactor(package): 移除 csh、fish 相关的打包内容",
+    "title": "refactor(package): 不再打包未使用的 common_interface 脚本",
     "created_at": "2026-12-10",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-15",
     "merged_at": "",
     "closed_at": "",
     "author": "gao19871128",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1033",
     "labels": [
+      "ci-pipeline-passed",
       "cann-cla/yes",
-      "ci-pipeline-passed"
+      "stat/needs-squash"
     ],
-    "working_days_open": 3,
+    "working_days_open": 4,
     "e2e_issues": [
       "456"
     ]
@@ -308,7 +407,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 4,
+    "working_days_open": 5,
     "e2e_issues": [
       "454"
     ]
@@ -331,7 +430,7 @@
       "ai-co-authored",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 4,
+    "working_days_open": 5,
     "e2e_issues": [
       "453"
     ]
@@ -352,7 +451,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 4,
+    "working_days_open": 5,
     "e2e_issues": []
   },
   {
@@ -372,7 +471,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 4,
+    "working_days_open": 5,
     "e2e_issues": [
       "452"
     ]
@@ -393,7 +492,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 4,
+    "working_days_open": 5,
     "e2e_issues": []
   },
   {
@@ -411,7 +510,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": [
       "451"
     ]
@@ -431,7 +530,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": [
       "450"
     ]
@@ -451,7 +550,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": [
       "449"
     ]
@@ -474,7 +573,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": []
   },
   {
@@ -493,18 +592,18 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": []
   },
   {
     "iid": 1022,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(coverage): stop when the LCOV version cannot be determined",
     "created_at": "2026-12-06",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-15",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-15",
     "author": "Qianqiuer",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1022",
     "labels": [
@@ -512,7 +611,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": []
   },
   {
@@ -521,7 +620,7 @@
     "draft": false,
     "title": "docs: clarify tiling buffer getter signatures and failure returns",
     "created_at": "2026-12-05",
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-15",
     "merged_at": "",
     "closed_at": "",
     "author": "liangjinxuan-2026",
@@ -530,19 +629,19 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": [
       "448"
     ]
   },
   {
     "iid": 1020,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "docs: return SetBlockDim status in GetPlatformInfo examples",
     "created_at": "2026-12-05",
-    "updated_at": "2026-12-14",
-    "merged_at": "",
+    "updated_at": "2026-12-15",
+    "merged_at": "2026-12-15",
     "closed_at": "",
     "author": "liangjinxuan-2026",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1020",
@@ -550,7 +649,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": [
       "447"
     ]
@@ -571,19 +670,19 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": [
       "446"
     ]
   },
   {
     "iid": 1018,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "docs(tilingdata): 修正 AppendConvertedAttrVal 中英文调用示例的语法与定义顺序",
     "created_at": "2026-12-05",
-    "updated_at": "2026-12-14",
-    "merged_at": "",
+    "updated_at": "2026-12-15",
+    "merged_at": "2026-12-15",
     "closed_at": "",
     "author": "gcw_5iv7qIRF",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/1018",
@@ -591,7 +690,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": [
       "445"
     ]
@@ -602,7 +701,7 @@
     "draft": false,
     "title": "fix(scripts): propagate lookup errors to stderr and validate option values in init_env.sh",
     "created_at": "2026-12-05",
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-15",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_5iv7qIRF",
@@ -611,7 +710,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": [
       "444"
     ]
@@ -634,7 +733,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 7,
+    "working_days_open": 8,
     "e2e_issues": []
   },
   {
@@ -657,7 +756,7 @@
       "ai-includes-code",
       "lgtm"
     ],
-    "working_days_open": 7,
+    "working_days_open": 8,
     "e2e_issues": [
       "441"
     ]
@@ -677,7 +776,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 7,
+    "working_days_open": 8,
     "e2e_issues": [
       "440"
     ]
@@ -700,7 +799,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 8,
+    "working_days_open": 9,
     "e2e_issues": []
   },
   {
@@ -721,7 +820,7 @@
       "ai-compliance-successful",
       "ai-co-authored"
     ],
-    "working_days_open": 8,
+    "working_days_open": 9,
     "e2e_issues": [
       "439"
     ]
@@ -742,7 +841,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 8,
+    "working_days_open": 9,
     "e2e_issues": []
   },
   {
@@ -761,7 +860,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 8,
+    "working_days_open": 9,
     "e2e_issues": [
       "437"
     ]
@@ -780,9 +879,10 @@
     "labels": [
       "enhancement",
       "cann-cla/yes",
+      "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 8,
+    "working_days_open": 9,
     "e2e_issues": []
   },
   {
@@ -801,7 +901,7 @@
       "enhancement",
       "stat/needs-squash"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "424"
     ]
@@ -822,7 +922,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "396",
       "460"
@@ -844,7 +944,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "395",
       "460"
@@ -866,7 +966,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "393",
       "460"
@@ -887,7 +987,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "392",
       "460"
@@ -909,7 +1009,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "343"
     ]
@@ -930,7 +1030,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "379"
@@ -952,7 +1052,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "378"
@@ -973,7 +1073,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": []
   },
   {
@@ -991,7 +1091,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": []
   },
   {
@@ -1009,7 +1109,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": []
   },
   {
@@ -1028,7 +1128,7 @@
       "stat/needs-squash",
       "enhancement"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "377"
@@ -1050,7 +1150,7 @@
       "stat/needs-squash",
       "enhancement"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "376"
@@ -1072,7 +1172,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "430"
@@ -1094,7 +1194,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "429"
@@ -1116,7 +1216,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "408"
@@ -1138,7 +1238,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "428"
@@ -1160,7 +1260,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "407"
@@ -1182,7 +1282,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "315"
@@ -1204,7 +1304,7 @@
       "stat/needs-squash",
       "enhancement"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "385"
@@ -1226,7 +1326,7 @@
       "stat/needs-squash",
       "enhancement"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "367"
@@ -1248,7 +1348,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "384"
@@ -1270,7 +1370,7 @@
       "enhancement",
       "stat/needs-squash"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "436",
       "363"
@@ -1291,7 +1391,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": []
   },
   {
@@ -1313,7 +1413,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": []
   },
   {
@@ -1334,7 +1434,7 @@
       "BUILD-SUCC",
       "lgtm"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": []
   },
   {
@@ -1354,7 +1454,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": []
   },
   {
@@ -1373,7 +1473,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "432"
     ]
@@ -1396,7 +1496,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "431"
     ]
@@ -1416,7 +1516,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "430"
     ]
@@ -1436,7 +1536,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "429"
     ]
@@ -1456,7 +1556,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "428"
     ]
@@ -1476,7 +1576,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "427"
     ]
@@ -1496,7 +1596,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "426"
     ]
@@ -1516,7 +1616,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "425"
     ]
@@ -1537,7 +1637,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "424"
     ]
@@ -1557,7 +1657,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "423"
     ]
@@ -1577,7 +1677,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "422"
     ]
@@ -1597,7 +1697,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "421"
     ]
@@ -1617,7 +1717,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "420"
     ]
@@ -1637,7 +1737,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "419"
     ]
@@ -1657,7 +1757,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "418"
     ]
@@ -1677,7 +1777,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "417"
     ]
@@ -1697,7 +1797,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "416"
     ]
@@ -1717,7 +1817,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "415"
     ]
@@ -1737,7 +1837,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "414"
     ]
@@ -1757,7 +1857,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "413"
     ]
@@ -1777,7 +1877,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "412"
     ]
@@ -1797,7 +1897,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "411"
     ]
@@ -1817,7 +1917,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "410"
     ]
@@ -1837,7 +1937,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "409"
     ]
@@ -1858,7 +1958,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "408"
     ]
@@ -1879,7 +1979,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "407"
     ]
@@ -1899,7 +1999,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "435",
       "406"
@@ -1920,7 +2020,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "405"
     ]
@@ -1940,7 +2040,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "435",
       "404"
@@ -1961,7 +2061,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "435",
       "403"
@@ -1982,7 +2082,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "402"
     ]
@@ -2002,7 +2102,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "401"
     ]
@@ -2022,7 +2122,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "400"
     ]
@@ -2042,7 +2142,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "399"
     ]
@@ -2065,7 +2165,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "398"
     ]
@@ -2085,7 +2185,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "397"
     ]
@@ -2105,7 +2205,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "396"
     ]
@@ -2125,7 +2225,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "395"
     ]
@@ -2145,7 +2245,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "394"
     ]
@@ -2165,7 +2265,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "393"
     ]
@@ -2185,107 +2285,112 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "392"
     ]
   },
   {
     "iid": 940,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "`【Documentation|文档反馈】补充 ContinuousVector::Create 英文返回 holder 合同`",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-02",
-    "merged_at": "",
+    "updated_at": "2026-12-15",
+    "merged_at": "2026-12-15",
     "closed_at": "",
     "author": "KaranocaVe",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/940",
     "labels": [
       "cann-cla/yes",
+      "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "391"
     ]
   },
   {
     "iid": 939,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "docs: fix GetDynamicInputOffset example arguments",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-02",
-    "merged_at": "",
+    "updated_at": "2026-12-15",
+    "merged_at": "2026-12-15",
     "closed_at": "",
     "author": "KaranocaVe",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/939",
     "labels": [
       "cann-cla/yes",
+      "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "390"
     ]
   },
   {
     "iid": 938,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "Correct TilingParseContext type in bilingual constraints",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-02",
-    "merged_at": "",
+    "updated_at": "2026-12-15",
+    "merged_at": "2026-12-15",
     "closed_at": "",
     "author": "KaranocaVe",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/938",
     "labels": [
       "cann-cla/yes",
+      "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "389"
     ]
   },
   {
     "iid": 937,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "修正 Tensor 可变 Shape API 示例中的命名空间和引用绑定",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-02",
-    "merged_at": "",
+    "updated_at": "2026-12-15",
+    "merged_at": "2026-12-15",
     "closed_at": "",
     "author": "KaranocaVe",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/937",
     "labels": [
       "cann-cla/yes",
+      "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "388"
     ]
   },
   {
     "iid": 936,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "Update the public runtime tensor header catalog",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-02",
-    "merged_at": "",
+    "updated_at": "2026-12-15",
+    "merged_at": "2026-12-15",
     "closed_at": "",
     "author": "KaranocaVe",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/936",
     "labels": [
       "cann-cla/yes",
+      "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "387"
     ]
@@ -2305,7 +2410,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "386"
     ]
@@ -2325,7 +2430,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "385"
     ]
@@ -2345,7 +2450,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "384"
     ]
@@ -2365,7 +2470,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "381"
     ]
@@ -2385,7 +2490,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "383"
     ]
@@ -2402,7 +2507,7 @@
     "author": "KaranocaVe",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/930",
     "labels": [],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "382"
     ]
@@ -2422,7 +2527,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "380"
     ]
@@ -2442,7 +2547,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "379"
     ]
@@ -2462,7 +2567,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "378"
     ]
@@ -2482,7 +2587,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "377"
     ]
@@ -2502,7 +2607,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "376"
     ]
@@ -2522,7 +2627,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "375"
     ]
@@ -2542,7 +2647,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "374"
     ]
@@ -2564,7 +2669,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "373"
     ]
@@ -2584,7 +2689,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "372"
     ]
@@ -2604,7 +2709,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "371"
     ]
@@ -2624,7 +2729,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "370"
     ]
@@ -2646,7 +2751,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "369"
     ]
@@ -2666,19 +2771,19 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "368"
     ]
   },
   {
     "iid": 916,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[Documentation|文档反馈] 修正 Tensor::GetTensorData 英文示例",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-14",
-    "merged_at": "",
+    "updated_at": "2026-12-15",
+    "merged_at": "2026-12-15",
     "closed_at": "",
     "author": "KaranocaVe",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/916",
@@ -2686,7 +2791,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "367"
     ]
@@ -2706,7 +2811,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "366"
     ]
@@ -2726,7 +2831,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "365"
     ]
@@ -2746,19 +2851,19 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "364"
     ]
   },
   {
     "iid": 912,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "Correct the English `TilingData::Expand` example",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-14",
-    "merged_at": "",
+    "updated_at": "2026-12-15",
+    "merged_at": "2026-12-15",
     "closed_at": "",
     "author": "KaranocaVe",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/912",
@@ -2766,7 +2871,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "363"
     ]
@@ -2788,7 +2893,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "362"
     ]
@@ -2808,7 +2913,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "361"
     ]
@@ -2830,7 +2935,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "360"
     ]
@@ -2852,7 +2957,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "359"
     ]
@@ -2872,7 +2977,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "358"
     ]
@@ -2892,7 +2997,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "357"
     ]
@@ -2913,7 +3018,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "356"
     ]
@@ -2933,7 +3038,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "355"
     ]
@@ -2953,7 +3058,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "354"
     ]
@@ -2973,7 +3078,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "353"
     ]
@@ -2993,7 +3098,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "352"
     ]
@@ -3013,7 +3118,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "351"
     ]
@@ -3035,7 +3140,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "350"
     ]
@@ -3055,7 +3160,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "349"
     ]
@@ -3078,7 +3183,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "348"
     ]
@@ -3101,7 +3206,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "347"
     ]
@@ -3121,7 +3226,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "346"
     ]
@@ -3141,7 +3246,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "345"
     ]
@@ -3161,7 +3266,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "344"
     ]
@@ -3181,7 +3286,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "343"
     ]
@@ -3201,7 +3306,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "342"
     ]
@@ -3221,7 +3326,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "341"
     ]
@@ -3241,7 +3346,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "340"
     ]
@@ -3261,7 +3366,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "339"
     ]
@@ -3281,7 +3386,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "338"
     ]
@@ -3301,7 +3406,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "337"
     ]
@@ -3321,7 +3426,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "336"
     ]
@@ -3341,7 +3446,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "335"
     ]
@@ -3361,7 +3466,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "330"
     ]
@@ -3381,7 +3486,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "333"
     ]
@@ -3401,7 +3506,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "334"
     ]
@@ -3421,7 +3526,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "331"
     ]
@@ -3441,7 +3546,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "332"
     ]
@@ -3461,7 +3566,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "329"
     ]
@@ -3481,7 +3586,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "328"
     ]
@@ -3501,7 +3606,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "327"
     ]
@@ -3521,7 +3626,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "326"
     ]
@@ -3541,7 +3646,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "325"
     ]
@@ -3561,7 +3666,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": []
   },
   {
@@ -3579,7 +3684,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "324"
     ]
@@ -3599,7 +3704,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "323"
     ]
@@ -3619,7 +3724,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "322"
     ]
@@ -3639,7 +3744,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "321"
     ]
@@ -3659,7 +3764,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "320"
     ]
@@ -3679,7 +3784,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "319"
     ]
@@ -3699,7 +3804,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "318"
     ]
@@ -3719,7 +3824,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "317"
     ]
@@ -3739,7 +3844,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "316"
     ]
@@ -3759,7 +3864,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "315"
     ]
@@ -3779,7 +3884,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "314"
     ]
@@ -3799,7 +3904,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 9,
+    "working_days_open": 10,
     "e2e_issues": [
       "313"
     ]
@@ -3821,7 +3926,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 10,
+    "working_days_open": 11,
     "e2e_issues": [
       "311"
     ]
@@ -3843,7 +3948,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 10,
+    "working_days_open": 11,
     "e2e_issues": [
       "310"
     ]
@@ -3867,7 +3972,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 10,
+    "working_days_open": 11,
     "e2e_issues": []
   },
   {
@@ -3887,7 +3992,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 10,
+    "working_days_open": 11,
     "e2e_issues": []
   },
   {
@@ -3907,7 +4012,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 10,
+    "working_days_open": 11,
     "e2e_issues": []
   },
   {
@@ -3927,7 +4032,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 10,
+    "working_days_open": 11,
     "e2e_issues": []
   },
   {
@@ -3945,7 +4050,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 10,
+    "working_days_open": 11,
     "e2e_issues": [
       "311"
     ]
@@ -3965,7 +4070,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 10,
+    "working_days_open": 11,
     "e2e_issues": [
       "310"
     ]
@@ -3987,7 +4092,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 10,
+    "working_days_open": 11,
     "e2e_issues": [
       "1541"
     ]
@@ -4010,7 +4115,7 @@
       "stat/needs-squash",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 10,
+    "working_days_open": 11,
     "e2e_issues": [
       "1541"
     ]
@@ -4035,7 +4140,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 10,
+    "working_days_open": 11,
     "e2e_issues": [
       "309"
     ]
@@ -4058,7 +4163,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4079,7 +4184,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4096,26 +4201,28 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
     "iid": 846,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "docs(runtime): clarify rank handling for Shape and Stride setters",
     "created_at": "2026-11-30",
-    "updated_at": "2026-12-11",
-    "merged_at": "",
+    "updated_at": "2026-12-15",
+    "merged_at": "2026-12-15",
     "closed_at": "",
     "author": "Qianqiuer",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/846",
     "labels": [
+      "approved",
+      "lgtm",
       "stat/needs-squash",
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": [
       "100"
     ]
@@ -4138,7 +4245,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": [
       "306"
     ]
@@ -4164,7 +4271,7 @@
       "BUILD-FAIL",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4185,7 +4292,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4205,7 +4312,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": [
       "305"
     ]
@@ -4227,7 +4334,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": [
       "304"
     ]
@@ -4249,7 +4356,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": [
       "303"
     ]
@@ -4271,7 +4378,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": [
       "302"
     ]
@@ -4291,7 +4398,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": [
       "305"
     ]
@@ -4311,7 +4418,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": [
       "304"
     ]
@@ -4331,7 +4438,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": [
       "303"
     ]
@@ -4351,7 +4458,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": [
       "302"
     ]
@@ -4368,7 +4475,7 @@
     "author": "zhukkk",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/834",
     "labels": [],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4389,7 +4496,7 @@
       "approved",
       "BUILD-SUCC"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4407,7 +4514,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4427,7 +4534,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4446,7 +4553,7 @@
       "stat/needs-squash",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4467,7 +4574,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4487,7 +4594,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4505,7 +4612,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4526,7 +4633,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4547,7 +4654,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4567,7 +4674,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -4587,7 +4694,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 12,
+    "working_days_open": 13,
     "e2e_issues": []
   },
   {
@@ -4608,7 +4715,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 13,
+    "working_days_open": 14,
     "e2e_issues": []
   },
   {
@@ -4629,7 +4736,7 @@
       "lgtm",
       "enhancement"
     ],
-    "working_days_open": 13,
+    "working_days_open": 14,
     "e2e_issues": []
   },
   {
@@ -4647,7 +4754,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 13,
+    "working_days_open": 14,
     "e2e_issues": [
       "287"
     ]
@@ -4669,7 +4776,7 @@
       "cann-cla/yes",
       "approved"
     ],
-    "working_days_open": 13,
+    "working_days_open": 14,
     "e2e_issues": [
       "289"
     ]
@@ -4689,7 +4796,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 13,
+    "working_days_open": 14,
     "e2e_issues": [
       "298"
     ]
@@ -4710,7 +4817,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 13,
+    "working_days_open": 14,
     "e2e_issues": [
       "298"
     ]
@@ -4730,7 +4837,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 14,
+    "working_days_open": 15,
     "e2e_issues": [
       "297"
     ]
@@ -4750,7 +4857,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 14,
+    "working_days_open": 15,
     "e2e_issues": [
       "296"
     ]
@@ -4770,7 +4877,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 14,
+    "working_days_open": 15,
     "e2e_issues": [
       "295"
     ]
@@ -4790,7 +4897,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 14,
+    "working_days_open": 15,
     "e2e_issues": [
       "294"
     ]
@@ -4810,7 +4917,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 14,
+    "working_days_open": 15,
     "e2e_issues": [
       "293"
     ]
@@ -4830,7 +4937,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 14,
+    "working_days_open": 15,
     "e2e_issues": [
       "292"
     ]
@@ -4850,7 +4957,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 14,
+    "working_days_open": 15,
     "e2e_issues": [
       "291"
     ]
@@ -4870,7 +4977,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 14,
+    "working_days_open": 15,
     "e2e_issues": [
       "290"
     ]
@@ -4893,7 +5000,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 14,
+    "working_days_open": 15,
     "e2e_issues": []
   },
   {
@@ -4916,7 +5023,7 @@
       "BUILD-SUCC",
       "approved"
     ],
-    "working_days_open": 14,
+    "working_days_open": 15,
     "e2e_issues": []
   },
   {
@@ -4937,7 +5044,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 14,
+    "working_days_open": 15,
     "e2e_issues": [
       "288"
     ]
@@ -4960,7 +5067,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 14,
+    "working_days_open": 15,
     "e2e_issues": []
   },
   {
@@ -4981,7 +5088,7 @@
       "approved",
       "cann-cla/yes"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": []
   },
   {
@@ -5001,7 +5108,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": [
       "283"
     ]
@@ -5024,7 +5131,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": []
   },
   {
@@ -5045,7 +5152,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": [
       "280"
     ]
@@ -5068,7 +5175,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": []
   },
   {
@@ -5086,7 +5193,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": []
   },
   {
@@ -5104,7 +5211,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": []
   },
   {
@@ -5122,7 +5229,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": [
       "288"
     ]
@@ -5142,7 +5249,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": [
       "287"
     ]
@@ -5162,7 +5269,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": []
   },
   {
@@ -5180,7 +5287,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": []
   },
   {
@@ -5198,7 +5305,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": [
       "282"
     ]
@@ -5220,7 +5327,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": []
   },
   {
@@ -5238,7 +5345,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": [
       "288"
     ]
@@ -5257,7 +5364,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 15,
+    "working_days_open": 16,
     "e2e_issues": [
       "287"
     ]
@@ -5280,7 +5387,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 16,
+    "working_days_open": 17,
     "e2e_issues": []
   },
   {
@@ -5301,7 +5408,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 16,
+    "working_days_open": 17,
     "e2e_issues": []
   },
   {
@@ -5319,7 +5426,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 16,
+    "working_days_open": 17,
     "e2e_issues": [
       "286"
     ]
@@ -5341,7 +5448,7 @@
       "approved",
       "cann-cla/yes"
     ],
-    "working_days_open": 16,
+    "working_days_open": 17,
     "e2e_issues": [
       "284"
     ]
@@ -5364,7 +5471,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 16,
+    "working_days_open": 17,
     "e2e_issues": [
       "253",
       "252",
@@ -5387,7 +5494,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 16,
+    "working_days_open": 17,
     "e2e_issues": [
       "285"
     ]
@@ -5409,7 +5516,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 16,
+    "working_days_open": 17,
     "e2e_issues": []
   },
   {
@@ -5426,7 +5533,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 16,
+    "working_days_open": 17,
     "e2e_issues": []
   },
   {
@@ -5447,7 +5554,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 16,
+    "working_days_open": 17,
     "e2e_issues": [
       "279"
     ]
@@ -5470,7 +5577,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 16,
+    "working_days_open": 17,
     "e2e_issues": [
       "278"
     ]
@@ -5493,7 +5600,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 16,
+    "working_days_open": 17,
     "e2e_issues": [
       "277"
     ]
@@ -5516,7 +5623,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": []
   },
   {
@@ -5536,7 +5643,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "276"
     ]
@@ -5558,7 +5665,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "275"
     ]
@@ -5580,7 +5687,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "274"
     ]
@@ -5602,7 +5709,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "273"
     ]
@@ -5624,7 +5731,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "272"
     ]
@@ -5646,7 +5753,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "271"
     ]
@@ -5668,7 +5775,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "270"
     ]
@@ -5691,7 +5798,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "269"
     ]
@@ -5713,7 +5820,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "268"
     ]
@@ -5735,7 +5842,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "267"
     ]
@@ -5757,7 +5864,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "266"
     ]
@@ -5779,7 +5886,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "265"
     ]
@@ -5801,7 +5908,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "264"
     ]
@@ -5824,7 +5931,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": []
   },
   {
@@ -5844,7 +5951,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": []
   },
   {
@@ -5862,7 +5969,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "262"
     ]
@@ -5884,7 +5991,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "261"
     ]
@@ -5907,7 +6014,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "260"
     ]
@@ -5927,7 +6034,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 18,
+    "working_days_open": 19,
     "e2e_issues": [
       "259"
     ]
@@ -5950,7 +6057,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 18,
+    "working_days_open": 19,
     "e2e_issues": []
   },
   {
@@ -5970,7 +6077,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 18,
+    "working_days_open": 19,
     "e2e_issues": [
       "258"
     ]
@@ -5992,7 +6099,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 18,
+    "working_days_open": 19,
     "e2e_issues": [
       "257",
       "78",
@@ -6019,7 +6126,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 18,
+    "working_days_open": 19,
     "e2e_issues": []
   },
   {
@@ -6040,7 +6147,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 18,
+    "working_days_open": 19,
     "e2e_issues": [
       "242"
     ]
@@ -6062,7 +6169,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 18,
+    "working_days_open": 19,
     "e2e_issues": [
       "256"
     ]
@@ -6084,7 +6191,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 18,
+    "working_days_open": 19,
     "e2e_issues": [
       "255"
     ]
@@ -6107,7 +6214,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 19,
+    "working_days_open": 20,
     "e2e_issues": []
   },
   {
@@ -6128,7 +6235,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 19,
+    "working_days_open": 20,
     "e2e_issues": []
   },
   {
@@ -6147,7 +6254,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 19,
+    "working_days_open": 20,
     "e2e_issues": [
       "254"
     ]
@@ -6168,7 +6275,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 19,
+    "working_days_open": 20,
     "e2e_issues": [
       "251"
     ]
@@ -6189,7 +6296,7 @@
       "ci-pipeline-passed",
       "stat/needs-squash"
     ],
-    "working_days_open": 19,
+    "working_days_open": 20,
     "e2e_issues": [
       "253"
     ]
@@ -6210,7 +6317,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 19,
+    "working_days_open": 20,
     "e2e_issues": [
       "252"
     ]
@@ -6233,7 +6340,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 19,
+    "working_days_open": 20,
     "e2e_issues": []
   },
   {
@@ -6253,7 +6360,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 19,
+    "working_days_open": 20,
     "e2e_issues": [
       "249"
     ]
@@ -6274,7 +6381,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 19,
+    "working_days_open": 20,
     "e2e_issues": [
       "248"
     ]
@@ -6294,7 +6401,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 19,
+    "working_days_open": 20,
     "e2e_issues": [
       "247"
     ]
@@ -6315,7 +6422,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 19,
+    "working_days_open": 20,
     "e2e_issues": [
       "245"
     ]
@@ -6336,7 +6443,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 19,
+    "working_days_open": 20,
     "e2e_issues": [
       "246"
     ]
@@ -6359,7 +6466,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": []
   },
   {
@@ -6377,7 +6484,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "248"
     ]
@@ -6397,7 +6504,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "247"
     ]
@@ -6417,7 +6524,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "246"
     ]
@@ -6437,7 +6544,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "245"
     ]
@@ -6459,7 +6566,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "244"
     ]
@@ -6480,7 +6587,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "248"
     ]
@@ -6501,7 +6608,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "247"
     ]
@@ -6522,7 +6629,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "246"
     ]
@@ -6543,7 +6650,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "245"
     ]
@@ -6566,7 +6673,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": []
   },
   {
@@ -6585,7 +6692,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "248"
     ]
@@ -6606,7 +6713,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "247"
     ]
@@ -6628,7 +6735,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": []
   },
   {
@@ -6647,7 +6754,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "246"
     ]
@@ -6668,7 +6775,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "245"
     ]
@@ -6689,7 +6796,7 @@
       "ci-pipeline-failed",
       "stat/needs-squash"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "244"
     ]
@@ -6710,7 +6817,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 20,
+    "working_days_open": 21,
     "e2e_issues": [
       "244"
     ]
@@ -6732,7 +6839,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 21,
+    "working_days_open": 22,
     "e2e_issues": []
   },
   {
@@ -6752,7 +6859,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 21,
+    "working_days_open": 22,
     "e2e_issues": [
       "93",
       "88",
@@ -6777,7 +6884,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 21,
+    "working_days_open": 22,
     "e2e_issues": []
   },
   {
@@ -6796,7 +6903,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 21,
+    "working_days_open": 22,
     "e2e_issues": []
   },
   {
@@ -6816,7 +6923,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 21,
+    "working_days_open": 22,
     "e2e_issues": []
   },
   {
@@ -6836,7 +6943,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 21,
+    "working_days_open": 22,
     "e2e_issues": []
   },
   {
@@ -6856,7 +6963,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 21,
+    "working_days_open": 22,
     "e2e_issues": []
   },
   {
@@ -6871,7 +6978,7 @@
     "author": "KaranocaVe",
     "web_url": "https://gitcode.com/cann/metadef/merge_requests/714",
     "labels": [],
-    "working_days_open": 21,
+    "working_days_open": 22,
     "e2e_issues": [
       "161"
     ]
@@ -6892,7 +6999,7 @@
       "ci-pipeline-passed",
       "stat/needs-squash"
     ],
-    "working_days_open": 21,
+    "working_days_open": 22,
     "e2e_issues": [
       "242"
     ]
@@ -6913,7 +7020,7 @@
       "ci-pipeline-passed",
       "stat/needs-squash"
     ],
-    "working_days_open": 21,
+    "working_days_open": 22,
     "e2e_issues": [
       "180"
     ]
@@ -6936,7 +7043,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 22,
+    "working_days_open": 23,
     "e2e_issues": []
   },
   {
@@ -6955,7 +7062,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 22,
+    "working_days_open": 23,
     "e2e_issues": []
   },
   {
@@ -6976,7 +7083,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 22,
+    "working_days_open": 23,
     "e2e_issues": []
   },
   {
@@ -6997,7 +7104,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 23,
+    "working_days_open": 24,
     "e2e_issues": []
   },
   {
@@ -7016,7 +7123,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 23,
+    "working_days_open": 24,
     "e2e_issues": [
       "240"
     ]
@@ -7039,7 +7146,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 23,
+    "working_days_open": 24,
     "e2e_issues": []
   },
   {
@@ -7057,7 +7164,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 23,
+    "working_days_open": 24,
     "e2e_issues": []
   },
   {
@@ -7077,7 +7184,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 23,
+    "working_days_open": 24,
     "e2e_issues": []
   },
   {
@@ -7095,7 +7202,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 23,
+    "working_days_open": 24,
     "e2e_issues": []
   },
   {
@@ -7116,7 +7223,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 24,
+    "working_days_open": 25,
     "e2e_issues": []
   },
   {
@@ -7137,7 +7244,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 24,
+    "working_days_open": 25,
     "e2e_issues": [
       "239"
     ]
@@ -7159,7 +7266,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 24,
+    "working_days_open": 25,
     "e2e_issues": [
       "238"
     ]
@@ -7182,7 +7289,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 25,
+    "working_days_open": 26,
     "e2e_issues": []
   },
   {
@@ -7203,7 +7310,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 25,
+    "working_days_open": 26,
     "e2e_issues": [
       "237"
     ]
@@ -7226,7 +7333,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 25,
+    "working_days_open": 26,
     "e2e_issues": [
       "236"
     ]
@@ -7246,7 +7353,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 25,
+    "working_days_open": 26,
     "e2e_issues": []
   },
   {
@@ -7266,7 +7373,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 25,
+    "working_days_open": 26,
     "e2e_issues": []
   },
   {
@@ -7287,7 +7394,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 26,
+    "working_days_open": 27,
     "e2e_issues": []
   },
   {
@@ -7307,7 +7414,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 26,
+    "working_days_open": 27,
     "e2e_issues": [
       "234"
     ]
@@ -7330,7 +7437,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 26,
+    "working_days_open": 27,
     "e2e_issues": []
   },
   {
@@ -7351,7 +7458,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 26,
+    "working_days_open": 27,
     "e2e_issues": []
   },
   {
@@ -7371,7 +7478,7 @@
       "cann-cla/yes",
       "approved"
     ],
-    "working_days_open": 28,
+    "working_days_open": 29,
     "e2e_issues": []
   },
   {
@@ -7391,7 +7498,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 28,
+    "working_days_open": 29,
     "e2e_issues": []
   },
   {
@@ -7411,7 +7518,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 29,
+    "working_days_open": 30,
     "e2e_issues": []
   },
   {
@@ -7429,7 +7536,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 29,
+    "working_days_open": 30,
     "e2e_issues": []
   },
   {
@@ -7449,7 +7556,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 29,
+    "working_days_open": 30,
     "e2e_issues": [
       "84",
       "95",
@@ -7475,7 +7582,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 29,
+    "working_days_open": 30,
     "e2e_issues": [
       "144"
     ]
@@ -7494,7 +7601,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 29,
+    "working_days_open": 30,
     "e2e_issues": []
   },
   {
@@ -7515,7 +7622,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 30,
+    "working_days_open": 31,
     "e2e_issues": []
   },
   {
@@ -7536,7 +7643,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 30,
+    "working_days_open": 31,
     "e2e_issues": []
   },
   {
@@ -7557,7 +7664,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": []
   },
   {
@@ -7575,7 +7682,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": []
   },
   {
@@ -7594,7 +7701,7 @@
       "ci-pipeline-passed",
       "stat/needs-squash"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": []
   },
   {
@@ -7615,7 +7722,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": []
   },
   {
@@ -7636,7 +7743,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": [
       "175",
       "177",
@@ -7664,7 +7771,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": []
   },
   {
@@ -7682,7 +7789,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": []
   },
   {
@@ -7703,7 +7810,7 @@
       "cann-cla/yes",
       "lgtm"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": []
   },
   {
@@ -7724,7 +7831,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": [
       "232"
     ]
@@ -7747,7 +7854,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": [
       "230",
       "231"
@@ -7771,7 +7878,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": [
       "230"
     ]
@@ -7794,7 +7901,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": [
       "229"
     ]
@@ -7817,7 +7924,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": [
       "228"
     ]
@@ -7841,7 +7948,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 32,
+    "working_days_open": 33,
     "e2e_issues": []
   },
   {
@@ -7862,7 +7969,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 32,
+    "working_days_open": 33,
     "e2e_issues": [
       "160"
     ]
@@ -7885,7 +7992,7 @@
       "cann-cla/yes",
       "lgtm"
     ],
-    "working_days_open": 33,
+    "working_days_open": 34,
     "e2e_issues": []
   },
   {
@@ -7903,7 +8010,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 33,
+    "working_days_open": 34,
     "e2e_issues": [
       "203"
     ]
@@ -7925,7 +8032,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 33,
+    "working_days_open": 34,
     "e2e_issues": [
       "214",
       "220"
@@ -7949,7 +8056,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 34,
+    "working_days_open": 35,
     "e2e_issues": []
   },
   {
@@ -7970,7 +8077,7 @@
       "approved",
       "stat/needs-squash"
     ],
-    "working_days_open": 34,
+    "working_days_open": 35,
     "e2e_issues": [
       "163"
     ]
@@ -7992,7 +8099,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 34,
+    "working_days_open": 35,
     "e2e_issues": []
   },
   {
@@ -8013,7 +8120,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 35,
+    "working_days_open": 36,
     "e2e_issues": []
   },
   {
@@ -8033,7 +8140,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 35,
+    "working_days_open": 36,
     "e2e_issues": [
       "109"
     ]
@@ -8056,7 +8163,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 35,
+    "working_days_open": 36,
     "e2e_issues": []
   },
   {
@@ -8077,7 +8184,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 36,
+    "working_days_open": 37,
     "e2e_issues": []
   },
   {
@@ -8097,7 +8204,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 36,
+    "working_days_open": 37,
     "e2e_issues": []
   },
   {
@@ -8118,7 +8225,7 @@
       "approved",
       "stat/needs-squash"
     ],
-    "working_days_open": 36,
+    "working_days_open": 37,
     "e2e_issues": []
   },
   {
@@ -8138,7 +8245,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 36,
+    "working_days_open": 37,
     "e2e_issues": [
       "225",
       "227"
@@ -8161,7 +8268,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 36,
+    "working_days_open": 37,
     "e2e_issues": [
       "227"
     ]
@@ -8181,7 +8288,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 36,
+    "working_days_open": 37,
     "e2e_issues": [
       "225",
       "227"
@@ -8201,7 +8308,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 36,
+    "working_days_open": 37,
     "e2e_issues": []
   },
   {
@@ -8222,7 +8329,7 @@
       "approved",
       "stat/needs-squash"
     ],
-    "working_days_open": 37,
+    "working_days_open": 38,
     "e2e_issues": []
   },
   {
@@ -8242,7 +8349,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 37,
+    "working_days_open": 38,
     "e2e_issues": []
   },
   {
@@ -8262,7 +8369,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 37,
+    "working_days_open": 38,
     "e2e_issues": [
       "161"
     ]
@@ -8284,7 +8391,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 37,
+    "working_days_open": 38,
     "e2e_issues": [
       "166"
     ]
@@ -8306,7 +8413,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 37,
+    "working_days_open": 38,
     "e2e_issues": [
       "167"
     ]
@@ -8327,7 +8434,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 38,
+    "working_days_open": 39,
     "e2e_issues": []
   },
   {
@@ -8348,7 +8455,7 @@
       "stat/needs-squash",
       "approved"
     ],
-    "working_days_open": 38,
+    "working_days_open": 39,
     "e2e_issues": [
       "109",
       "126",
@@ -8378,7 +8485,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 38,
+    "working_days_open": 39,
     "e2e_issues": []
   },
   {
@@ -8399,7 +8506,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 38,
+    "working_days_open": 39,
     "e2e_issues": []
   },
   {
@@ -8419,7 +8526,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "227"
     ]
@@ -8439,7 +8546,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "226"
     ]
@@ -8461,7 +8568,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "225"
     ]
@@ -8484,7 +8591,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": []
   },
   {
@@ -8504,7 +8611,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "224"
     ]
@@ -8527,7 +8634,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "223"
     ]
@@ -8549,7 +8656,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "222"
     ]
@@ -8571,7 +8678,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "221"
     ]
@@ -8593,7 +8700,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "220"
     ]
@@ -8615,7 +8722,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "219"
     ]
@@ -8636,7 +8743,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "218"
     ]
@@ -8657,7 +8764,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "217"
     ]
@@ -8679,7 +8786,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "216"
     ]
@@ -8701,7 +8808,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "215"
     ]
@@ -8723,7 +8830,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 39,
+    "working_days_open": 40,
     "e2e_issues": [
       "213"
     ]
@@ -8747,7 +8854,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 40,
+    "working_days_open": 41,
     "e2e_issues": []
   },
   {
@@ -8767,7 +8874,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 40,
+    "working_days_open": 41,
     "e2e_issues": [
       "212"
     ]
@@ -8789,7 +8896,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 40,
+    "working_days_open": 41,
     "e2e_issues": [
       "211"
     ]
@@ -8812,7 +8919,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 40,
+    "working_days_open": 41,
     "e2e_issues": []
   },
   {
@@ -8833,7 +8940,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 40,
+    "working_days_open": 41,
     "e2e_issues": [
       "201"
     ]
@@ -8854,7 +8961,7 @@
       "ci-pipeline-passed",
       "enhancement"
     ],
-    "working_days_open": 40,
+    "working_days_open": 41,
     "e2e_issues": []
   },
   {
@@ -8875,7 +8982,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 40,
+    "working_days_open": 41,
     "e2e_issues": [
       "199"
     ]
@@ -8896,7 +9003,7 @@
       "ci-pipeline-passed",
       "enhancement"
     ],
-    "working_days_open": 40,
+    "working_days_open": 41,
     "e2e_issues": []
   },
   {
@@ -8917,7 +9024,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 40,
+    "working_days_open": 41,
     "e2e_issues": [
       "197"
     ]
@@ -8938,7 +9045,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 40,
+    "working_days_open": 41,
     "e2e_issues": []
   },
   {
@@ -8959,7 +9066,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 40,
+    "working_days_open": 41,
     "e2e_issues": [
       "195"
     ]
@@ -8982,7 +9089,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 40,
+    "working_days_open": 41,
     "e2e_issues": [
       "194"
     ]
@@ -9005,7 +9112,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 40,
+    "working_days_open": 41,
     "e2e_issues": [
       "193"
     ]
@@ -9025,7 +9132,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": []
   },
   {
@@ -9046,7 +9153,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "202"
     ]
@@ -9068,7 +9175,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "210"
     ]
@@ -9090,7 +9197,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "209"
     ]
@@ -9112,7 +9219,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "208"
     ]
@@ -9134,7 +9241,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "207"
     ]
@@ -9156,7 +9263,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "206"
     ]
@@ -9178,7 +9285,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "205"
     ]
@@ -9198,7 +9305,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": []
   },
   {
@@ -9218,7 +9325,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "204"
     ]
@@ -9238,7 +9345,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "203"
     ]
@@ -9259,7 +9366,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "202"
     ]
@@ -9280,7 +9387,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "201"
     ]
@@ -9300,7 +9407,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "200"
     ]
@@ -9321,7 +9428,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "199"
     ]
@@ -9341,7 +9448,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "198"
     ]
@@ -9362,7 +9469,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "197"
     ]
@@ -9384,7 +9491,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "196"
     ]
@@ -9405,7 +9512,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "195"
     ]
@@ -9426,7 +9533,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "194"
     ]
@@ -9447,7 +9554,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "193"
     ]
@@ -9469,7 +9576,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "181"
     ]
@@ -9489,7 +9596,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "192"
     ]
@@ -9510,7 +9617,7 @@
       "ci-pipeline-passed",
       "stat/needs-squash"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "191"
     ]
@@ -9532,7 +9639,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "111"
     ]
@@ -9552,7 +9659,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 41,
+    "working_days_open": 42,
     "e2e_issues": [
       "190"
     ]
@@ -9574,7 +9681,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": [
       "189"
     ]
@@ -9596,7 +9703,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": [
       "188"
     ]
@@ -9618,7 +9725,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": [
       "187"
     ]
@@ -9640,7 +9747,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": [
       "186"
     ]
@@ -9660,7 +9767,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": [
       "185"
     ]
@@ -9682,7 +9789,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": [
       "184"
     ]
@@ -9704,7 +9811,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": [
       "183"
     ]
@@ -9724,7 +9831,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": []
   },
   {
@@ -9744,7 +9851,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": [
       "170"
     ]
@@ -9766,7 +9873,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": [
       "171"
     ]
@@ -9788,7 +9895,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": [
       "174"
     ]
@@ -9810,7 +9917,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": [
       "169"
     ]
@@ -9832,7 +9939,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": [
       "173"
     ]
@@ -9854,7 +9961,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": [
       "172"
     ]
@@ -9874,7 +9981,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 42,
+    "working_days_open": 43,
     "e2e_issues": []
   },
   {
@@ -9894,7 +10001,7 @@
       "approved",
       "cann-cla/yes"
     ],
-    "working_days_open": 43,
+    "working_days_open": 44,
     "e2e_issues": []
   },
   {
@@ -9915,7 +10022,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 43,
+    "working_days_open": 44,
     "e2e_issues": []
   },
   {
@@ -9936,7 +10043,7 @@
       "ai-co-authored",
       "cann-cla/yes"
     ],
-    "working_days_open": 43,
+    "working_days_open": 44,
     "e2e_issues": [
       "168"
     ]
@@ -9958,7 +10065,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 43,
+    "working_days_open": 44,
     "e2e_issues": [
       "124"
     ]
@@ -9980,7 +10087,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 44,
+    "working_days_open": 45,
     "e2e_issues": []
   },
   {
@@ -10001,7 +10108,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 44,
+    "working_days_open": 45,
     "e2e_issues": []
   },
   {
@@ -10022,7 +10129,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 45,
+    "working_days_open": 46,
     "e2e_issues": []
   },
   {
@@ -10042,7 +10149,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 45,
+    "working_days_open": 46,
     "e2e_issues": [
       "164"
     ]
@@ -10064,7 +10171,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 45,
+    "working_days_open": 46,
     "e2e_issues": [
       "165"
     ]
@@ -10084,7 +10191,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 45,
+    "working_days_open": 46,
     "e2e_issues": []
   },
   {
@@ -10104,7 +10211,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 45,
+    "working_days_open": 46,
     "e2e_issues": [
       "162"
     ]
@@ -10127,7 +10234,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "159"
     ]
@@ -10149,7 +10256,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "157"
     ]
@@ -10172,7 +10279,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "156"
     ]
@@ -10194,7 +10301,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "154"
     ]
@@ -10216,7 +10323,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "153"
     ]
@@ -10238,7 +10345,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "145"
     ]
@@ -10260,7 +10367,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "151"
     ]
@@ -10282,7 +10389,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "147"
     ]
@@ -10304,7 +10411,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "146"
     ]
@@ -10326,7 +10433,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "150"
     ]
@@ -10348,7 +10455,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "149"
     ]
@@ -10370,7 +10477,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "148"
     ]
@@ -10392,7 +10499,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "143"
     ]
@@ -10415,7 +10522,7 @@
       "stat/needs-squash",
       "approved"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "142"
     ]
@@ -10437,7 +10544,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "141"
     ]
@@ -10459,7 +10566,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "140"
     ]
@@ -10481,7 +10588,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "139"
     ]
@@ -10504,7 +10611,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "138"
     ]
@@ -10527,7 +10634,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "137"
     ]
@@ -10549,7 +10656,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "136"
     ]
@@ -10571,7 +10678,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "135"
     ]
@@ -10593,7 +10700,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "133"
     ]
@@ -10615,7 +10722,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "134"
     ]
@@ -10637,7 +10744,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "131"
     ]
@@ -10659,7 +10766,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "130"
     ]
@@ -10681,7 +10788,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "132"
     ]
@@ -10704,7 +10811,7 @@
       "cann-cla/yes",
       "lgtm"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "128"
     ]
@@ -10726,7 +10833,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "127"
     ]
@@ -10746,7 +10853,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 46,
+    "working_days_open": 47,
     "e2e_issues": [
       "126"
     ]
@@ -10769,7 +10876,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 47,
+    "working_days_open": 48,
     "e2e_issues": []
   },
   {
@@ -10789,7 +10896,7 @@
       "ai-co-authored",
       "cann-cla/yes"
     ],
-    "working_days_open": 47,
+    "working_days_open": 48,
     "e2e_issues": [
       "125"
     ]
@@ -10813,7 +10920,7 @@
       "enhancement",
       "stat/needs-squash"
     ],
-    "working_days_open": 48,
+    "working_days_open": 49,
     "e2e_issues": []
   },
   {
@@ -10831,7 +10938,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 48,
+    "working_days_open": 49,
     "e2e_issues": [
       "124"
     ]
@@ -10854,7 +10961,7 @@
       "cann-cla/yes",
       "lgtm"
     ],
-    "working_days_open": 48,
+    "working_days_open": 49,
     "e2e_issues": [
       "104"
     ]
@@ -10878,7 +10985,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 49,
+    "working_days_open": 50,
     "e2e_issues": [
       "122"
     ]
@@ -10898,7 +11005,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 49,
+    "working_days_open": 50,
     "e2e_issues": [
       "105"
     ]
@@ -10920,7 +11027,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 49,
+    "working_days_open": 50,
     "e2e_issues": [
       "123"
     ]
@@ -10939,7 +11046,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 49,
+    "working_days_open": 50,
     "e2e_issues": [
       "122"
     ]
@@ -10961,7 +11068,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 49,
+    "working_days_open": 50,
     "e2e_issues": [
       "121"
     ]
@@ -10983,7 +11090,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 49,
+    "working_days_open": 50,
     "e2e_issues": [
       "120"
     ]
@@ -11005,7 +11112,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 49,
+    "working_days_open": 50,
     "e2e_issues": [
       "119"
     ]
@@ -11028,7 +11135,7 @@
       "stat/needs-squash",
       "approved"
     ],
-    "working_days_open": 49,
+    "working_days_open": 50,
     "e2e_issues": [
       "118"
     ]
@@ -11050,7 +11157,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 49,
+    "working_days_open": 50,
     "e2e_issues": [
       "117"
     ]
@@ -11071,7 +11178,7 @@
       "stat/needs-squash",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 50,
+    "working_days_open": 51,
     "e2e_issues": [
       "116"
     ]
@@ -11093,7 +11200,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 50,
+    "working_days_open": 51,
     "e2e_issues": [
       "115"
     ]
@@ -11114,7 +11221,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 50,
+    "working_days_open": 51,
     "e2e_issues": [
       "114"
     ]
@@ -11136,7 +11243,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 50,
+    "working_days_open": 51,
     "e2e_issues": [
       "114"
     ]
@@ -11161,7 +11268,7 @@
       "cann-cla/yes",
       "ai-compliance-successful"
     ],
-    "working_days_open": 50,
+    "working_days_open": 51,
     "e2e_issues": [
       "112"
     ]
@@ -11181,7 +11288,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 51,
+    "working_days_open": 52,
     "e2e_issues": []
   },
   {
@@ -11201,7 +11308,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 51,
+    "working_days_open": 52,
     "e2e_issues": [
       "110"
     ]
@@ -11222,7 +11329,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 52,
+    "working_days_open": 53,
     "e2e_issues": [
       "109"
     ]
@@ -11243,7 +11350,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 53,
+    "working_days_open": 54,
     "e2e_issues": []
   },
   {
@@ -11263,7 +11370,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 53,
+    "working_days_open": 54,
     "e2e_issues": []
   },
   {
@@ -11284,7 +11391,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 53,
+    "working_days_open": 54,
     "e2e_issues": []
   },
   {
@@ -11302,7 +11409,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 53,
+    "working_days_open": 54,
     "e2e_issues": [
       "108"
     ]
@@ -11323,7 +11430,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 53,
+    "working_days_open": 54,
     "e2e_issues": []
   },
   {
@@ -11345,7 +11452,7 @@
       "stat/needs-squash",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 54,
+    "working_days_open": 55,
     "e2e_issues": []
   },
   {
@@ -11366,7 +11473,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 55,
+    "working_days_open": 56,
     "e2e_issues": []
   },
   {
@@ -11383,7 +11490,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 55,
+    "working_days_open": 56,
     "e2e_issues": []
   },
   {
@@ -11404,7 +11511,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 55,
+    "working_days_open": 56,
     "e2e_issues": []
   },
   {
@@ -11426,7 +11533,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 56,
+    "working_days_open": 57,
     "e2e_issues": []
   },
   {
@@ -11444,7 +11551,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 56,
+    "working_days_open": 57,
     "e2e_issues": []
   },
   {
@@ -11465,7 +11572,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 56,
+    "working_days_open": 57,
     "e2e_issues": [
       "106"
     ]
@@ -11488,7 +11595,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 57,
+    "working_days_open": 58,
     "e2e_issues": []
   },
   {
@@ -11509,7 +11616,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 57,
+    "working_days_open": 58,
     "e2e_issues": [
       "103"
     ]
@@ -11530,7 +11637,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 57,
+    "working_days_open": 58,
     "e2e_issues": [
       "105"
     ]
@@ -11552,7 +11659,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 58,
+    "working_days_open": 59,
     "e2e_issues": []
   },
   {
@@ -11571,7 +11678,7 @@
       "ci-pipeline-failed",
       "cann-cla/yes"
     ],
-    "working_days_open": 59,
+    "working_days_open": 60,
     "e2e_issues": []
   },
   {
@@ -11591,7 +11698,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 59,
+    "working_days_open": 60,
     "e2e_issues": []
   },
   {
@@ -11611,7 +11718,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": []
   },
   {
@@ -11631,7 +11738,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": []
   },
   {
@@ -11650,7 +11757,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": []
   },
   {
@@ -11667,7 +11774,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": []
   },
   {
@@ -11689,7 +11796,7 @@
       "approved",
       "enhancement"
     ],
-    "working_days_open": 62,
+    "working_days_open": 63,
     "e2e_issues": []
   },
   {
@@ -11712,7 +11819,7 @@
       "BUILD-SUCC",
       "approved"
     ],
-    "working_days_open": 62,
+    "working_days_open": 63,
     "e2e_issues": []
   },
   {
@@ -11730,7 +11837,7 @@
       "enhancement",
       "cann-cla/no"
     ],
-    "working_days_open": 62,
+    "working_days_open": 63,
     "e2e_issues": []
   },
   {
@@ -11751,7 +11858,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 62,
+    "working_days_open": 63,
     "e2e_issues": []
   },
   {
@@ -11768,7 +11875,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 62,
+    "working_days_open": 63,
     "e2e_issues": []
   },
   {
@@ -11788,7 +11895,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 63,
+    "working_days_open": 64,
     "e2e_issues": []
   },
   {
@@ -11809,7 +11916,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 63,
+    "working_days_open": 64,
     "e2e_issues": []
   },
   {
@@ -11830,7 +11937,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 63,
+    "working_days_open": 64,
     "e2e_issues": []
   },
   {
@@ -11851,7 +11958,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 64,
+    "working_days_open": 65,
     "e2e_issues": []
   },
   {
@@ -11872,7 +11979,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 65,
+    "working_days_open": 66,
     "e2e_issues": []
   },
   {
@@ -11892,7 +11999,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 65,
+    "working_days_open": 66,
     "e2e_issues": []
   },
   {
@@ -11909,7 +12016,7 @@
     "labels": [
       "ci-pipeline-failed"
     ],
-    "working_days_open": 66,
+    "working_days_open": 67,
     "e2e_issues": []
   },
   {
@@ -11930,7 +12037,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 66,
+    "working_days_open": 67,
     "e2e_issues": []
   },
   {
@@ -11951,7 +12058,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 66,
+    "working_days_open": 67,
     "e2e_issues": []
   },
   {
@@ -11972,7 +12079,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 67,
+    "working_days_open": 68,
     "e2e_issues": []
   },
   {
@@ -11993,7 +12100,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 67,
+    "working_days_open": 68,
     "e2e_issues": []
   },
   {
@@ -12014,7 +12121,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 70,
+    "working_days_open": 71,
     "e2e_issues": []
   },
   {
@@ -12034,7 +12141,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 70,
+    "working_days_open": 71,
     "e2e_issues": []
   },
   {
@@ -12055,7 +12162,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 70,
+    "working_days_open": 71,
     "e2e_issues": []
   },
   {
@@ -12075,7 +12182,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 70,
+    "working_days_open": 71,
     "e2e_issues": []
   },
   {
@@ -12096,7 +12203,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 71,
+    "working_days_open": 72,
     "e2e_issues": [
       "102"
     ]
@@ -12120,7 +12227,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 71,
+    "working_days_open": 72,
     "e2e_issues": []
   },
   {
@@ -12139,7 +12246,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 71,
+    "working_days_open": 72,
     "e2e_issues": []
   },
   {
@@ -12161,7 +12268,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 72,
+    "working_days_open": 73,
     "e2e_issues": []
   },
   {
@@ -12182,7 +12289,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 72,
+    "working_days_open": 73,
     "e2e_issues": []
   },
   {
@@ -12202,7 +12309,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 72,
+    "working_days_open": 73,
     "e2e_issues": []
   },
   {
@@ -12223,7 +12330,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 72,
+    "working_days_open": 73,
     "e2e_issues": []
   },
   {
@@ -12245,7 +12352,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 72,
+    "working_days_open": 73,
     "e2e_issues": []
   },
   {
@@ -12266,7 +12373,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 72,
+    "working_days_open": 73,
     "e2e_issues": []
   },
   {
@@ -12287,7 +12394,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 74,
+    "working_days_open": 75,
     "e2e_issues": []
   },
   {
@@ -12306,7 +12413,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 74,
+    "working_days_open": 75,
     "e2e_issues": []
   },
   {
@@ -12327,7 +12434,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 74,
+    "working_days_open": 75,
     "e2e_issues": []
   },
   {
@@ -12348,7 +12455,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 75,
+    "working_days_open": 76,
     "e2e_issues": []
   },
   {
@@ -12369,7 +12476,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 75,
+    "working_days_open": 76,
     "e2e_issues": []
   },
   {
@@ -12390,7 +12497,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 75,
+    "working_days_open": 76,
     "e2e_issues": []
   },
   {
@@ -12410,7 +12517,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 75,
+    "working_days_open": 76,
     "e2e_issues": [
       "98",
       "101"
@@ -12434,7 +12541,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 75,
+    "working_days_open": 76,
     "e2e_issues": []
   },
   {
@@ -12455,7 +12562,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 76,
+    "working_days_open": 77,
     "e2e_issues": []
   },
   {
@@ -12476,7 +12583,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 76,
+    "working_days_open": 77,
     "e2e_issues": []
   },
   {
@@ -12496,7 +12603,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 77,
+    "working_days_open": 78,
     "e2e_issues": [
       "100"
     ]
@@ -12519,7 +12626,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 77,
+    "working_days_open": 78,
     "e2e_issues": [
       "99"
     ]
@@ -12542,7 +12649,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 77,
+    "working_days_open": 78,
     "e2e_issues": []
   },
   {
@@ -12561,7 +12668,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 77,
+    "working_days_open": 78,
     "e2e_issues": []
   },
   {
@@ -12582,7 +12689,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 78,
+    "working_days_open": 79,
     "e2e_issues": []
   },
   {
@@ -12603,7 +12710,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 78,
+    "working_days_open": 79,
     "e2e_issues": []
   },
   {
@@ -12621,7 +12728,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 78,
+    "working_days_open": 79,
     "e2e_issues": [
       "98"
     ]
@@ -12644,7 +12751,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 78,
+    "working_days_open": 79,
     "e2e_issues": [
       "96"
     ]
@@ -12667,7 +12774,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 80,
+    "working_days_open": 81,
     "e2e_issues": []
   },
   {
@@ -12686,7 +12793,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 80,
+    "working_days_open": 81,
     "e2e_issues": []
   },
   {
@@ -12708,7 +12815,7 @@
       "lgtm",
       "enhancement"
     ],
-    "working_days_open": 82,
+    "working_days_open": 83,
     "e2e_issues": []
   },
   {
@@ -12729,7 +12836,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 82,
+    "working_days_open": 83,
     "e2e_issues": []
   },
   {
@@ -12749,7 +12856,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 83,
+    "working_days_open": 84,
     "e2e_issues": [
       "93",
       "94",
@@ -12774,7 +12881,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 83,
+    "working_days_open": 84,
     "e2e_issues": []
   },
   {
@@ -12794,7 +12901,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 83,
+    "working_days_open": 84,
     "e2e_issues": []
   },
   {
@@ -12812,7 +12919,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 85,
+    "working_days_open": 86,
     "e2e_issues": []
   },
   {
@@ -12831,7 +12938,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 85,
+    "working_days_open": 86,
     "e2e_issues": []
   },
   {
@@ -12849,7 +12956,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 85,
+    "working_days_open": 86,
     "e2e_issues": []
   },
   {
@@ -12869,7 +12976,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 86,
+    "working_days_open": 87,
     "e2e_issues": []
   },
   {
@@ -12887,7 +12994,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 86,
+    "working_days_open": 87,
     "e2e_issues": []
   },
   {
@@ -12909,7 +13016,7 @@
       "lgtm",
       "enhancement"
     ],
-    "working_days_open": 87,
+    "working_days_open": 88,
     "e2e_issues": []
   },
   {
@@ -12930,7 +13037,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 88,
+    "working_days_open": 89,
     "e2e_issues": []
   },
   {
@@ -12951,7 +13058,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 88,
+    "working_days_open": 89,
     "e2e_issues": [
       "90"
     ]
@@ -12975,7 +13082,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 91,
+    "working_days_open": 92,
     "e2e_issues": []
   },
   {
@@ -12996,7 +13103,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 91,
+    "working_days_open": 92,
     "e2e_issues": []
   },
   {
@@ -13017,7 +13124,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 91,
+    "working_days_open": 92,
     "e2e_issues": []
   },
   {
@@ -13036,7 +13143,7 @@
       "ci-pipeline-passed",
       "enhancement"
     ],
-    "working_days_open": 92,
+    "working_days_open": 93,
     "e2e_issues": []
   },
   {
@@ -13057,7 +13164,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 93,
+    "working_days_open": 94,
     "e2e_issues": []
   },
   {
@@ -13078,7 +13185,7 @@
       "api-check-pass",
       "lgtm"
     ],
-    "working_days_open": 93,
+    "working_days_open": 94,
     "e2e_issues": []
   },
   {
@@ -13099,7 +13206,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 94,
+    "working_days_open": 95,
     "e2e_issues": []
   },
   {
@@ -13119,7 +13226,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 94,
+    "working_days_open": 95,
     "e2e_issues": []
   },
   {
@@ -13139,7 +13246,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 94,
+    "working_days_open": 95,
     "e2e_issues": []
   },
   {
@@ -13161,7 +13268,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 94,
+    "working_days_open": 95,
     "e2e_issues": []
   },
   {
@@ -13182,7 +13289,7 @@
       "api-check-pass",
       "approved"
     ],
-    "working_days_open": 95,
+    "working_days_open": 96,
     "e2e_issues": []
   },
   {
@@ -13205,7 +13312,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 95,
+    "working_days_open": 96,
     "e2e_issues": []
   },
   {
@@ -13223,7 +13330,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 96,
+    "working_days_open": 97,
     "e2e_issues": []
   },
   {
@@ -13243,7 +13350,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 97,
+    "working_days_open": 98,
     "e2e_issues": []
   },
   {
@@ -13265,7 +13372,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 97,
+    "working_days_open": 98,
     "e2e_issues": []
   },
   {
@@ -13286,7 +13393,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 97,
+    "working_days_open": 98,
     "e2e_issues": [
       "86"
     ]
@@ -13306,7 +13413,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 99,
+    "working_days_open": 100,
     "e2e_issues": []
   },
   {
@@ -13328,7 +13435,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 101,
+    "working_days_open": 102,
     "e2e_issues": []
   },
   {
@@ -13346,7 +13453,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 107,
+    "working_days_open": 108,
     "e2e_issues": []
   },
   {
@@ -13369,7 +13476,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 107,
+    "working_days_open": 108,
     "e2e_issues": []
   },
   {
@@ -13388,7 +13495,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 107,
+    "working_days_open": 108,
     "e2e_issues": []
   },
   {
@@ -13412,7 +13519,7 @@
       "AscendC-SUCC",
       "approved"
     ],
-    "working_days_open": 108,
+    "working_days_open": 109,
     "e2e_issues": []
   },
   {
@@ -13430,7 +13537,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 108,
+    "working_days_open": 109,
     "e2e_issues": []
   },
   {
@@ -13452,7 +13559,7 @@
       "stat/needs-squash",
       "approved"
     ],
-    "working_days_open": 109,
+    "working_days_open": 110,
     "e2e_issues": []
   },
   {
@@ -13473,7 +13580,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 109,
+    "working_days_open": 110,
     "e2e_issues": []
   },
   {
@@ -13493,7 +13600,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 109,
+    "working_days_open": 110,
     "e2e_issues": []
   },
   {
@@ -13514,7 +13621,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 109,
+    "working_days_open": 110,
     "e2e_issues": []
   },
   {
@@ -13535,7 +13642,7 @@
       "cann-cla/yes",
       "lgtm"
     ],
-    "working_days_open": 109,
+    "working_days_open": 110,
     "e2e_issues": []
   },
   {
@@ -13555,7 +13662,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 109,
+    "working_days_open": 110,
     "e2e_issues": []
   },
   {
@@ -13577,7 +13684,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 109,
+    "working_days_open": 110,
     "e2e_issues": []
   },
   {
@@ -13598,7 +13705,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 110,
+    "working_days_open": 111,
     "e2e_issues": []
   },
   {
@@ -13617,7 +13724,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 110,
+    "working_days_open": 111,
     "e2e_issues": []
   },
   {
@@ -13638,7 +13745,7 @@
       "api-check-pass",
       "cann-cla/yes"
     ],
-    "working_days_open": 110,
+    "working_days_open": 111,
     "e2e_issues": []
   },
   {
@@ -13660,7 +13767,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 110,
+    "working_days_open": 111,
     "e2e_issues": []
   },
   {
@@ -13680,7 +13787,7 @@
       "ci-pipeline-failed",
       "stat/needs-squash"
     ],
-    "working_days_open": 111,
+    "working_days_open": 112,
     "e2e_issues": []
   },
   {
@@ -13701,7 +13808,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 111,
+    "working_days_open": 112,
     "e2e_issues": []
   },
   {
@@ -13723,7 +13830,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 115,
+    "working_days_open": 116,
     "e2e_issues": []
   },
   {
@@ -13745,7 +13852,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 117,
+    "working_days_open": 118,
     "e2e_issues": []
   },
   {
@@ -13767,7 +13874,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 117,
+    "working_days_open": 118,
     "e2e_issues": []
   },
   {
@@ -13790,7 +13897,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 119,
+    "working_days_open": 120,
     "e2e_issues": []
   },
   {
@@ -13812,7 +13919,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 119,
+    "working_days_open": 120,
     "e2e_issues": [
       "80"
     ]
@@ -13836,7 +13943,7 @@
       "stat/needs-squash",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 119,
+    "working_days_open": 120,
     "e2e_issues": [
       "79",
       "81"
@@ -13863,7 +13970,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 119,
+    "working_days_open": 120,
     "e2e_issues": []
   },
   {
@@ -13881,7 +13988,7 @@
       "ci-pipeline-failed",
       "cann-cla/yes"
     ],
-    "working_days_open": 119,
+    "working_days_open": 120,
     "e2e_issues": []
   },
   {
@@ -13898,7 +14005,7 @@
     "labels": [
       "cann-cla/no"
     ],
-    "working_days_open": 119,
+    "working_days_open": 120,
     "e2e_issues": []
   },
   {
@@ -13915,7 +14022,7 @@
     "labels": [
       "cann-cla/no"
     ],
-    "working_days_open": 119,
+    "working_days_open": 120,
     "e2e_issues": [
       "81"
     ]
@@ -13934,7 +14041,7 @@
     "labels": [
       "cann-cla/no"
     ],
-    "working_days_open": 119,
+    "working_days_open": 120,
     "e2e_issues": [
       "80"
     ]
@@ -13953,7 +14060,7 @@
     "labels": [
       "cann-cla/no"
     ],
-    "working_days_open": 119,
+    "working_days_open": 120,
     "e2e_issues": [
       "79"
     ]
@@ -13976,7 +14083,7 @@
       "cann-cla/yes",
       "approved"
     ],
-    "working_days_open": 120,
+    "working_days_open": 121,
     "e2e_issues": []
   },
   {
@@ -13993,7 +14100,7 @@
     "labels": [
       "cann-cla/no"
     ],
-    "working_days_open": 120,
+    "working_days_open": 121,
     "e2e_issues": []
   },
   {
@@ -14014,7 +14121,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 121,
+    "working_days_open": 122,
     "e2e_issues": []
   },
   {
@@ -14035,7 +14142,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 121,
+    "working_days_open": 122,
     "e2e_issues": []
   },
   {
@@ -14057,7 +14164,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 122,
+    "working_days_open": 123,
     "e2e_issues": []
   },
   {
@@ -14079,7 +14186,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 125,
+    "working_days_open": 126,
     "e2e_issues": []
   },
   {
@@ -14100,7 +14207,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 125,
+    "working_days_open": 126,
     "e2e_issues": []
   },
   {
@@ -14119,7 +14226,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 126,
+    "working_days_open": 127,
     "e2e_issues": []
   },
   {
@@ -14140,7 +14247,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 126,
+    "working_days_open": 127,
     "e2e_issues": []
   },
   {
@@ -14161,7 +14268,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 126,
+    "working_days_open": 127,
     "e2e_issues": []
   },
   {
@@ -14183,7 +14290,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 127,
+    "working_days_open": 128,
     "e2e_issues": []
   },
   {
@@ -14205,7 +14312,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 127,
+    "working_days_open": 128,
     "e2e_issues": []
   },
   {
@@ -14225,7 +14332,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 127,
+    "working_days_open": 128,
     "e2e_issues": []
   },
   {
@@ -14244,7 +14351,7 @@
       "cann-cla/no",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 127,
+    "working_days_open": 128,
     "e2e_issues": []
   },
   {
@@ -14262,7 +14369,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 127,
+    "working_days_open": 128,
     "e2e_issues": []
   },
   {
@@ -14283,7 +14390,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 127,
+    "working_days_open": 128,
     "e2e_issues": []
   },
   {
@@ -14304,7 +14411,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 128,
+    "working_days_open": 129,
     "e2e_issues": []
   },
   {
@@ -14325,7 +14432,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 128,
+    "working_days_open": 129,
     "e2e_issues": []
   },
   {
@@ -14347,7 +14454,7 @@
       "enhancement",
       "stat/needs-squash"
     ],
-    "working_days_open": 128,
+    "working_days_open": 129,
     "e2e_issues": []
   },
   {
@@ -14365,7 +14472,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 128,
+    "working_days_open": 129,
     "e2e_issues": []
   },
   {
@@ -14387,7 +14494,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 129,
+    "working_days_open": 130,
     "e2e_issues": []
   },
   {
@@ -14408,7 +14515,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 129,
+    "working_days_open": 130,
     "e2e_issues": []
   },
   {
@@ -14429,7 +14536,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 129,
+    "working_days_open": 130,
     "e2e_issues": []
   },
   {
@@ -14450,7 +14557,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 130,
+    "working_days_open": 131,
     "e2e_issues": []
   },
   {
@@ -14471,7 +14578,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 130,
+    "working_days_open": 131,
     "e2e_issues": []
   },
   {
@@ -14491,7 +14598,7 @@
       "ci-pipeline-failed",
       "api-check-pass"
     ],
-    "working_days_open": 130,
+    "working_days_open": 131,
     "e2e_issues": []
   },
   {
@@ -14512,7 +14619,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 131,
+    "working_days_open": 132,
     "e2e_issues": []
   },
   {
@@ -14533,7 +14640,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 131,
+    "working_days_open": 132,
     "e2e_issues": []
   },
   {
@@ -14554,7 +14661,7 @@
       "enhancement",
       "approved"
     ],
-    "working_days_open": 131,
+    "working_days_open": 132,
     "e2e_issues": []
   },
   {
@@ -14576,7 +14683,7 @@
       "stat/needs-squash",
       "enhancement"
     ],
-    "working_days_open": 132,
+    "working_days_open": 133,
     "e2e_issues": []
   },
   {
@@ -14597,7 +14704,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 132,
+    "working_days_open": 133,
     "e2e_issues": []
   },
   {
@@ -14615,7 +14722,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 132,
+    "working_days_open": 133,
     "e2e_issues": []
   },
   {
@@ -14637,7 +14744,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 133,
+    "working_days_open": 134,
     "e2e_issues": []
   },
   {
@@ -14658,7 +14765,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 133,
+    "working_days_open": 134,
     "e2e_issues": []
   },
   {
@@ -14679,7 +14786,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 133,
+    "working_days_open": 134,
     "e2e_issues": []
   },
   {
@@ -14698,7 +14805,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 134,
+    "working_days_open": 135,
     "e2e_issues": []
   },
   {
@@ -14717,7 +14824,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 134,
+    "working_days_open": 135,
     "e2e_issues": []
   },
   {
@@ -14739,7 +14846,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 135,
+    "working_days_open": 136,
     "e2e_issues": []
   },
   {
@@ -14761,7 +14868,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 135,
+    "working_days_open": 136,
     "e2e_issues": []
   },
   {
@@ -14782,7 +14889,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 136,
+    "working_days_open": 137,
     "e2e_issues": []
   },
   {
@@ -14801,7 +14908,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 136,
+    "working_days_open": 137,
     "e2e_issues": []
   },
   {
@@ -14822,7 +14929,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 136,
+    "working_days_open": 137,
     "e2e_issues": []
   },
   {
@@ -14841,7 +14948,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 136,
+    "working_days_open": 137,
     "e2e_issues": []
   },
   {
@@ -14863,7 +14970,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 136,
+    "working_days_open": 137,
     "e2e_issues": []
   },
   {
@@ -14883,7 +14990,7 @@
       "stat/needs-squash",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 136,
+    "working_days_open": 137,
     "e2e_issues": []
   },
   {
@@ -14905,7 +15012,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 136,
+    "working_days_open": 137,
     "e2e_issues": []
   },
   {
@@ -14927,7 +15034,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 137,
+    "working_days_open": 138,
     "e2e_issues": []
   },
   {
@@ -14949,7 +15056,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 137,
+    "working_days_open": 138,
     "e2e_issues": []
   },
   {
@@ -14968,7 +15075,7 @@
       "enhancement",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 137,
+    "working_days_open": 138,
     "e2e_issues": []
   },
   {
@@ -14991,7 +15098,7 @@
       "BUILD-SUCC",
       "approved"
     ],
-    "working_days_open": 137,
+    "working_days_open": 138,
     "e2e_issues": []
   },
   {
@@ -15013,7 +15120,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 138,
+    "working_days_open": 139,
     "e2e_issues": []
   },
   {
@@ -15034,7 +15141,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 138,
+    "working_days_open": 139,
     "e2e_issues": []
   },
   {
@@ -15053,7 +15160,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 138,
+    "working_days_open": 139,
     "e2e_issues": []
   },
   {
@@ -15074,7 +15181,7 @@
       "cann-cla/yes",
       "lgtm"
     ],
-    "working_days_open": 138,
+    "working_days_open": 139,
     "e2e_issues": []
   },
   {
@@ -15095,7 +15202,7 @@
       "enhancement",
       "approved"
     ],
-    "working_days_open": 138,
+    "working_days_open": 139,
     "e2e_issues": []
   },
   {
@@ -15117,7 +15224,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 139,
+    "working_days_open": 140,
     "e2e_issues": []
   },
   {
@@ -15138,7 +15245,7 @@
       "enhancement",
       "lgtm"
     ],
-    "working_days_open": 139,
+    "working_days_open": 140,
     "e2e_issues": []
   },
   {
@@ -15159,7 +15266,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 139,
+    "working_days_open": 140,
     "e2e_issues": []
   },
   {
@@ -15182,7 +15289,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 140,
+    "working_days_open": 141,
     "e2e_issues": []
   },
   {
@@ -15202,7 +15309,7 @@
       "stat/needs-squash",
       "approved"
     ],
-    "working_days_open": 140,
+    "working_days_open": 141,
     "e2e_issues": []
   },
   {
@@ -15221,7 +15328,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 140,
+    "working_days_open": 141,
     "e2e_issues": []
   },
   {
@@ -15243,7 +15350,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 141,
+    "working_days_open": 142,
     "e2e_issues": []
   },
   {
@@ -15264,7 +15371,7 @@
       "enhancement",
       "lgtm"
     ],
-    "working_days_open": 141,
+    "working_days_open": 142,
     "e2e_issues": []
   },
   {
@@ -15284,7 +15391,7 @@
       "enhancement",
       "cann-cla/no"
     ],
-    "working_days_open": 141,
+    "working_days_open": 142,
     "e2e_issues": []
   },
   {
@@ -15305,7 +15412,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 141,
+    "working_days_open": 142,
     "e2e_issues": []
   },
   {
@@ -15325,7 +15432,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 141,
+    "working_days_open": 142,
     "e2e_issues": []
   },
   {
@@ -15347,7 +15454,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 141,
+    "working_days_open": 142,
     "e2e_issues": []
   },
   {
@@ -15369,7 +15476,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 142,
+    "working_days_open": 143,
     "e2e_issues": []
   },
   {
@@ -15390,7 +15497,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 142,
+    "working_days_open": 143,
     "e2e_issues": []
   },
   {
@@ -15408,7 +15515,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 142,
+    "working_days_open": 143,
     "e2e_issues": []
   },
   {
@@ -15428,7 +15535,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 142,
+    "working_days_open": 143,
     "e2e_issues": []
   },
   {
@@ -15449,7 +15556,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 142,
+    "working_days_open": 143,
     "e2e_issues": []
   },
   {
@@ -15471,7 +15578,7 @@
       "enhancement",
       "api-check-pass"
     ],
-    "working_days_open": 143,
+    "working_days_open": 144,
     "e2e_issues": []
   },
   {
@@ -15492,7 +15599,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 143,
+    "working_days_open": 144,
     "e2e_issues": []
   },
   {
@@ -15514,7 +15621,7 @@
       "stat/needs-squash",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 143,
+    "working_days_open": 144,
     "e2e_issues": []
   },
   {
@@ -15534,7 +15641,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 143,
+    "working_days_open": 144,
     "e2e_issues": [
       "72"
     ]
@@ -15555,7 +15662,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 144,
+    "working_days_open": 145,
     "e2e_issues": []
   },
   {
@@ -15577,7 +15684,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 144,
+    "working_days_open": 145,
     "e2e_issues": []
   },
   {
@@ -15596,7 +15703,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 145,
+    "working_days_open": 146,
     "e2e_issues": []
   },
   {
@@ -15617,7 +15724,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 146,
+    "working_days_open": 147,
     "e2e_issues": []
   },
   {
@@ -15637,7 +15744,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 146,
+    "working_days_open": 147,
     "e2e_issues": []
   },
   {
@@ -15658,7 +15765,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 148,
+    "working_days_open": 149,
     "e2e_issues": []
   },
   {
@@ -15678,7 +15785,7 @@
       "api-check-pass",
       "stat/needs-squash"
     ],
-    "working_days_open": 148,
+    "working_days_open": 149,
     "e2e_issues": []
   },
   {
@@ -15699,7 +15806,7 @@
       "api-check-pass",
       "lgtm"
     ],
-    "working_days_open": 149,
+    "working_days_open": 150,
     "e2e_issues": []
   },
   {
@@ -15720,7 +15827,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 149,
+    "working_days_open": 150,
     "e2e_issues": []
   },
   {
@@ -15740,7 +15847,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 150,
+    "working_days_open": 151,
     "e2e_issues": []
   },
   {
@@ -15761,7 +15868,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 151,
+    "working_days_open": 152,
     "e2e_issues": []
   },
   {
@@ -15781,7 +15888,7 @@
       "enhancement",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 151,
+    "working_days_open": 152,
     "e2e_issues": []
   },
   {
@@ -15802,7 +15909,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 151,
+    "working_days_open": 152,
     "e2e_issues": []
   },
   {
@@ -15821,7 +15928,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 151,
+    "working_days_open": 152,
     "e2e_issues": []
   },
   {
@@ -15842,7 +15949,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 152,
+    "working_days_open": 153,
     "e2e_issues": []
   },
   {
@@ -15861,7 +15968,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 152,
+    "working_days_open": 153,
     "e2e_issues": []
   },
   {
@@ -15882,7 +15989,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 152,
+    "working_days_open": 153,
     "e2e_issues": []
   },
   {
@@ -15901,7 +16008,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 152,
+    "working_days_open": 153,
     "e2e_issues": []
   },
   {
@@ -15924,7 +16031,7 @@
       "enhancement",
       "api-check-pass"
     ],
-    "working_days_open": 153,
+    "working_days_open": 154,
     "e2e_issues": []
   },
   {
@@ -15945,7 +16052,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 153,
+    "working_days_open": 154,
     "e2e_issues": []
   },
   {
@@ -15964,7 +16071,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 153,
+    "working_days_open": 154,
     "e2e_issues": []
   },
   {
@@ -15983,7 +16090,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 154,
+    "working_days_open": 155,
     "e2e_issues": []
   },
   {
@@ -16004,7 +16111,7 @@
       "api-check-pass",
       "lgtm"
     ],
-    "working_days_open": 155,
+    "working_days_open": 156,
     "e2e_issues": []
   },
   {
@@ -16025,7 +16132,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 155,
+    "working_days_open": 156,
     "e2e_issues": []
   },
   {
@@ -16047,7 +16154,7 @@
       "ci-confirmed",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 155,
+    "working_days_open": 156,
     "e2e_issues": []
   },
   {
@@ -16068,7 +16175,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 155,
+    "working_days_open": 156,
     "e2e_issues": []
   },
   {
@@ -16088,7 +16195,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 156,
+    "working_days_open": 157,
     "e2e_issues": []
   },
   {
@@ -16110,7 +16217,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 158,
+    "working_days_open": 159,
     "e2e_issues": []
   },
   {
@@ -16132,7 +16239,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 158,
+    "working_days_open": 159,
     "e2e_issues": []
   },
   {
@@ -16153,7 +16260,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 158,
+    "working_days_open": 159,
     "e2e_issues": []
   },
   {
@@ -16174,7 +16281,7 @@
       "enhancement",
       "lgtm"
     ],
-    "working_days_open": 158,
+    "working_days_open": 159,
     "e2e_issues": []
   },
   {
@@ -16195,7 +16302,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 158,
+    "working_days_open": 159,
     "e2e_issues": []
   },
   {
@@ -16216,7 +16323,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 159,
+    "working_days_open": 160,
     "e2e_issues": []
   },
   {
@@ -16235,7 +16342,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 159,
+    "working_days_open": 160,
     "e2e_issues": []
   },
   {
@@ -16256,7 +16363,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 159,
+    "working_days_open": 160,
     "e2e_issues": []
   },
   {
@@ -16278,7 +16385,7 @@
       "api-check-pass",
       "lgtm"
     ],
-    "working_days_open": 160,
+    "working_days_open": 161,
     "e2e_issues": []
   },
   {
@@ -16297,7 +16404,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 160,
+    "working_days_open": 161,
     "e2e_issues": []
   },
   {
@@ -16318,7 +16425,7 @@
       "api-check-pass",
       "lgtm"
     ],
-    "working_days_open": 160,
+    "working_days_open": 161,
     "e2e_issues": []
   },
   {
@@ -16337,7 +16444,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 160,
+    "working_days_open": 161,
     "e2e_issues": []
   },
   {
@@ -16358,7 +16465,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 161,
+    "working_days_open": 162,
     "e2e_issues": []
   },
   {
@@ -16380,7 +16487,7 @@
       "stat/needs-squash",
       "approved"
     ],
-    "working_days_open": 162,
+    "working_days_open": 163,
     "e2e_issues": []
   },
   {
@@ -16402,7 +16509,7 @@
       "api-check-failed",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 162,
+    "working_days_open": 163,
     "e2e_issues": []
   },
   {
@@ -16422,7 +16529,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 162,
+    "working_days_open": 163,
     "e2e_issues": []
   },
   {
@@ -16443,7 +16550,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 162,
+    "working_days_open": 163,
     "e2e_issues": []
   },
   {
@@ -16464,7 +16571,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 162,
+    "working_days_open": 163,
     "e2e_issues": []
   },
   {
@@ -16485,7 +16592,7 @@
       "cann-cla/yes",
       "lgtm"
     ],
-    "working_days_open": 162,
+    "working_days_open": 163,
     "e2e_issues": []
   },
   {
@@ -16506,7 +16613,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 162,
+    "working_days_open": 163,
     "e2e_issues": []
   },
   {
@@ -16527,7 +16634,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 163,
+    "working_days_open": 164,
     "e2e_issues": []
   },
   {
@@ -16548,7 +16655,7 @@
       "api-check-pass",
       "lgtm"
     ],
-    "working_days_open": 163,
+    "working_days_open": 164,
     "e2e_issues": []
   },
   {
@@ -16569,7 +16676,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 163,
+    "working_days_open": 164,
     "e2e_issues": []
   },
   {
@@ -16590,7 +16697,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 163,
+    "working_days_open": 164,
     "e2e_issues": []
   },
   {
@@ -16612,7 +16719,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 164,
+    "working_days_open": 165,
     "e2e_issues": []
   },
   {
@@ -16633,7 +16740,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 164,
+    "working_days_open": 165,
     "e2e_issues": []
   },
   {
@@ -16654,7 +16761,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 164,
+    "working_days_open": 165,
     "e2e_issues": []
   },
   {
@@ -16675,7 +16782,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 164,
+    "working_days_open": 165,
     "e2e_issues": []
   },
   {
@@ -16697,7 +16804,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 164,
+    "working_days_open": 165,
     "e2e_issues": []
   },
   {
@@ -16718,7 +16825,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 165,
+    "working_days_open": 166,
     "e2e_issues": []
   },
   {
@@ -16739,7 +16846,7 @@
       "api-check-pass",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 166,
+    "working_days_open": 167,
     "e2e_issues": []
   },
   {
@@ -16760,7 +16867,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 166,
+    "working_days_open": 167,
     "e2e_issues": []
   },
   {
@@ -16779,7 +16886,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 166,
+    "working_days_open": 167,
     "e2e_issues": []
   },
   {
@@ -16797,7 +16904,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 166,
+    "working_days_open": 167,
     "e2e_issues": []
   },
   {
@@ -16819,7 +16926,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 168,
+    "working_days_open": 169,
     "e2e_issues": []
   },
   {
@@ -16840,7 +16947,7 @@
       "ci-pipeline-failed",
       "stat/needs-squash"
     ],
-    "working_days_open": 168,
+    "working_days_open": 169,
     "e2e_issues": []
   },
   {
@@ -16861,7 +16968,7 @@
       "enhancement",
       "api-check-pass"
     ],
-    "working_days_open": 168,
+    "working_days_open": 169,
     "e2e_issues": []
   },
   {
@@ -16883,7 +16990,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 168,
+    "working_days_open": 169,
     "e2e_issues": []
   },
   {
@@ -16902,7 +17009,7 @@
       "enhancement",
       "stat/needs-squash"
     ],
-    "working_days_open": 168,
+    "working_days_open": 169,
     "e2e_issues": []
   },
   {
@@ -16924,7 +17031,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 169,
+    "working_days_open": 170,
     "e2e_issues": []
   },
   {
@@ -16945,7 +17052,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 169,
+    "working_days_open": 170,
     "e2e_issues": []
   },
   {
@@ -16966,7 +17073,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 169,
+    "working_days_open": 170,
     "e2e_issues": []
   },
   {
@@ -16987,7 +17094,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 169,
+    "working_days_open": 170,
     "e2e_issues": []
   },
   {
@@ -17007,7 +17114,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 169,
+    "working_days_open": 170,
     "e2e_issues": []
   },
   {
@@ -17029,7 +17136,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 169,
+    "working_days_open": 170,
     "e2e_issues": []
   },
   {
@@ -17050,7 +17157,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 169,
+    "working_days_open": 170,
     "e2e_issues": []
   },
   {
@@ -17071,7 +17178,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 169,
+    "working_days_open": 170,
     "e2e_issues": []
   },
   {
@@ -17092,7 +17199,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 169,
+    "working_days_open": 170,
     "e2e_issues": []
   },
   {
@@ -17112,7 +17219,7 @@
       "stat/needs-squash",
       "api-check-pass"
     ],
-    "working_days_open": 170,
+    "working_days_open": 171,
     "e2e_issues": []
   },
   {
@@ -17134,7 +17241,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 170,
+    "working_days_open": 171,
     "e2e_issues": []
   },
   {
@@ -17152,7 +17259,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 170,
+    "working_days_open": 171,
     "e2e_issues": []
   },
   {
@@ -17173,7 +17280,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 170,
+    "working_days_open": 171,
     "e2e_issues": []
   },
   {
@@ -17194,7 +17301,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 170,
+    "working_days_open": 171,
     "e2e_issues": []
   },
   {
@@ -17216,7 +17323,7 @@
       "stat/needs-squash",
       "lgtm"
     ],
-    "working_days_open": 171,
+    "working_days_open": 172,
     "e2e_issues": []
   },
   {
@@ -17237,7 +17344,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 171,
+    "working_days_open": 172,
     "e2e_issues": []
   },
   {
@@ -17256,7 +17363,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 171,
+    "working_days_open": 172,
     "e2e_issues": []
   },
   {
@@ -17277,7 +17384,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 172,
+    "working_days_open": 173,
     "e2e_issues": []
   },
   {
@@ -17299,7 +17406,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 172,
+    "working_days_open": 173,
     "e2e_issues": []
   },
   {
@@ -17321,7 +17428,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 173,
+    "working_days_open": 174,
     "e2e_issues": []
   },
   {
@@ -17342,7 +17449,7 @@
       "enhancement",
       "lgtm"
     ],
-    "working_days_open": 173,
+    "working_days_open": 174,
     "e2e_issues": []
   },
   {
@@ -17362,7 +17469,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 173,
+    "working_days_open": 174,
     "e2e_issues": []
   },
   {
@@ -17381,7 +17488,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 173,
+    "working_days_open": 174,
     "e2e_issues": []
   },
   {
@@ -17400,7 +17507,7 @@
       "ci-pipeline-failed",
       "cann-cla/yes"
     ],
-    "working_days_open": 173,
+    "working_days_open": 174,
     "e2e_issues": []
   },
   {
@@ -17421,7 +17528,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 173,
+    "working_days_open": 174,
     "e2e_issues": []
   },
   {
@@ -17442,7 +17549,7 @@
       "enhancement",
       "approved"
     ],
-    "working_days_open": 173,
+    "working_days_open": 174,
     "e2e_issues": []
   },
   {
@@ -17459,7 +17566,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 173,
+    "working_days_open": 174,
     "e2e_issues": []
   },
   {
@@ -17479,7 +17586,7 @@
       "approved",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 173,
+    "working_days_open": 174,
     "e2e_issues": []
   },
   {
@@ -17496,7 +17603,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 173,
+    "working_days_open": 174,
     "e2e_issues": []
   },
   {
@@ -17519,7 +17626,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 174,
+    "working_days_open": 175,
     "e2e_issues": []
   },
   {
@@ -17540,7 +17647,7 @@
       "ci-pipeline-passed",
       "stat/needs-squash"
     ],
-    "working_days_open": 174,
+    "working_days_open": 175,
     "e2e_issues": []
   },
   {
@@ -17561,7 +17668,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 174,
+    "working_days_open": 175,
     "e2e_issues": []
   },
   {
@@ -17582,7 +17689,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 174,
+    "working_days_open": 175,
     "e2e_issues": []
   },
   {
@@ -17604,7 +17711,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 175,
+    "working_days_open": 176,
     "e2e_issues": []
   },
   {
@@ -17625,7 +17732,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 175,
+    "working_days_open": 176,
     "e2e_issues": []
   },
   {
@@ -17646,7 +17753,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 175,
+    "working_days_open": 176,
     "e2e_issues": []
   },
   {
@@ -17665,7 +17772,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 175,
+    "working_days_open": 176,
     "e2e_issues": []
   },
   {
@@ -17686,7 +17793,7 @@
       "lgtm",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 176,
+    "working_days_open": 177,
     "e2e_issues": []
   },
   {
@@ -17705,7 +17812,7 @@
       "enhancement",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 176,
+    "working_days_open": 177,
     "e2e_issues": []
   },
   {
@@ -17727,7 +17834,7 @@
       "cann-cla/yes",
       "api-check-pass"
     ],
-    "working_days_open": 177,
+    "working_days_open": 178,
     "e2e_issues": []
   },
   {
@@ -17746,7 +17853,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 177,
+    "working_days_open": 178,
     "e2e_issues": []
   },
   {
@@ -17768,7 +17875,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 177,
+    "working_days_open": 178,
     "e2e_issues": []
   },
   {
@@ -17789,7 +17896,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 177,
+    "working_days_open": 178,
     "e2e_issues": []
   },
   {
@@ -17807,7 +17914,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 178,
+    "working_days_open": 179,
     "e2e_issues": []
   },
   {
@@ -17828,7 +17935,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 178,
+    "working_days_open": 179,
     "e2e_issues": []
   },
   {
@@ -17849,7 +17956,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 179,
+    "working_days_open": 180,
     "e2e_issues": []
   },
   {
@@ -17870,7 +17977,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 179,
+    "working_days_open": 180,
     "e2e_issues": []
   },
   {
@@ -17891,7 +17998,7 @@
       "cann-cla/yes",
       "lgtm"
     ],
-    "working_days_open": 179,
+    "working_days_open": 180,
     "e2e_issues": []
   },
   {
@@ -17910,7 +18017,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 179,
+    "working_days_open": 180,
     "e2e_issues": []
   },
   {
@@ -17928,7 +18035,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 180,
+    "working_days_open": 181,
     "e2e_issues": []
   },
   {
@@ -17950,7 +18057,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 180,
+    "working_days_open": 181,
     "e2e_issues": []
   },
   {
@@ -17970,7 +18077,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 180,
+    "working_days_open": 181,
     "e2e_issues": []
   },
   {
@@ -17992,7 +18099,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 181,
+    "working_days_open": 182,
     "e2e_issues": []
   },
   {
@@ -18013,7 +18120,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 181,
+    "working_days_open": 182,
     "e2e_issues": []
   },
   {
@@ -18033,7 +18140,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 181,
+    "working_days_open": 182,
     "e2e_issues": []
   },
   {
@@ -18054,7 +18161,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 182,
+    "working_days_open": 183,
     "e2e_issues": []
   },
   {
@@ -18075,7 +18182,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 182,
+    "working_days_open": 183,
     "e2e_issues": []
   },
   {
@@ -18094,7 +18201,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 183,
+    "working_days_open": 184,
     "e2e_issues": []
   },
   {
@@ -18113,7 +18220,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 183,
+    "working_days_open": 184,
     "e2e_issues": []
   },
   {
@@ -18134,7 +18241,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 184,
+    "working_days_open": 185,
     "e2e_issues": []
   },
   {
@@ -18157,7 +18264,7 @@
       "SC-SUCC",
       "BUILD-SUCC"
     ],
-    "working_days_open": 184,
+    "working_days_open": 185,
     "e2e_issues": []
   },
   {
@@ -18179,7 +18286,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 185,
+    "working_days_open": 186,
     "e2e_issues": []
   },
   {
@@ -18197,7 +18304,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 185,
+    "working_days_open": 186,
     "e2e_issues": []
   },
   {
@@ -18220,7 +18327,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 185,
+    "working_days_open": 186,
     "e2e_issues": []
   },
   {
@@ -18240,7 +18347,7 @@
       "ci-pipeline-passed",
       "api-check-failed"
     ],
-    "working_days_open": 185,
+    "working_days_open": 186,
     "e2e_issues": []
   },
   {
@@ -18259,7 +18366,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 185,
+    "working_days_open": 186,
     "e2e_issues": []
   },
   {
@@ -18278,7 +18385,7 @@
       "cann-cla/yes",
       "api-check-pass"
     ],
-    "working_days_open": 185,
+    "working_days_open": 186,
     "e2e_issues": []
   },
   {
@@ -18298,7 +18405,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 186,
+    "working_days_open": 187,
     "e2e_issues": []
   },
   {
@@ -18316,7 +18423,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 186,
+    "working_days_open": 187,
     "e2e_issues": []
   },
   {
@@ -18336,7 +18443,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 187,
+    "working_days_open": 188,
     "e2e_issues": []
   },
   {
@@ -18358,7 +18465,7 @@
       "api-check-failed",
       "approved"
     ],
-    "working_days_open": 187,
+    "working_days_open": 188,
     "e2e_issues": []
   },
   {
@@ -18381,7 +18488,7 @@
       "cann-cla/yes",
       "approved"
     ],
-    "working_days_open": 187,
+    "working_days_open": 188,
     "e2e_issues": [
       "46"
     ]
@@ -18405,7 +18512,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 187,
+    "working_days_open": 188,
     "e2e_issues": []
   },
   {
@@ -18427,7 +18534,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 188,
+    "working_days_open": 189,
     "e2e_issues": []
   },
   {
@@ -18446,7 +18553,7 @@
       "enhancement",
       "stat/needs-squash"
     ],
-    "working_days_open": 188,
+    "working_days_open": 189,
     "e2e_issues": []
   },
   {
@@ -18466,7 +18573,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 188,
+    "working_days_open": 189,
     "e2e_issues": []
   },
   {
@@ -18485,7 +18592,7 @@
       "stat/needs-squash",
       "enhancement"
     ],
-    "working_days_open": 188,
+    "working_days_open": 189,
     "e2e_issues": []
   },
   {
@@ -18504,7 +18611,7 @@
       "stat/needs-squash",
       "enhancement"
     ],
-    "working_days_open": 188,
+    "working_days_open": 189,
     "e2e_issues": []
   },
   {
@@ -18523,7 +18630,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 188,
+    "working_days_open": 189,
     "e2e_issues": []
   },
   {
@@ -18544,7 +18651,7 @@
       "enhancement",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 189,
+    "working_days_open": 190,
     "e2e_issues": []
   },
   {
@@ -18564,7 +18671,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 189,
+    "working_days_open": 190,
     "e2e_issues": []
   },
   {
@@ -18582,7 +18689,7 @@
       "cann-cla/yes",
       "enhancement"
     ],
-    "working_days_open": 189,
+    "working_days_open": 190,
     "e2e_issues": []
   },
   {
@@ -18603,7 +18710,7 @@
       "enhancement",
       "cann-cla/yes"
     ],
-    "working_days_open": 190,
+    "working_days_open": 191,
     "e2e_issues": []
   },
   {
@@ -18622,7 +18729,7 @@
       "enhancement",
       "stat/needs-squash"
     ],
-    "working_days_open": 190,
+    "working_days_open": 191,
     "e2e_issues": []
   },
   {
@@ -18643,7 +18750,7 @@
       "api-check-failed",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 190,
+    "working_days_open": 191,
     "e2e_issues": []
   },
   {
@@ -18665,7 +18772,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 190,
+    "working_days_open": 191,
     "e2e_issues": [
       "45"
     ]
@@ -18686,7 +18793,7 @@
       "api-check-failed",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 190,
+    "working_days_open": 191,
     "e2e_issues": []
   },
   {
@@ -18707,7 +18814,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 191,
+    "working_days_open": 192,
     "e2e_issues": []
   },
   {
@@ -18731,7 +18838,7 @@
       "AscendC-SUCC",
       "cann-cla/yes"
     ],
-    "working_days_open": 191,
+    "working_days_open": 192,
     "e2e_issues": []
   },
   {
@@ -18752,7 +18859,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 191,
+    "working_days_open": 192,
     "e2e_issues": []
   },
   {
@@ -18773,7 +18880,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 192,
+    "working_days_open": 193,
     "e2e_issues": []
   },
   {
@@ -18794,7 +18901,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 193,
+    "working_days_open": 194,
     "e2e_issues": []
   },
   {
@@ -18815,7 +18922,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 193,
+    "working_days_open": 194,
     "e2e_issues": [
       "54"
     ]
@@ -18834,7 +18941,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 193,
+    "working_days_open": 194,
     "e2e_issues": []
   },
   {
@@ -18856,7 +18963,7 @@
       "lgtm",
       "api-check-pass"
     ],
-    "working_days_open": 193,
+    "working_days_open": 194,
     "e2e_issues": []
   },
   {
@@ -18877,7 +18984,7 @@
       "cann-cla/yes",
       "lgtm"
     ],
-    "working_days_open": 193,
+    "working_days_open": 194,
     "e2e_issues": [
       "53"
     ]
@@ -18900,7 +19007,7 @@
       "approved",
       "cann-cla/yes"
     ],
-    "working_days_open": 193,
+    "working_days_open": 194,
     "e2e_issues": []
   },
   {
@@ -18921,7 +19028,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 193,
+    "working_days_open": 194,
     "e2e_issues": [
       "52"
     ]
@@ -18945,7 +19052,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 193,
+    "working_days_open": 194,
     "e2e_issues": []
   },
   {
@@ -18966,7 +19073,7 @@
       "stat/needs-squash",
       "lgtm"
     ],
-    "working_days_open": 195,
+    "working_days_open": 196,
     "e2e_issues": []
   },
   {
@@ -18987,7 +19094,7 @@
       "approved",
       "cann-cla/yes"
     ],
-    "working_days_open": 195,
+    "working_days_open": 196,
     "e2e_issues": []
   },
   {
@@ -19008,7 +19115,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 196,
+    "working_days_open": 197,
     "e2e_issues": []
   },
   {
@@ -19027,7 +19134,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 196,
+    "working_days_open": 197,
     "e2e_issues": []
   },
   {
@@ -19048,7 +19155,7 @@
       "api-check-failed",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 196,
+    "working_days_open": 197,
     "e2e_issues": []
   },
   {
@@ -19069,7 +19176,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 196,
+    "working_days_open": 197,
     "e2e_issues": []
   },
   {
@@ -19090,7 +19197,7 @@
       "ci-pipeline-passed",
       "api-check-failed"
     ],
-    "working_days_open": 196,
+    "working_days_open": 197,
     "e2e_issues": []
   },
   {
@@ -19111,7 +19218,7 @@
       "cann-cla/yes",
       "lgtm"
     ],
-    "working_days_open": 196,
+    "working_days_open": 197,
     "e2e_issues": []
   },
   {
@@ -19132,7 +19239,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 197,
+    "working_days_open": 198,
     "e2e_issues": []
   },
   {
@@ -19151,7 +19258,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 197,
+    "working_days_open": 198,
     "e2e_issues": []
   },
   {
@@ -19172,7 +19279,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 197,
+    "working_days_open": 198,
     "e2e_issues": []
   },
   {
@@ -19192,7 +19299,7 @@
       "cann-cla/yes",
       "api-check-failed"
     ],
-    "working_days_open": 197,
+    "working_days_open": 198,
     "e2e_issues": []
   },
   {
@@ -19213,7 +19320,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 198,
+    "working_days_open": 199,
     "e2e_issues": []
   },
   {
@@ -19230,7 +19337,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 198,
+    "working_days_open": 199,
     "e2e_issues": []
   },
   {
@@ -19250,7 +19357,7 @@
       "api-check-failed",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 199,
+    "working_days_open": 200,
     "e2e_issues": []
   },
   {
@@ -19271,7 +19378,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 199,
+    "working_days_open": 200,
     "e2e_issues": []
   },
   {
@@ -19292,7 +19399,7 @@
       "approved",
       "cann-cla/yes"
     ],
-    "working_days_open": 199,
+    "working_days_open": 200,
     "e2e_issues": []
   },
   {
@@ -19312,7 +19419,7 @@
       "api-check-pass",
       "lgtm"
     ],
-    "working_days_open": 200,
+    "working_days_open": 201,
     "e2e_issues": []
   },
   {
@@ -19332,7 +19439,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 201,
+    "working_days_open": 202,
     "e2e_issues": []
   },
   {
@@ -19353,7 +19460,7 @@
       "stat/needs-squash",
       "lgtm"
     ],
-    "working_days_open": 201,
+    "working_days_open": 202,
     "e2e_issues": []
   },
   {
@@ -19374,7 +19481,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 201,
+    "working_days_open": 202,
     "e2e_issues": []
   },
   {
@@ -19392,7 +19499,7 @@
       "cann-cla/yes",
       "ci-pipeline-running"
     ],
-    "working_days_open": 201,
+    "working_days_open": 202,
     "e2e_issues": []
   },
   {
@@ -19413,7 +19520,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 201,
+    "working_days_open": 202,
     "e2e_issues": [
       "41"
     ]
@@ -19436,7 +19543,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 202,
+    "working_days_open": 203,
     "e2e_issues": []
   },
   {
@@ -19457,7 +19564,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 202,
+    "working_days_open": 203,
     "e2e_issues": []
   },
   {
@@ -19479,7 +19586,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 202,
+    "working_days_open": 203,
     "e2e_issues": [
       "40"
     ]
@@ -19502,7 +19609,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 202,
+    "working_days_open": 203,
     "e2e_issues": []
   },
   {
@@ -19522,7 +19629,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 202,
+    "working_days_open": 203,
     "e2e_issues": []
   },
   {
@@ -19543,7 +19650,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 202,
+    "working_days_open": 203,
     "e2e_issues": []
   },
   {
@@ -19563,7 +19670,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 203,
+    "working_days_open": 204,
     "e2e_issues": []
   },
   {
@@ -19584,7 +19691,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 203,
+    "working_days_open": 204,
     "e2e_issues": []
   },
   {
@@ -19604,7 +19711,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 203,
+    "working_days_open": 204,
     "e2e_issues": []
   },
   {
@@ -19624,7 +19731,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 205,
+    "working_days_open": 206,
     "e2e_issues": []
   },
   {
@@ -19644,7 +19751,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 206,
+    "working_days_open": 207,
     "e2e_issues": []
   },
   {
@@ -19665,7 +19772,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 206,
+    "working_days_open": 207,
     "e2e_issues": [
       "14",
       "38",
@@ -19687,7 +19794,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 206,
+    "working_days_open": 207,
     "e2e_issues": []
   },
   {
@@ -19707,7 +19814,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 206,
+    "working_days_open": 207,
     "e2e_issues": []
   },
   {
@@ -19728,7 +19835,7 @@
       "api-check-pass",
       "lgtm"
     ],
-    "working_days_open": 206,
+    "working_days_open": 207,
     "e2e_issues": []
   },
   {
@@ -19747,7 +19854,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 206,
+    "working_days_open": 207,
     "e2e_issues": []
   },
   {
@@ -19768,7 +19875,7 @@
       "api-check-pass",
       "approved"
     ],
-    "working_days_open": 207,
+    "working_days_open": 208,
     "e2e_issues": [
       "33"
     ]
@@ -19791,7 +19898,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 207,
+    "working_days_open": 208,
     "e2e_issues": [
       "32"
     ]
@@ -19814,7 +19921,7 @@
       "api-check-pass",
       "approved"
     ],
-    "working_days_open": 207,
+    "working_days_open": 208,
     "e2e_issues": [
       "34"
     ]
@@ -19833,7 +19940,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 207,
+    "working_days_open": 208,
     "e2e_issues": []
   },
   {
@@ -19852,7 +19959,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 207,
+    "working_days_open": 208,
     "e2e_issues": [
       "14"
     ]
@@ -19873,7 +19980,7 @@
       "api-check-pass",
       "cann-cla/yes"
     ],
-    "working_days_open": 207,
+    "working_days_open": 208,
     "e2e_issues": []
   },
   {
@@ -19893,7 +20000,7 @@
       "approved",
       "cann-cla/yes"
     ],
-    "working_days_open": 207,
+    "working_days_open": 208,
     "e2e_issues": []
   },
   {
@@ -19913,7 +20020,7 @@
       "ci-pipeline-passed",
       "api-check-failed"
     ],
-    "working_days_open": 207,
+    "working_days_open": 208,
     "e2e_issues": []
   },
   {
@@ -19930,7 +20037,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 208,
+    "working_days_open": 209,
     "e2e_issues": []
   },
   {
@@ -19947,7 +20054,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 208,
+    "working_days_open": 209,
     "e2e_issues": []
   },
   {
@@ -19964,7 +20071,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 208,
+    "working_days_open": 209,
     "e2e_issues": []
   },
   {
@@ -19983,7 +20090,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 208,
+    "working_days_open": 209,
     "e2e_issues": []
   },
   {
@@ -20000,7 +20107,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 208,
+    "working_days_open": 209,
     "e2e_issues": []
   },
   {
@@ -20021,7 +20128,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 208,
+    "working_days_open": 209,
     "e2e_issues": [
       "31"
     ]
@@ -20040,7 +20147,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 208,
+    "working_days_open": 209,
     "e2e_issues": [
       "31"
     ]
@@ -20062,7 +20169,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 208,
+    "working_days_open": 209,
     "e2e_issues": []
   },
   {
@@ -20083,7 +20190,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 209,
+    "working_days_open": 210,
     "e2e_issues": []
   },
   {
@@ -20103,7 +20210,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 209,
+    "working_days_open": 210,
     "e2e_issues": []
   },
   {
@@ -20124,7 +20231,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 209,
+    "working_days_open": 210,
     "e2e_issues": [
       "29"
     ]
@@ -20147,7 +20254,7 @@
       "approved",
       "cann-cla/yes"
     ],
-    "working_days_open": 209,
+    "working_days_open": 210,
     "e2e_issues": []
   },
   {
@@ -20168,7 +20275,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 210,
+    "working_days_open": 211,
     "e2e_issues": []
   },
   {
@@ -20187,7 +20294,7 @@
       "api-check-pass",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 210,
+    "working_days_open": 211,
     "e2e_issues": []
   },
   {
@@ -20209,7 +20316,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 210,
+    "working_days_open": 211,
     "e2e_issues": []
   },
   {
@@ -20230,7 +20337,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 210,
+    "working_days_open": 211,
     "e2e_issues": []
   },
   {
@@ -20250,7 +20357,7 @@
       "ci-pipeline-failed",
       "api-check-failed"
     ],
-    "working_days_open": 210,
+    "working_days_open": 211,
     "e2e_issues": []
   },
   {
@@ -20270,7 +20377,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 211,
+    "working_days_open": 212,
     "e2e_issues": []
   },
   {
@@ -20290,7 +20397,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 211,
+    "working_days_open": 212,
     "e2e_issues": []
   },
   {
@@ -20307,7 +20414,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 211,
+    "working_days_open": 212,
     "e2e_issues": []
   },
   {
@@ -20328,7 +20435,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 211,
+    "working_days_open": 212,
     "e2e_issues": [
       "4"
     ]
@@ -20351,7 +20458,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 212,
+    "working_days_open": 213,
     "e2e_issues": []
   },
   {
@@ -20372,7 +20479,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 212,
+    "working_days_open": 213,
     "e2e_issues": []
   },
   {
@@ -20393,7 +20500,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 212,
+    "working_days_open": 213,
     "e2e_issues": [
       "13"
     ]
@@ -20415,7 +20522,7 @@
       "api-check-pass",
       "lgtm"
     ],
-    "working_days_open": 213,
+    "working_days_open": 214,
     "e2e_issues": []
   },
   {
@@ -20434,7 +20541,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 213,
+    "working_days_open": 214,
     "e2e_issues": []
   },
   {
@@ -20455,7 +20562,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 213,
+    "working_days_open": 214,
     "e2e_issues": []
   },
   {
@@ -20476,7 +20583,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 213,
+    "working_days_open": 214,
     "e2e_issues": []
   },
   {
@@ -20497,7 +20604,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 213,
+    "working_days_open": 214,
     "e2e_issues": []
   },
   {
@@ -20516,7 +20623,7 @@
       "api-check-failed",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 213,
+    "working_days_open": 214,
     "e2e_issues": []
   },
   {
@@ -20534,7 +20641,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 213,
+    "working_days_open": 214,
     "e2e_issues": []
   },
   {
@@ -20553,7 +20660,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 213,
+    "working_days_open": 214,
     "e2e_issues": []
   },
   {
@@ -20574,7 +20681,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 214,
+    "working_days_open": 215,
     "e2e_issues": []
   },
   {
@@ -20593,7 +20700,7 @@
       "api-check-failed",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 214,
+    "working_days_open": 215,
     "e2e_issues": []
   },
   {
@@ -20614,7 +20721,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 214,
+    "working_days_open": 215,
     "e2e_issues": []
   },
   {
@@ -20635,7 +20742,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 214,
+    "working_days_open": 215,
     "e2e_issues": []
   },
   {
@@ -20656,7 +20763,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 214,
+    "working_days_open": 215,
     "e2e_issues": []
   },
   {
@@ -20675,7 +20782,7 @@
       "api-check-pass",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 214,
+    "working_days_open": 215,
     "e2e_issues": []
   },
   {
@@ -20696,7 +20803,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 215,
+    "working_days_open": 216,
     "e2e_issues": []
   },
   {
@@ -20717,7 +20824,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 216,
+    "working_days_open": 217,
     "e2e_issues": []
   },
   {
@@ -20738,7 +20845,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 216,
+    "working_days_open": 217,
     "e2e_issues": []
   },
   {
@@ -20757,7 +20864,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 216,
+    "working_days_open": 217,
     "e2e_issues": []
   },
   {
@@ -20778,7 +20885,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 217,
+    "working_days_open": 218,
     "e2e_issues": []
   },
   {
@@ -20799,7 +20906,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 217,
+    "working_days_open": 218,
     "e2e_issues": []
   },
   {
@@ -20820,7 +20927,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 217,
+    "working_days_open": 218,
     "e2e_issues": []
   },
   {
@@ -20841,7 +20948,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 219,
+    "working_days_open": 220,
     "e2e_issues": []
   },
   {
@@ -20863,7 +20970,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 220,
+    "working_days_open": 221,
     "e2e_issues": []
   },
   {
@@ -20884,7 +20991,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 220,
+    "working_days_open": 221,
     "e2e_issues": []
   },
   {
@@ -20905,7 +21012,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 220,
+    "working_days_open": 221,
     "e2e_issues": []
   },
   {
@@ -20927,7 +21034,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 221,
+    "working_days_open": 222,
     "e2e_issues": []
   },
   {
@@ -20948,7 +21055,7 @@
       "cann-cla/yes",
       "lgtm"
     ],
-    "working_days_open": 224,
+    "working_days_open": 225,
     "e2e_issues": []
   },
   {
@@ -20969,7 +21076,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 224,
+    "working_days_open": 225,
     "e2e_issues": []
   },
   {
@@ -20990,7 +21097,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21011,7 +21118,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21032,7 +21139,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21053,7 +21160,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21074,7 +21181,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21095,7 +21202,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21116,7 +21223,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21134,7 +21241,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21152,7 +21259,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21173,7 +21280,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21194,7 +21301,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21215,7 +21322,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21236,7 +21343,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21257,7 +21364,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21278,7 +21385,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21299,7 +21406,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21318,7 +21425,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21337,7 +21444,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21356,7 +21463,7 @@
       "cann-cla/yes",
       "api-check-pass"
     ],
-    "working_days_open": 225,
+    "working_days_open": 226,
     "e2e_issues": []
   },
   {
@@ -21374,7 +21481,7 @@
       "ci-pipeline-failed",
       "cann-cla/yes"
     ],
-    "working_days_open": 228,
+    "working_days_open": 229,
     "e2e_issues": []
   },
   {
@@ -21395,7 +21502,7 @@
       "approved",
       "api-check-pass"
     ],
-    "working_days_open": 229,
+    "working_days_open": 230,
     "e2e_issues": []
   },
   {
@@ -21416,7 +21523,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 229,
+    "working_days_open": 230,
     "e2e_issues": []
   },
   {
@@ -21437,7 +21544,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 229,
+    "working_days_open": 230,
     "e2e_issues": []
   },
   {
@@ -21456,7 +21563,7 @@
       "cann-cla/yes",
       "api-check-pass"
     ],
-    "working_days_open": 229,
+    "working_days_open": 230,
     "e2e_issues": []
   },
   {
@@ -21475,7 +21582,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 229,
+    "working_days_open": 230,
     "e2e_issues": []
   },
   {
@@ -21496,7 +21603,7 @@
       "lgtm",
       "api-check-pass"
     ],
-    "working_days_open": 230,
+    "working_days_open": 231,
     "e2e_issues": []
   },
   {
@@ -21517,7 +21624,7 @@
       "ci-pipeline-passed",
       "api-check-pass"
     ],
-    "working_days_open": 231,
+    "working_days_open": 232,
     "e2e_issues": []
   },
   {
@@ -21538,7 +21645,7 @@
       "api-check-pass",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 231,
+    "working_days_open": 232,
     "e2e_issues": []
   },
   {
@@ -21559,7 +21666,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 238,
+    "working_days_open": 239,
     "e2e_issues": []
   },
   {
@@ -21580,7 +21687,7 @@
       "cann-cla/yes",
       "approved"
     ],
-    "working_days_open": 238,
+    "working_days_open": 239,
     "e2e_issues": []
   },
   {
@@ -21598,7 +21705,7 @@
       "cann-cla/yes",
       "api-check-failed"
     ],
-    "working_days_open": 238,
+    "working_days_open": 239,
     "e2e_issues": []
   },
   {
@@ -21619,7 +21726,7 @@
       "lgtm",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 239,
+    "working_days_open": 240,
     "e2e_issues": []
   }
 ]
