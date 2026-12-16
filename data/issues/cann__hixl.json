@@ -1,5 +1,332 @@
 [
   {
+    "iid": "1219",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "gxhgxh2475698",
+    "author_id": "671a465c4af15e11abd4ff3b",
+    "title": "[Bug-Report|缺陷反馈]: TransferWithCacheKeyConfig.cache_key setter 允许传入 None 且未同步更新 dst_cluster_id",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "gxhgxh2475698"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1219",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1218",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "gxhgxh2475698",
+    "author_id": "671a465c4af15e11abd4ff3b",
+    "title": "[Bug-Report|缺陷反馈]: TransferPool::Acquire 在 ClaimSlot 退出数据操作窗口后才读取 slots_[idx] 填充句柄，存在与 Finalize/排他段的并发竞争",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "gxhgxh2475698"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1218",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1217",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "gxhgxh2475698",
+    "author_id": "671a465c4af15e11abd4ff3b",
+    "title": "[Bug-Report|缺陷反馈]: ClientManager::Finalize 未加锁调用 clients_.clear() 存在数据竞争，且 GetOrCreateClient 插入前未重检 finalized_",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "gxhgxh2475698"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1217",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1216",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "gxhgxh2475698",
+    "author_id": "671a465c4af15e11abd4ff3b",
+    "title": "[Bug-Report|缺陷反馈]: ProcessServerEviction 将毫秒单位的 req_msg.timeout 直接作为微秒传给 ControlMsgHandler::SendMsg",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "gxhgxh2475698"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1216",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1215",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "gxhgxh2475698",
+    "author_id": "671a465c4af15e11abd4ff3b",
+    "title": "[Bug-Report|缺陷反馈]: TransferSlotPool::Abort 未校验 slot.in_use，重复 Abort 或 Release 后 Abort 会导致 free_list_ 出现重复槽位索引",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "gxhgxh2475698"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1215",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1214",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "z__y",
+    "author_id": "66a9f7ff5134be50df0a26c6",
+    "title": "[Bug-Report|缺陷反馈]: 日志检查器会把块注释后的可变参数宏定义当成调用，误报参数不足",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "z__y"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1214",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1213",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "z__y",
+    "author_id": "66a9f7ff5134be50df0a26c6",
+    "title": "[Bug-Report|缺陷反馈]: 重复运行 KV 基准会删除输出目录中另存的 rank 备份",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "z__y"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1213",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1212",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "z__y",
+    "author_id": "66a9f7ff5134be50df0a26c6",
+    "title": "[Bug-Report|缺陷反馈]: 通信报告把 HCCS 的 D2rD 和 RoCE 的 H2rD 拼成了不存在的 A3 传输路径",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "z__y"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1212",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1211",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "z__y",
+    "author_id": "66a9f7ff5134be50df0a26c6",
+    "title": "[Bug-Report|缺陷反馈]: 双机通信基准打印的对端命令会丢失 JSON 引号并拆开含空格的路径",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "z__y"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1211",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1210",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "z__y",
+    "author_id": "66a9f7ff5134be50df0a26c6",
+    "title": "[Bug-Report|缺陷反馈]: 双机通信基准指定 D2rH 时会在 A3 上优先安排不支持的 HCCS",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "z__y"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1210",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1209",
+    "state": "opened",
+    "created_at": "2026-12-16",
+    "closed_at": "",
+    "author": "skt555",
+    "author_id": "68b06b61cae5e3086735e0ec",
+    "title": "[Bug-Report|缺陷反馈]:在mooncake 存储进程与推理进程分离的场景，存储进程将IO任务提交到硬件队列后，存储进程异常退出后，可能导致NPU踩踏HBM内存。",
+    "labels": [
+      "bug-report",
+      "bug-report"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1209",
+    "working_days_open": 1
+  },
+  {
+    "iid": "1208",
+    "state": "opened",
+    "created_at": "2026-12-16",
+    "closed_at": "",
+    "author": "lvyixinniang",
+    "author_id": "6ae2ac202e83bf66ca16f262",
+    "title": "[Bug-Report|缺陷反馈]: AscendStoreConnector + mooncake 池化下 HIXL RoCE 建链超时（103901）导致 KV 传输失败，vllm-ascend 推理输出乱码",
+    "labels": [
+      "bug-report",
+      "bug-report"
+    ],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "lugang11"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1208",
+    "working_days_open": 1
+  },
+  {
+    "iid": "1207",
+    "state": "opened",
+    "created_at": "2026-12-16",
+    "closed_at": "",
+    "author": "huchunmei_123",
+    "author_id": "6904652bb577002f9957f391",
+    "title": "[Bug-Report|缺陷反馈]: 20261106_C++ 样例 std::stoi 未捕获异常，非数字参数直接 abort",
+    "labels": [
+      "documentation",
+      "documentation"
+    ],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "lugang11"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1207",
+    "working_days_open": 1
+  },
+  {
+    "iid": "1206",
+    "state": "opened",
+    "created_at": "2026-12-16",
+    "closed_at": "",
+    "author": "huchunmei_123",
+    "author_id": "6904652bb577002f9957f391",
+    "title": "[Bug-Report|缺陷反馈]: 20261210_传输失败释放时用了已经销毁的ctx",
+    "labels": [
+      "bug-report",
+      "bug-report"
+    ],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "lugang11"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1206",
+    "working_days_open": 1
+  },
+  {
+    "iid": "1205",
+    "state": "opened",
+    "created_at": "2026-12-16",
+    "closed_at": "",
+    "author": "huchunmei_123",
+    "author_id": "6904652bb577002f9957f391",
+    "title": "[Bug-Report|缺陷反馈]: `version.cmake` 里写死了 `set_cann_package(hixl VERSION \"9.2.0\")`",
+    "labels": [
+      "documentation",
+      "pending-confirmation",
+      "documentation"
+    ],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "lugang11"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1205",
+    "working_days_open": 1
+  },
+  {
+    "iid": "1204",
+    "state": "opened",
+    "created_at": "2026-12-16",
+    "closed_at": "",
+    "author": "whh_smile",
+    "author_id": "694248d401d34c2a5eb99e05",
+    "title": "[Bug-Report|缺陷反馈]: llm_datadist 头文件 CacheIndex 含默认成员初始化器，导致 C++11 下聚合初始化编译失败（与开源仓 master 不一致）",
+    "labels": [
+      "bug-report",
+      "pending-confirmation",
+      "bug-report"
+    ],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "lugang11"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1204",
+    "working_days_open": 1
+  },
+  {
+    "iid": "1203",
+    "state": "opened",
+    "created_at": "2026-12-16",
+    "closed_at": "",
+    "author": "chuyuelin",
+    "author_id": "6809e2fd7740957d853ca2c5",
+    "title": "[Bug-Report|缺陷反馈]:四机A2部署deepseek v4.1 flash 1P1D，kvcache传输失败",
+    "labels": [
+      "bug-report",
+      "bug-report"
+    ],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "lugang11"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1203",
+    "working_days_open": 1
+  },
+  {
     "iid": "1202",
     "state": "opened",
     "created_at": "2026-12-16",

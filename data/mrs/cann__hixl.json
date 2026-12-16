@@ -1,5 +1,207 @@
 [
   {
+    "iid": 1803,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: reject None and sync dst_cluster_id in TransferWithCacheKeyConfig.cache_key setter",
+    "created_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gxhgxh2475698",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1803",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1219"
+    ]
+  },
+  {
+    "iid": 1802,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: keep TransferPool::Acquire inside data-op window while populating SlotHandle",
+    "created_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gxhgxh2475698",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1802",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1218"
+    ]
+  },
+  {
+    "iid": 1801,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: fix unlocked clients_.clear() data race and finalized_ recheck in ClientManager",
+    "created_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gxhgxh2475698",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1801",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1217"
+    ]
+  },
+  {
+    "iid": 1800,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: convert RequestDisconnectMsg timeout from ms to us in ProcessServerEviction",
+    "created_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gxhgxh2475698",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1800",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1216"
+    ]
+  },
+  {
+    "iid": 1799,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: guard TransferSlotPool::Abort against non-in-use slots",
+    "created_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gxhgxh2475698",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1799",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1215"
+    ]
+  },
+  {
+    "iid": 1798,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: 避免将前置注释后的日志宏定义误判为调用",
+    "created_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "z__y",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1798",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1214"
+    ]
+  },
+  {
+    "iid": 1797,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: 清理 KV 基准输出时保留用户备份的结果文件",
+    "created_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "z__y",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1797",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1213"
+    ]
+  },
+  {
+    "iid": 1796,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: 按同一条 CSV 记录的传输方式和方向推断平台",
+    "created_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "z__y",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1796",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1212"
+    ]
+  },
+  {
+    "iid": 1795,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: 保留双机启动提示中的 JSON 和带空格参数",
+    "created_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "z__y",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1795",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1211"
+    ]
+  },
+  {
+    "iid": 1794,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: 双机指定方向时跳过不支持的 HCCS 组合",
+    "created_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "z__y",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1794",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1210"
+    ]
+  },
+  {
+    "iid": 1793,
+    "state": "opened",
+    "draft": false,
+    "title": "[feat]: protocol_desc 书写顺序决定协议使用优先级",
+    "created_at": "2026-12-16",
+    "updated_at": "2026-12-17",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "zhaozhihui",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1793",
+    "labels": [],
+    "working_days_open": 1,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1792,
+    "state": "opened",
+    "draft": false,
+    "title": "[bugfix]: release kernel args and flag before aborting the slot destroys its context Fixes #1206",
+    "created_at": "2026-12-16",
+    "updated_at": "2026-12-16",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "ninglee",
+    "web_url": "https://gitcode.com/cann/hixl/merge_requests/1792",
+    "labels": [],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "1206"
+    ]
+  },
+  {
     "iid": 1791,
     "state": "opened",
     "draft": false,
@@ -93,12 +295,12 @@
   },
   {
     "iid": 1785,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[bugfix][9.3.0]: keep TLS and LLM singletons in cann_hixl",
     "created_at": "2026-12-15",
-    "updated_at": "2026-12-15",
-    "merged_at": "",
+    "updated_at": "2026-12-16",
+    "merged_at": "2026-12-16",
     "closed_at": "",
     "author": "M__Cheng",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1785",
@@ -1470,12 +1672,12 @@
   },
   {
     "iid": 1716,
-    "state": "opened",
+    "state": "merged",
     "draft": false,
     "title": "[test]: 删除 94 个冗余的 C++ 用例和 9 个冗余的 Python 用例",
     "created_at": "2026-12-07",
-    "updated_at": "2026-12-15",
-    "merged_at": "",
+    "updated_at": "2026-12-16",
+    "merged_at": "2026-12-16",
     "closed_at": "",
     "author": "tangjie66",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/1716",
@@ -20962,14 +21164,13 @@
     "draft": true,
     "title": "[WIP]ci test",
     "created_at": "2026-07-15",
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-16",
     "merged_at": "",
     "closed_at": "",
     "author": "songxiujing",
     "web_url": "https://gitcode.com/cann/hixl/merge_requests/773",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed"
+      "cann-cla/yes"
     ],
     "working_days_open": 107,
     "e2e_issues": []

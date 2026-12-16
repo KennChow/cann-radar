@@ -1,5 +1,131 @@
 [
   {
+    "iid": "1109",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "z__y",
+    "author_id": "66a9f7ff5134be50df0a26c6",
+    "title": "[Bug-Report|缺陷反馈]: 多流 advisor 未执行验证时仍打印 default 胜出，验证失败时报告也会给出实测胜者",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "z__y"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/1109",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1108",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "z__y",
+    "author_id": "66a9f7ff5134be50df0a26c6",
+    "title": "[Bug-Report|缺陷反馈]: 多流 advisor 换目录读取 report.json 时会丢失性能文件和基线图",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "z__y"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/1108",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1107",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "z__y",
+    "author_id": "66a9f7ff5134be50df0a26c6",
+    "title": "[Bug-Report|缺陷反馈]: 多流 advisor 会把只采到三分之二算子的残缺尾段选作稳态窗口",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "z__y"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/1107",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1106",
+    "state": "opened",
+    "created_at": "2026-12-17",
+    "closed_at": "",
+    "author": "z__y",
+    "author_id": "66a9f7ff5134be50df0a26c6",
+    "title": "[Bug-Report|缺陷反馈]: 多流离线寻优把编译参数里的 JSON 和目标机命令里的环境变量当成占位符",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "z__y"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/1106",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1105",
+    "state": "opened",
+    "created_at": "2026-12-16",
+    "closed_at": "",
+    "author": "z__y",
+    "author_id": "66a9f7ff5134be50df0a26c6",
+    "title": "[Bug-Report|缺陷反馈]: 多流 advisor 在两图缺失不同步号时会跨步累加耗时",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "z__y"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/1105",
+    "working_days_open": 1
+  },
+  {
+    "iid": "1104",
+    "state": "opened",
+    "created_at": "2026-12-16",
+    "closed_at": "",
+    "author": "luo-lipeng",
+    "author_id": "684a8454c24d485dfed71f03",
+    "title": "[Feature-Request|需求反馈]: 支持纯 scalar 图自动融合及三个算子的符号 Shape 推导",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "likun104"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/1104",
+    "working_days_open": 1
+  },
+  {
+    "iid": "1103",
+    "state": "opened",
+    "created_at": "2026-12-16",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug-Report|缺陷反馈]: scripts/install.sh 及 23 个 package 打包脚本未对 dirname $(readlink -f ...) 加双引号，路径含空格时拆词失败",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "likun104"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/1103",
+    "working_days_open": 1
+  },
+  {
     "iid": "1102",
     "state": "opened",
     "created_at": "2026-12-16",
@@ -11,7 +137,8 @@
     "issue_type": "任务",
     "issue_state": "待办的",
     "assignees": [
-      "Xztxzt"
+      "Xztxzt",
+      "likun104"
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/ge/issues/1102",
@@ -93,9 +220,9 @@
   },
   {
     "iid": "1097",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-14",
-    "closed_at": "",
+    "closed_at": "2026-12-16",
     "author": "Xztxzt",
     "author_id": "6720952e09c9b075bc0bb43e",
     "title": "[Bug-Report|缺陷反馈]: 变更清单只有空白字符时 build.sh 错误跳过编译",
@@ -103,7 +230,7 @@
       "bug-report"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "Xztxzt",
       "Chang-an-HW"
@@ -219,9 +346,9 @@
   },
   {
     "iid": "1091",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-14",
-    "closed_at": "",
+    "closed_at": "2026-12-16",
     "author": "z__y",
     "author_id": "66a9f7ff5134be50df0a26c6",
     "title": "[Bug-Report|缺陷反馈]: 多流实测只比较主图，可能把整体耗时翻倍的配置判为加速",
@@ -229,7 +356,7 @@
       "bug-report"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "z__y",
       "Chang-an-HW"
@@ -276,7 +403,7 @@
       "z__y",
       "Chang-an-HW"
     ],
-    "user_notes_count": 4,
+    "user_notes_count": 7,
     "web_url": "https://gitcode.com/cann/ge/issues/1089",
     "working_days_open": 3
   },
@@ -2387,7 +2514,7 @@
     "assignees": [
       "chengyutao3"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/ge/issues/977",
     "working_days_open": 11
   },
