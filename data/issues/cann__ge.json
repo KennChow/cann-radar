@@ -1,5 +1,149 @@
 [
   {
+    "iid": "1142",
+    "state": "opened",
+    "created_at": "2026-12-20",
+    "closed_at": "",
+    "author": "gcw_5iv7qIRF",
+    "author_id": "6a3f5571028d7a6695779147",
+    "title": "[Documentation|文档反馈]: Python Tensor 构造约束错误排除了无参构造",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "gcw_5iv7qIRF"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/1142",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1141",
+    "state": "opened",
+    "created_at": "2026-12-20",
+    "closed_at": "",
+    "author": "gcw_5iv7qIRF",
+    "author_id": "6a3f5571028d7a6695779147",
+    "title": "[Documentation|文档反馈]: ShapeAndType 的 GetShape 接口文档将返回值误写为常量引用",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "gcw_5iv7qIRF"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/1141",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1140",
+    "state": "opened",
+    "created_at": "2026-12-19",
+    "closed_at": "",
+    "author": "cann-infrabot",
+    "author_id": "6b24c8bb20f93a13af56a425",
+    "title": "三方件版本升级建议：benchmark 1.8.3 → 1.9.4（EOM）",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "autumn982"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/1140",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1139",
+    "state": "opened",
+    "created_at": "2026-12-19",
+    "closed_at": "",
+    "author": "gcw_5iv7qIRF",
+    "author_id": "6a3f5571028d7a6695779147",
+    "title": "[Documentation|文档反馈]: Python unregister_external_allocator 参数表将 stream 写成 Graph ID",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "autumn982"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/1139",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1138",
+    "state": "opened",
+    "created_at": "2026-12-19",
+    "closed_at": "",
+    "author": "gcw_5iv7qIRF",
+    "author_id": "6a3f5571028d7a6695779147",
+    "title": "[Documentation|文档反馈]: Session 与 GeSession 文档将注销外部 Allocator 描述为销毁对象",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "autumn982"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/1138",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1137",
+    "state": "opened",
+    "created_at": "2026-12-19",
+    "closed_at": "",
+    "author": "gcw_5iv7qIRF",
+    "author_id": "6a3f5571028d7a6695779147",
+    "title": "[Documentation|文档反馈]: GraphBuffer::GetData 返回值表遗漏指针所指类型的 const 限定",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "autumn982"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/1137",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1136",
+    "state": "opened",
+    "created_at": "2026-12-19",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug-Report|缺陷反馈]: base/common/helper/mobile_model_helper.cc LoadCombinedWeightFile 与权重重排读盘缺少 S_ISREG 校验及 resize 异常保护，目录/FIFO 输入可触发未捕获异常崩溃或阻塞",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "autumn982"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/1136",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1135",
+    "state": "opened",
+    "created_at": "2026-12-19",
+    "closed_at": "",
+    "author": "duchuangjian",
+    "author_id": "68ac386c0b729c35aa87b61f",
+    "title": "[Feature-Request|需求反馈]:GE Compiler opModule校验路径不支持@字符，希望支持",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "autumn982"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/cann/ge/issues/1135",
+    "working_days_open": 0
+  },
+  {
     "iid": "1134",
     "state": "opened",
     "created_at": "2026-12-18",
@@ -31,7 +175,7 @@
     "assignees": [
       "lihecen"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/1133",
     "working_days_open": 1
   },
@@ -1839,9 +1983,9 @@
   },
   {
     "iid": "1039",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-05",
-    "closed_at": "",
+    "closed_at": "2026-12-19",
     "author": "liangjinxuan-2026",
     "author_id": "6903114ff366cf1f50b9df1b",
     "title": "[Documentation|文档反馈]: GeApi 初始化和释放的 Python 类型标注与实际返回值不符",
@@ -1849,7 +1993,7 @@
       "documentation"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "wuzheng-hw"
     ],

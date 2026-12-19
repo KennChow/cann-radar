@@ -1,5 +1,24 @@
 [
   {
+    "iid": "1228",
+    "state": "opened",
+    "created_at": "2026-12-19",
+    "closed_at": "",
+    "author": "zhaozhihui",
+    "author_id": "68c3c7cff31de23a33f20316",
+    "title": "[Roadmap] HIXL 2027 H1 roadmap",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "A-Liuhao",
+      "zhaozhihui"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1228",
+    "working_days_open": 0
+  },
+  {
     "iid": "1227",
     "state": "opened",
     "created_at": "2026-12-18",
@@ -9,6 +28,7 @@
     "title": "[Bug-Report|缺陷反馈]: 6机650E，vllm-ascend0.34rc1 dsv4.1flash 4p1d 服务挂死",
     "labels": [
       "bug-report",
+      "wait-feedback",
       "bug-report"
     ],
     "issue_type": "任务",
@@ -16,7 +36,7 @@
     "assignees": [
       "jiazhaoyang"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/hixl/issues/1227",
     "working_days_open": 1
   },
@@ -30,6 +50,7 @@
     "title": "[Bug-Report|缺陷反馈]: Ascend 950DT 4多机 P/D 分离（2P1D、3P1D） UBoE 下间歇出现 HIXL WaitChannelConnected 103901，D 侧报 Mooncake D receive failed",
     "labels": [
       "question",
+      "wait-feedback",
       "question"
     ],
     "issue_type": "缺陷",
@@ -37,51 +58,51 @@
     "assignees": [
       "jiazhaoyang"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/hixl/issues/1226",
     "working_days_open": 1
   },
   {
     "iid": "1225",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-18",
-    "closed_at": "",
+    "closed_at": "2026-12-19",
     "author": "gcw_AXcLd2DH",
     "author_id": "6b24cf09a39c6131cfa1c811",
     "title": "[Documentation|文档反馈]: HIXL 多卡通信初始化阶段错误码文档缺失，HCCL 初始化失败排查链路不清晰",
     "labels": [
       "documentation",
+      "invalid",
       "wait-feedback",
       "documentation"
     ],
     "issue_type": "文档",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "jiazhaoyang"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/hixl/issues/1225",
     "working_days_open": 1
   },
   {
     "iid": "1224",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-18",
-    "closed_at": "",
+    "closed_at": "2026-12-19",
     "author": "muyun486",
     "author_id": "6aabd826ffb7a31cb29f87df",
     "title": "[Bug-Report|缺陷反馈]: [Ascend 950DT][单机 P/D 分离] 4+4 分卡后跨组 D2D 端点被跳过，回落至 CLOS 建链超时",
     "labels": [
-      "bug-report",
-      "wait-feedback",
-      "bug-report"
+      "resolved",
+      "wait-feedback"
     ],
     "issue_type": "缺陷",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "jiazhaoyang"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/hixl/issues/1224",
     "working_days_open": 1
   },
@@ -342,7 +363,9 @@
     "author": "z__y",
     "author_id": "66a9f7ff5134be50df0a26c6",
     "title": "[Bug-Report|缺陷反馈]: 双机通信基准指定 D2rH 时会在 A3 上优先安排不支持的 HCCS",
-    "labels": [],
+    "labels": [
+      "pending-confirmation"
+    ],
     "issue_type": "缺陷",
     "issue_state": "待办的",
     "assignees": [
@@ -602,20 +625,20 @@
   },
   {
     "iid": "1197",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-15",
-    "closed_at": "",
+    "closed_at": "2026-12-19",
     "author": "GitCode_xixi",
     "author_id": "6958f925023a5c422ce07b5a",
     "title": "[Bug-Report|缺陷反馈]: scripts/package/hixl/scripts/ 下 8 个安装卸载与版本检查脚本未对 dirname $(readlink -f \"$0\") 加双引号，路径含空格时解析失败",
     "labels": [],
     "issue_type": "缺陷",
-    "issue_state": "待办的",
+    "issue_state": "已拒绝",
     "assignees": [
       "youyx",
       "GitCode_xixi"
     ],
-    "user_notes_count": 3,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/hixl/issues/1197",
     "working_days_open": 4
   },
@@ -1013,9 +1036,9 @@
   },
   {
     "iid": "1177",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-11",
-    "closed_at": "",
+    "closed_at": "2026-12-19",
     "author": "qshan02",
     "author_id": "6ae83bb6692cd14ff4efa7be",
     "title": "[Bug-Report|缺陷反馈]: Ascend 950DT 上原生 HIXL 并发 ConnectAsync，建通道时 localUbRmaBuffer 为空，直至超时",
@@ -1024,7 +1047,7 @@
       "bug-report"
     ],
     "issue_type": "缺陷",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "tangjie66"
     ],
@@ -1785,9 +1808,9 @@
   },
   {
     "iid": "1139",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-04",
-    "closed_at": "",
+    "closed_at": "2026-12-19",
     "author": "gxhgxh2475698",
     "author_id": "671a465c4af15e11abd4ff3b",
     "title": "[Documentation|文档反馈]: Mooncake 带宽测试命令漏传必填的 --rank",
@@ -1795,7 +1818,7 @@
       "documentation"
     ],
     "issue_type": "文档",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "gxhgxh2475698"
     ],
@@ -3359,7 +3382,7 @@
     "iid": "1059",
     "state": "closed",
     "created_at": "2026-11-24",
-    "closed_at": "2026-12-07",
+    "closed_at": "2026-12-19",
     "author": "hwsja",
     "author_id": "681736bc7740957d853fe619",
     "title": "[Bug-Report|缺陷反馈]: A5 单机无 CLOS 组网时仍生成 plane_pg_0 端点，UB CTP 建链 errNo:114 死循环",

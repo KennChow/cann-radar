@@ -1,5 +1,120 @@
 [
   {
+    "iid": 1843,
+    "state": "opened",
+    "draft": false,
+    "title": "feat(ascendc): implement MatmulSinh and sinh kernels",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-20",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "dorlin",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1843",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1842,
+    "state": "closed",
+    "draft": false,
+    "title": "closed",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "merged_at": "",
+    "closed_at": "2026-12-19",
+    "author": "dorlin",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1842",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
+    "iid": 1841,
+    "state": "opened",
+    "draft": false,
+    "title": "docs(git_basics): compare upstream fetch against upstream/master（#1245）",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "SpR1it",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1841",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1245"
+    ]
+  },
+  {
+    "iid": 1840,
+    "state": "opened",
+    "draft": false,
+    "title": "docs(training): 补充 CANNLab 各章节 NPU 卡数与规格说明（#1231）",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "threegoldBOSS",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1840",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1231"
+    ]
+  },
+  {
+    "iid": 1839,
+    "state": "opened",
+    "draft": false,
+    "title": "docs(blogs): 修正 SAM 博客中 rejection sampler 补丁失效链接（#1234）",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "threegoldBOSS",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1839",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1234"
+    ]
+  },
+  {
+    "iid": 1838,
+    "state": "opened",
+    "draft": false,
+    "title": "docs(llm_inference): 澄清 LongCat-Next 运行环境与 patch 维护说明（#1225）",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "threegoldBOSS",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1838",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1225"
+    ]
+  },
+  {
+    "iid": 1837,
+    "state": "opened",
+    "draft": false,
+    "title": "docs(quick_start): 补充 Git 入门课程的 Windows 安装与配置说明（#1244）",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "threegoldBOSS",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1837",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1244"
+    ]
+  },
+  {
     "iid": 1836,
     "state": "opened",
     "draft": false,
@@ -35,13 +150,13 @@
   },
   {
     "iid": 1834,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
-    "title": "feat(mhc_sinkhorn_grad): 实现 Ascend C MhcSinkhornGrad 算子（10/10 Pass）",
+    "title": "closed",
     "created_at": "2026-12-18",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-19",
     "author": "dorlin",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1834",
     "labels": [],
@@ -378,7 +493,7 @@
     "draft": false,
     "title": "fix(nearlink_sdr_sim): 实现 interferer_bw_hz 带限干扰（关联 #1207）",
     "created_at": "2026-12-17",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-19",
     "merged_at": "",
     "closed_at": "",
     "author": "Orwyrow",
@@ -2291,7 +2406,7 @@
     "draft": false,
     "title": "fix(cann-learning-hub): 修复整仓 md 文档静态检查告警（关联 #1166）",
     "created_at": "2026-12-05",
-    "updated_at": "2026-12-16",
+    "updated_at": "2026-12-19",
     "merged_at": "",
     "closed_at": "",
     "author": "Orwyrow",
@@ -2662,7 +2777,7 @@
     "draft": false,
     "title": "fix(tutorial): validate the final MNIST training epoch",
     "created_at": "2026-12-03",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-19",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_pyX6elFL",
@@ -2671,7 +2786,9 @@
       "cann-cla/yes"
     ],
     "working_days_open": 12,
-    "e2e_issues": []
+    "e2e_issues": [
+      "1237"
+    ]
   },
   {
     "iid": 1693,
@@ -2755,7 +2872,7 @@
     "draft": false,
     "title": "fix(tutorial): use the selected Python kernel in PyAsc 01.04",
     "created_at": "2026-12-03",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-19",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_pyX6elFL",
@@ -2764,7 +2881,9 @@
       "cann-cla/yes"
     ],
     "working_days_open": 12,
-    "e2e_issues": []
+    "e2e_issues": [
+      "1238"
+    ]
   },
   {
     "iid": 1688,
@@ -2772,7 +2891,7 @@
     "draft": false,
     "title": "fix(tutorial): check Lab 6.2 video writer initialization",
     "created_at": "2026-12-03",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-19",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_pyX6elFL",
@@ -2781,7 +2900,9 @@
       "cann-cla/yes"
     ],
     "working_days_open": 12,
-    "e2e_issues": []
+    "e2e_issues": [
+      "1239"
+    ]
   },
   {
     "iid": 1687,
@@ -2789,7 +2910,7 @@
     "draft": false,
     "title": "docs(tutorial): align Lab 6.2 ATC command with Ascend910B3",
     "created_at": "2026-12-03",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-19",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_pyX6elFL",
@@ -2798,7 +2919,9 @@
       "cann-cla/yes"
     ],
     "working_days_open": 12,
-    "e2e_issues": []
+    "e2e_issues": [
+      "1240"
+    ]
   },
   {
     "iid": 1686,
@@ -2806,7 +2929,7 @@
     "draft": false,
     "title": "fix(tutorial): stop Lab 6.2 when ATC conversion fails",
     "created_at": "2026-12-03",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-19",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_pyX6elFL",
@@ -2816,7 +2939,7 @@
     ],
     "working_days_open": 12,
     "e2e_issues": [
-      "1148"
+      "1241"
     ]
   },
   {
@@ -2825,7 +2948,7 @@
     "draft": false,
     "title": "fix(tutorial): stop 06.03 setup on command failure",
     "created_at": "2026-12-03",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-19",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_pyX6elFL",
@@ -2834,7 +2957,9 @@
       "cann-cla/yes"
     ],
     "working_days_open": 12,
-    "e2e_issues": []
+    "e2e_issues": [
+      "1242"
+    ]
   },
   {
     "iid": 1684,
@@ -11665,7 +11790,7 @@
     "draft": false,
     "title": "fix: verify scheduled events and shared pipeline resources",
     "created_at": "2026-10-14",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "merged_at": "",
     "closed_at": "",
     "author": "Ethan_Zou",
