@@ -1,5 +1,23 @@
 [
   {
+    "iid": "1229",
+    "state": "opened",
+    "created_at": "2026-12-20",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug-Report|缺陷反馈]: src/llm_datadist/common/llm_string_util.h 的 IsSignedInt32 漏检首字符致前导空白误判为合法整数，且 3 处 <cctype> 调用传有符号 char 触发 UB",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "A-Liuhao"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/hixl/issues/1229",
+    "working_days_open": 0
+  },
+  {
     "iid": "1228",
     "state": "opened",
     "created_at": "2026-12-19",
@@ -372,7 +390,7 @@
       "z__y",
       "M__Cheng"
     ],
-    "user_notes_count": 3,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/hixl/issues/1210",
     "working_days_open": 2
   },

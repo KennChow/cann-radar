@@ -1,5 +1,23 @@
 [
   {
+    "iid": "466",
+    "state": "opened",
+    "created_at": "2026-12-20",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug-Report|缺陷反馈]: inc/common/ge_common/string_util.h 的 StringUtils::IsSignedInt32 漏检首字符导致含前导空白字符串误判返回 true",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "zhangguangshuo"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/metadef/issues/466",
+    "working_days_open": 0
+  },
+  {
     "iid": "465",
     "state": "opened",
     "created_at": "2026-12-19",
@@ -13,7 +31,7 @@
     "assignees": [
       "autumn982"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/metadef/issues/465",
     "working_days_open": 0
   },
@@ -795,9 +813,9 @@
   },
   {
     "iid": "423",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-20",
     "author": "gxhgxh2475698",
     "author_id": "671a465c4af15e11abd4ff3b",
     "title": "[Documentation|文档反馈]: pre-commit 贡献指南的最低版本与配置不一致",
@@ -805,7 +823,7 @@
       "documentation"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "gxhgxh2475698",
       "chengyutao3"
