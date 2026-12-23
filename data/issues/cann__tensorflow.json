@@ -15,7 +15,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/75",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "74",
@@ -34,7 +34,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/74",
-    "working_days_open": 2
+    "working_days_open": 3
   },
   {
     "iid": "73",
@@ -52,7 +52,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/73",
-    "working_days_open": 2
+    "working_days_open": 3
   },
   {
     "iid": "72",
@@ -71,7 +71,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/72",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "71",
@@ -89,7 +89,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/71",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "70",
@@ -108,7 +108,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/70",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "69",
@@ -118,7 +118,9 @@
     "author": "gxhgxh2475698",
     "author_id": "671a465c4af15e11abd4ff3b",
     "title": "[Bug-Report|缺陷反馈]: NPULossScaleOptimizer 未先物化 grads_and_vars 迭代器且作用域名称误取模块名而非优化器类名",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
     "issue_state": "已完成",
     "assignees": [
@@ -127,7 +129,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/69",
-    "working_days_open": 4
+    "working_days_open": 5
   },
   {
     "iid": "68",
@@ -137,7 +139,9 @@
     "author": "gxhgxh2475698",
     "author_id": "671a465c4af15e11abd4ff3b",
     "title": "[Bug-Report|缺陷反馈]: estimator/npu/util.py 的 fair_division 存在除零异常且 set_iteration_per_loop 非法入参报错会触发 AttributeError",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
     "issue_state": "已完成",
     "assignees": [
@@ -146,7 +150,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/68",
-    "working_days_open": 4
+    "working_days_open": 5
   },
   {
     "iid": "67",
@@ -156,7 +160,9 @@
     "author": "gxhgxh2475698",
     "author_id": "671a465c4af15e11abd4ff3b",
     "title": "[Bug-Report|缺陷反馈]: npu_convert.py 的 parse_version_range 吞掉校验失败结果且 _version_range 全局状态未在每次判定前清空",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
     "issue_state": "已完成",
     "assignees": [
@@ -165,7 +171,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/67",
-    "working_days_open": 4
+    "working_days_open": 5
   },
   {
     "iid": "66",
@@ -175,7 +181,9 @@
     "author": "gxhgxh2475698",
     "author_id": "671a465c4af15e11abd4ff3b",
     "title": "[Bug-Report|缺陷反馈]: npu_common.py 中 json.loads 传入已移除的 encoding 参数报错且 DeviceInfo.is_master_node 字符串与整型比较恒为 False",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
     "issue_state": "已完成",
     "assignees": [
@@ -184,7 +192,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/66",
-    "working_days_open": 4
+    "working_days_open": 5
   },
   {
     "iid": "65",
@@ -194,7 +202,9 @@
     "author": "gxhgxh2475698",
     "author_id": "671a465c4af15e11abd4ff3b",
     "title": "[Bug-Report|缺陷反馈]: convert_tf2npu 的 scan_file 使用已移除的 DataFrame.append 导致 pandas >= 2.0 环境迁移直接崩溃",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
     "issue_state": "已完成",
     "assignees": [
@@ -202,7 +212,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/65",
-    "working_days_open": 4
+    "working_days_open": 5
   },
   {
     "iid": "64",
@@ -220,7 +230,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/64",
-    "working_days_open": 11
+    "working_days_open": 12
   },
   {
     "iid": "63",
@@ -231,6 +241,7 @@
     "author_id": "69b8b2b9b21ac22de68bb41b",
     "title": "[Documentation|文档反馈]: TF1 和 TF2 自动迁移指南误称需要逐个处理子目录",
     "labels": [
+      "resolved",
       "documentation"
     ],
     "issue_type": "任务",
@@ -240,7 +251,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/63",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "62",
@@ -260,7 +271,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/62",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "61",
@@ -271,6 +282,7 @@
     "author_id": "671a465c4af15e11abd4ff3b",
     "title": "[Documentation|文档反馈]: TF Adapter 外部目标目录升级文档误用 pip uninstall",
     "labels": [
+      "resolved",
       "documentation"
     ],
     "issue_type": "任务",
@@ -281,7 +293,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/61",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "60",
@@ -292,6 +304,7 @@
     "author_id": "671a465c4af15e11abd4ff3b",
     "title": "[Documentation|文档反馈]: TensorFlow 2.6.5 自动迁移示例的入口脚本路径不一致",
     "labels": [
+      "resolved",
       "documentation"
     ],
     "issue_type": "任务",
@@ -302,7 +315,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/60",
-    "working_days_open": 14
+    "working_days_open": 15
   },
   {
     "iid": "59",
@@ -322,7 +335,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/59",
-    "working_days_open": 15
+    "working_days_open": 16
   },
   {
     "iid": "58",
@@ -340,7 +353,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/58",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "57",
@@ -358,7 +371,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/57",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "56",
@@ -376,7 +389,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/56",
-    "working_days_open": 21
+    "working_days_open": 22
   },
   {
     "iid": "55",
@@ -396,7 +409,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/55",
-    "working_days_open": 22
+    "working_days_open": 23
   },
   {
     "iid": "54",
@@ -416,7 +429,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/54",
-    "working_days_open": 22
+    "working_days_open": 23
   },
   {
     "iid": "53",
@@ -436,7 +449,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/53",
-    "working_days_open": 25
+    "working_days_open": 26
   },
   {
     "iid": "52",
@@ -454,7 +467,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/52",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "51",
@@ -474,7 +487,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/51",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "50",
@@ -494,7 +507,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/50",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "49",
@@ -514,7 +527,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/49",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "48",
@@ -534,7 +547,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/48",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "47",
@@ -554,7 +567,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/47",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "46",
@@ -574,7 +587,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/46",
-    "working_days_open": 43
+    "working_days_open": 44
   },
   {
     "iid": "45",
@@ -593,7 +606,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/45",
-    "working_days_open": 50
+    "working_days_open": 51
   },
   {
     "iid": "44",
@@ -614,7 +627,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/44",
-    "working_days_open": 50
+    "working_days_open": 51
   },
   {
     "iid": "43",
@@ -635,7 +648,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/43",
-    "working_days_open": 50
+    "working_days_open": 51
   },
   {
     "iid": "42",
@@ -655,7 +668,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/42",
-    "working_days_open": 54
+    "working_days_open": 55
   },
   {
     "iid": "41",
@@ -675,7 +688,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/41",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "40",
@@ -695,7 +708,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/40",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "39",
@@ -713,7 +726,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/39",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "38",
@@ -733,7 +746,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/38",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "37",
@@ -753,7 +766,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/37",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "36",
@@ -773,7 +786,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/36",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "35",
@@ -793,7 +806,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/35",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "34",
@@ -813,7 +826,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/34",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "33",
@@ -833,7 +846,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/33",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "32",
@@ -853,7 +866,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/32",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "31",
@@ -873,7 +886,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/31",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "30",
@@ -893,7 +906,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/30",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "29",
@@ -914,7 +927,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/29",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "28",
@@ -935,7 +948,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/28",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "27",
@@ -954,7 +967,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/27",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "26",
@@ -973,7 +986,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/26",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "25",
@@ -993,7 +1006,7 @@
     ],
     "user_notes_count": 9,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/25",
-    "working_days_open": 56
+    "working_days_open": 57
   },
   {
     "iid": "24",
@@ -1013,7 +1026,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/24",
-    "working_days_open": 58
+    "working_days_open": 59
   },
   {
     "iid": "23",
@@ -1033,7 +1046,7 @@
     ],
     "user_notes_count": 7,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/23",
-    "working_days_open": 59
+    "working_days_open": 60
   },
   {
     "iid": "22",
@@ -1053,7 +1066,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/22",
-    "working_days_open": 60
+    "working_days_open": 61
   },
   {
     "iid": "21",
@@ -1071,7 +1084,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/21",
-    "working_days_open": 65
+    "working_days_open": 66
   },
   {
     "iid": "20",
@@ -1087,7 +1100,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/20",
-    "working_days_open": 67
+    "working_days_open": 68
   },
   {
     "iid": "19",
@@ -1105,7 +1118,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/19",
-    "working_days_open": 74
+    "working_days_open": 75
   },
   {
     "iid": "17",
@@ -1123,7 +1136,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/17",
-    "working_days_open": 82
+    "working_days_open": 83
   },
   {
     "iid": "16",
@@ -1143,7 +1156,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/16",
-    "working_days_open": 82
+    "working_days_open": 83
   },
   {
     "iid": "15",
@@ -1163,7 +1176,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/15",
-    "working_days_open": 82
+    "working_days_open": 83
   },
   {
     "iid": "14",
@@ -1182,7 +1195,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/14",
-    "working_days_open": 86
+    "working_days_open": 87
   },
   {
     "iid": "13",
@@ -1202,7 +1215,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/13",
-    "working_days_open": 86
+    "working_days_open": 87
   },
   {
     "iid": "12",
@@ -1218,7 +1231,7 @@
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/12",
-    "working_days_open": 86
+    "working_days_open": 87
   },
   {
     "iid": "11",
@@ -1234,7 +1247,7 @@
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/11",
-    "working_days_open": 86
+    "working_days_open": 87
   },
   {
     "iid": "10",
@@ -1250,7 +1263,7 @@
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/10",
-    "working_days_open": 86
+    "working_days_open": 87
   },
   {
     "iid": "9",
@@ -1270,7 +1283,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/9",
-    "working_days_open": 89
+    "working_days_open": 90
   },
   {
     "iid": "8",
@@ -1288,7 +1301,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/8",
-    "working_days_open": 95
+    "working_days_open": 96
   },
   {
     "iid": "7",
@@ -1308,7 +1321,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/7",
-    "working_days_open": 96
+    "working_days_open": 97
   },
   {
     "iid": "6",
@@ -1324,7 +1337,7 @@
     "assignees": [],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/6",
-    "working_days_open": 103
+    "working_days_open": 104
   },
   {
     "iid": "5",
@@ -1340,7 +1353,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/5",
-    "working_days_open": 125
+    "working_days_open": 126
   },
   {
     "iid": "4",
@@ -1356,7 +1369,7 @@
     "assignees": [],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/4",
-    "working_days_open": 157
+    "working_days_open": 158
   },
   {
     "iid": "3",
@@ -1374,7 +1387,7 @@
     "assignees": [],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/3",
-    "working_days_open": 162
+    "working_days_open": 163
   },
   {
     "iid": "2",
@@ -1392,7 +1405,7 @@
     "assignees": [],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/2",
-    "working_days_open": 168
+    "working_days_open": 169
   },
   {
     "iid": "1",
@@ -1413,6 +1426,6 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/tensorflow/issues/1",
-    "working_days_open": 172
+    "working_days_open": 173
   }
 ]
