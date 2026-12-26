@@ -1,11 +1,26 @@
 [
   {
+    "iid": 1080,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(context_builder): reject uint32 overflow and truncation in IOInstanceNum and IONum",
+    "created_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_jEmkCup3",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/1080",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": []
+  },
+  {
     "iid": 1079,
     "state": "opened",
     "draft": false,
     "title": "fix(opdef): copy zero_ele_output_launch_flag and server_type_ in copy ctors",
     "created_at": "2026-12-25",
-    "updated_at": "2026-12-25",
+    "updated_at": "2026-12-26",
     "merged_at": "",
     "closed_at": "",
     "author": "LiweiJ",
@@ -121,7 +136,7 @@
     "draft": false,
     "title": "fix: 修复issue 299和301",
     "created_at": "2026-12-22",
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-26",
     "merged_at": "",
     "closed_at": "",
     "author": "guopeian",
@@ -2187,7 +2202,7 @@
     "draft": false,
     "title": "修正 TensorData::GetAddr 英文示例的变量重定义",
     "created_at": "2026-12-02",
-    "updated_at": "2026-12-25",
+    "updated_at": "2026-12-26",
     "merged_at": "",
     "closed_at": "",
     "author": "KaranocaVe",
@@ -6670,27 +6685,6 @@
     ]
   },
   {
-    "iid": 746,
-    "state": "opened",
-    "draft": false,
-    "title": "TensorData::Release returns a manager for a null address",
-    "created_at": "2026-11-18",
-    "updated_at": "2026-11-20",
-    "merged_at": "",
-    "closed_at": "",
-    "author": "KaranocaVe",
-    "web_url": "https://gitcode.com/cann/metadef/merge_requests/746",
-    "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed",
-      "stat/needs-squash"
-    ],
-    "working_days_open": 28,
-    "e2e_issues": [
-      "253"
-    ]
-  },
-  {
     "iid": 747,
     "state": "opened",
     "draft": false,
@@ -6709,6 +6703,27 @@
     "working_days_open": 28,
     "e2e_issues": [
       "252"
+    ]
+  },
+  {
+    "iid": 746,
+    "state": "opened",
+    "draft": false,
+    "title": "TensorData::Release returns a manager for a null address",
+    "created_at": "2026-11-18",
+    "updated_at": "2026-11-20",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "KaranocaVe",
+    "web_url": "https://gitcode.com/cann/metadef/merge_requests/746",
+    "labels": [
+      "cann-cla/yes",
+      "ci-pipeline-passed",
+      "stat/needs-squash"
+    ],
+    "working_days_open": 28,
+    "e2e_issues": [
+      "253"
     ]
   },
   {

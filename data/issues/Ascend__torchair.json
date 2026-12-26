@@ -1,5 +1,82 @@
 [
   {
+    "iid": "1179",
+    "state": "opened",
+    "created_at": "2026-12-26",
+    "closed_at": "",
+    "author": "taoying_1996",
+    "author_id": "69f1c283d3cba75f6ee76e1c",
+    "title": "[Bug]: (Inductor) PyTorch <= 2.14 开启 cpp_wrapper 时，部分带 npu 设备参数的算子（如 torch.full）报 npu not found in DEVICE_TO_ATEN",
+    "labels": [
+      "bug"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "TODO",
+    "assignees": [
+      "taoying_1996"
+    ],
+    "user_notes_count": 1,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1179",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1178",
+    "state": "closed",
+    "created_at": "2026-12-26",
+    "closed_at": "2026-12-26",
+    "author": "taoying_1996",
+    "author_id": "69f1c283d3cba75f6ee76e1c",
+    "title": "[Feature]: inductor AF datadump支持cpp_wrapper特性",
+    "labels": [
+      "feature",
+      "resolved"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "DONE",
+    "assignees": [
+      "taoying_1996"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1178",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1177",
+    "state": "opened",
+    "created_at": "2026-12-26",
+    "closed_at": "",
+    "author": "yangjiaqi36",
+    "author_id": "67555cc5cd8b9b5233e9dbb2",
+    "title": "[Feature]: 支持 HiF4 GMM、修复 MX GMM 转换问题并适配 A6 平台",
+    "labels": [
+      "feature"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "TODO",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1177",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1176",
+    "state": "opened",
+    "created_at": "2026-12-26",
+    "closed_at": "",
+    "author": "Ronnie0223",
+    "author_id": "6a029dc576109652c7454839",
+    "title": "[Bug]: npugraph_ex 编译缓存写入非原子，编译被中断后残留截断缓存，重启复现 ",
+    "labels": [
+      "bug"
+    ],
+    "issue_type": "Bug-Report",
+    "issue_state": "TODO",
+    "assignees": [],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/Ascend/torchair/issues/1176",
+    "working_days_open": 0
+  },
+  {
     "iid": "1175",
     "state": "closed",
     "created_at": "2026-12-25",
@@ -223,17 +300,18 @@
   },
   {
     "iid": "1164",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-23",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "tianjiaxin_",
     "author_id": "69706d5873783a7768393307",
     "title": "[Feature]: Torchair支持无NPU卡导出AIR文件",
     "labels": [
-      "feature"
+      "feature",
+      "resolved"
     ],
     "issue_type": "Bug-Report",
-    "issue_state": "TODO",
+    "issue_state": "DONE",
     "assignees": [
       "tianjiaxin_"
     ],
@@ -1539,7 +1617,7 @@
     "issue_type": "Bug-Report",
     "issue_state": "TODO",
     "assignees": [],
-    "user_notes_count": 0,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/Ascend/torchair/issues/1098",
     "working_days_open": 15
   },
@@ -11575,17 +11653,18 @@
   },
   {
     "iid": "561",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-07-02",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "RyanChang2026",
     "author_id": "69de25e3da4bc00a1479a078",
     "title": "[Bug]: build.sh 使用已移除的 distutils.version.LooseVersion，在 Python 3.12 上静默跳过单元测试",
     "labels": [
-      "bug"
+      "bug",
+      "resolved"
     ],
     "issue_type": "Bug-Report",
-    "issue_state": "TODO",
+    "issue_state": "DONE",
     "assignees": [
       "PiyZZ"
     ],

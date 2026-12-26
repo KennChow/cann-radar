@@ -1,5 +1,114 @@
 [
   {
+    "iid": 82,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(model_instance_state): 加固初始化异常安全与 OM/stream 资源清理",
+    "created_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "LinaTeaNeo",
+    "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/82",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "76",
+      "62",
+      "60",
+      "41",
+      "84",
+      "77",
+      "95",
+      "5",
+      "2",
+      "43"
+    ]
+  },
+  {
+    "iid": 81,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(inference): 运行期形状输出使用有序执行避免累计偏移乱序",
+    "created_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "LinaTeaNeo",
+    "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/81",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "52",
+      "50"
+    ]
+  },
+  {
+    "iid": 80,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(inference): 动态输入维回退单请求并禁止无 batch 轴模式多实例拆分",
+    "created_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "LinaTeaNeo",
+    "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/80",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "84",
+      "80",
+      "61",
+      "59",
+      "54",
+      "52",
+      "50"
+    ]
+  },
+  {
+    "iid": 79,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(inference): 维度表达式 64 位检查与严格语法/映射边界校验",
+    "created_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "LinaTeaNeo",
+    "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/79",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "59",
+      "92",
+      "20",
+      "75",
+      "57"
+    ]
+  },
+  {
+    "iid": 78,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(model_state): 修正自动补全维度名错位并补齐空维度/清理保护",
+    "created_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "LinaTeaNeo",
+    "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/78",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "30",
+      "71",
+      "90",
+      "41",
+      "91"
+    ]
+  },
+  {
     "iid": 77,
     "state": "opened",
     "draft": false,

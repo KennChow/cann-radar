@@ -1,5 +1,45 @@
 [
   {
+    "iid": "1201",
+    "state": "opened",
+    "created_at": "2026-12-26",
+    "closed_at": "",
+    "author": "xjt6",
+    "author_id": "697c62ea9a59a74f9f73a2df",
+    "title": "[Documentation] .opencode/README.md 存在裸链接粘连中文括号（404）及两处拼写错别字",
+    "labels": [
+      "documentation",
+      "documentation"
+    ],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "guopeian",
+      "xjt6"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/ge/issues/1201",
+    "working_days_open": 0
+  },
+  {
+    "iid": "1200",
+    "state": "opened",
+    "created_at": "2026-12-26",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug-Report|缺陷反馈]: ModelHelper::SaveAutofuseSoBin 未校验 guard_so_data 长度即截断为 uint32_t 并用 (void) 丢弃 memcpy_s 返回值",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "guopeian"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/1200",
+    "working_days_open": 0
+  },
+  {
     "iid": "1199",
     "state": "opened",
     "created_at": "2026-12-25",
@@ -14,7 +54,7 @@
       "Xztxzt",
       "penghongwei"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/1199",
     "working_days_open": 1
   },
@@ -33,7 +73,7 @@
       "Xztxzt",
       "penghongwei"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/1198",
     "working_days_open": 1
   },
@@ -54,7 +94,7 @@
     "assignees": [
       "penghongwei"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/ge/issues/1197",
     "working_days_open": 1
   },
@@ -75,7 +115,7 @@
     "assignees": [
       "penghongwei"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/ge/issues/1196",
     "working_days_open": 1
   },
@@ -135,7 +175,7 @@
     "assignees": [
       "liu-wei"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/ge/issues/1193",
     "working_days_open": 2
   },
@@ -645,15 +685,17 @@
   },
   {
     "iid": "1158",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-22",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "Xztxzt",
     "author_id": "6720952e09c9b075bc0bb43e",
     "title": "[Bug-Report|缺陷反馈]: Executor C 同时开启 UT 和 ST 覆盖率时无法写入第二份报告",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "Xztxzt",
       "zhufanfan_hw"
@@ -1133,7 +1175,7 @@
     "assignees": [
       "yelongjian"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/ge/issues/1133",
     "working_days_open": 6
   },
@@ -1195,26 +1237,28 @@
       "Xztxzt",
       "yuchen97"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/1130",
     "working_days_open": 6
   },
   {
     "iid": "1129",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-18",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "Xztxzt",
     "author_id": "6720952e09c9b075bc0bb43e",
     "title": "[Bug-Report|缺陷反馈]: 含中文的头文件被格式检查和自动格式化同时跳过",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "Xztxzt",
       "tang-haojie"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/1129",
     "working_days_open": 6
   },
@@ -1273,102 +1317,112 @@
       "Xztxzt",
       "penghongwei"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/1126",
     "working_days_open": 6
   },
   {
     "iid": "1125",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-18",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "z__y",
     "author_id": "66a9f7ff5134be50df0a26c6",
     "title": "[Bug-Report|缺陷反馈]: 重复验证同一份报告时，advisor 会用上一次的性能文件解释本轮结果",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "z__y",
       "SeasonChu"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/ge/issues/1125",
     "working_days_open": 6
   },
   {
     "iid": "1124",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-18",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "z__y",
     "author_id": "66a9f7ff5134be50df0a26c6",
     "title": "[Bug-Report|缺陷反馈]: 多流偏差诊断把稳态流号缺失误判为没有切流",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "z__y",
       "SeasonChu"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/ge/issues/1124",
     "working_days_open": 6
   },
   {
     "iid": "1123",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-18",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "z__y",
     "author_id": "66a9f7ff5134be50df0a26c6",
     "title": "[Bug-Report|缺陷反馈]: 多流 advisor 在实测加速比未达到指定门槛时提前停止验证，跳过更快的候选",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "z__y",
       "SeasonChu"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/ge/issues/1123",
     "working_days_open": 6
   },
   {
     "iid": "1122",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-18",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "z__y",
     "author_id": "66a9f7ff5134be50df0a26c6",
     "title": "[Bug-Report|缺陷反馈]: 多流寻优把预热阶段同步失败的轮次计入排名",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "z__y",
       "SeasonChu"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/ge/issues/1122",
     "working_days_open": 6
   },
   {
     "iid": "1121",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-18",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "z__y",
     "author_id": "66a9f7ff5134be50df0a26c6",
     "title": "[Bug-Report|缺陷反馈]: 离线寻优复用 --om-dir 时会选中上一次编译的 OM",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "z__y",
       "SeasonChu"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/ge/issues/1121",
     "working_days_open": 6
   },
@@ -2354,7 +2408,7 @@
       "bug-report"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "挂起",
     "assignees": [
       "joyboyzzZ"
     ],
@@ -3566,37 +3620,37 @@
   },
   {
     "iid": "1010",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "Document the static-graph precondition of `CompiledGraphSummary::GetOutputDtypes`",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/1010",
     "working_days_open": 18
   },
   {
     "iid": "1009",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "KaranocaVe",
     "author_id": "682829bcddc3c54994a73773",
     "title": "Graph::SetInputs 未说明图初始化顺序前置条件",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "gcw_2mqml1vq"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/ge/issues/1009",
     "working_days_open": 18
   },

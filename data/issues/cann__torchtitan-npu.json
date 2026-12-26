@@ -32,7 +32,7 @@
     "assignees": [
       "GitCode_xixi"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/274",
     "working_days_open": 1
   },
@@ -212,9 +212,9 @@
   },
   {
     "iid": "264",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-18",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "ninglee",
     "author_id": "69070bc09514577fc1046582",
     "title": "[Bug-Report|缺陷反馈]: check_architecture_boundaries.py _layer_for_path 首次命中 torchtitan_npu 导致架构边界假绿",
@@ -223,11 +223,11 @@
       "bug-report"
     ],
     "issue_type": "缺陷",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
-      "ninglee"
+      "zhaowei1936"
     ],
-    "user_notes_count": 3,
+    "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/264",
     "working_days_open": 6
   },
@@ -761,7 +761,7 @@
     "assignees": [
       "silentant_1023"
     ],
-    "user_notes_count": 3,
+    "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/237",
     "working_days_open": 20
   },
@@ -785,33 +785,35 @@
   },
   {
     "iid": "235",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-29",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "kingsleygao1119",
     "author_id": "6b0169cdded3066ea6be86d2",
     "title": "CANN开发者共建计划--test_discard_manager.py 中 manager._quorum_id = 7 被下一行直接覆盖",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "hwcaifubi"
     ],
-    "user_notes_count": 4,
+    "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/235",
     "working_days_open": 20
   },
   {
     "iid": "234",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-29",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "stanfordqin94",
     "author_id": "6b016ad7a7e18b7bad376f61",
     "title": "CANN开发者共建计划--Host 稀疏表梯度裁剪 max_norm=0 会把梯度全乘成 NaN，另空参数组会触发 IndexError",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "缺陷",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "zzyyjj012"
     ],
@@ -821,19 +823,19 @@
   },
   {
     "iid": "233",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-28",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "hitwdy",
     "author_id": "658a6bfa6488920bb9185d17",
     "title": "[RFC] TorchTitan-NPU 训练性能优化插件整体设计",
     "labels": [],
     "issue_type": "需求",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "hitwdy"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/233",
     "working_days_open": 20
   },
@@ -897,19 +899,19 @@
   },
   {
     "iid": "228",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-25",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "woai531iiii",
     "author_id": "67cbe7294fa34746f03da2a8",
     "title": "[Bug-Report|缺陷反馈]: CPU 单测入口缺少开发依赖安装说明",
     "labels": [],
     "issue_type": "文档",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "woai531iiii"
     ],
-    "user_notes_count": 2,
+    "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/228",
     "working_days_open": 23
   },
@@ -1317,9 +1319,9 @@
   },
   {
     "iid": "207",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-11-12",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "hitwdy",
     "author_id": "658a6bfa6488920bb9185d17",
     "title": "[RFC] TorchTitan v0.4.0 分阶段升级规划与进度跟踪",
@@ -1327,11 +1329,11 @@
       "RFC"
     ],
     "issue_type": "需求",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "hitwdy"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/207",
     "working_days_open": 32
   },
@@ -4842,7 +4844,9 @@
     "author": "liuyuanchen1",
     "author_id": "68da801fa3c0221fe7931e07",
     "title": "打榜挑战：Qwen3-0.6B性能优化",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
     "issue_state": "已完成",
     "assignees": [

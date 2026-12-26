@@ -1614,7 +1614,7 @@
     "assignees": [
       "liangjinxuan-2026"
     ],
-    "user_notes_count": 0,
+    "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/graph-autofusion/issues/521",
     "working_days_open": 24
   },
@@ -3330,15 +3330,15 @@
   },
   {
     "iid": "431",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-10-22",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "wsnidie1",
     "author_id": "68107c6b43c294728be9a375",
     "title": "[Bug-Report|缺陷反馈]: .claude/skills/.gitignore 是「全忽略+逐个白名单」结构，但已跟踪的 af-reg-ascir/ 漏加白名单 ⇒ 该 Skill 目录下新增文件被静默忽略",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "进行中",
+    "issue_state": "已完成",
     "assignees": [
       "wsnidie1",
       "gcw_VrYdxeoU"
@@ -3713,15 +3713,15 @@
   },
   {
     "iid": "406",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-10-12",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "wsnidie1",
     "author_id": "68107c6b43c294728be9a375",
     "title": "[L4] security: graph-autofusion cleanup.sh:14 rm -rf 未校验变量（$(pwd)）",
     "labels": [],
     "issue_type": "任务",
-    "issue_state": "进行中",
+    "issue_state": "已完成",
     "assignees": [
       "wsnidie1",
       "gcw_WTfSfUy7"
@@ -4355,15 +4355,17 @@
   },
   {
     "iid": "374",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-10-01",
-    "closed_at": "",
+    "closed_at": "2026-12-26",
     "author": "wsnidie1",
     "author_id": "68107c6b43c294728be9a375",
     "title": "[L1] 许可头 contiditions 拼写：剩余 10 个文件因 master 上既有 pre-commit 问题未随 !2449 一并修改（附逐文件计数）",
-    "labels": [],
+    "labels": [
+      "resolved"
+    ],
     "issue_type": "任务",
-    "issue_state": "进行中",
+    "issue_state": "已完成",
     "assignees": [
       "wsnidie1",
       "hujiawen_kaven"
