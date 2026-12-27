@@ -1,5 +1,23 @@
 [
   {
+    "iid": "1202",
+    "state": "opened",
+    "created_at": "2026-12-27",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug-Report|缺陷反馈]: base/common/file_constant_utils.cc 与 om2_package_helper.cc 多处 std::strtol(..., nullptr, 10) 缺失 endptr/负数/窄化校验，非法环境变量可致 0 线程死锁或 42 亿线程崩溃",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "xiebangrui2025"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/ge/issues/1202",
+    "working_days_open": 0
+  },
+  {
     "iid": "1201",
     "state": "opened",
     "created_at": "2026-12-26",
@@ -3526,9 +3544,9 @@
   },
   {
     "iid": "1015",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-27",
     "author": "JerryJiao0628",
     "author_id": "672d6aa8fbbddc0c2008a855",
     "title": "[Docs]: 修复 fe_fp16_t.cc 与 op_error_code.h Doxygen @file 文件名不一致",
@@ -3536,7 +3554,7 @@
       "documentation"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "kobemini"
     ],
@@ -3582,9 +3600,9 @@
   },
   {
     "iid": "1012",
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-02",
-    "closed_at": "",
+    "closed_at": "2026-12-27",
     "author": "JerryJiao0628",
     "author_id": "672d6aa8fbbddc0c2008a855",
     "title": "[Documentation|文档反馈]: 修正 es_graph 英文示例粘连与 llm_datadist C++ 指南代码块语言误标（5 个文档）",
@@ -3592,7 +3610,7 @@
       "documentation"
     ],
     "issue_type": "任务",
-    "issue_state": "待办的",
+    "issue_state": "已完成",
     "assignees": [
       "kobemini"
     ],
