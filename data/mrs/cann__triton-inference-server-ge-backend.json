@@ -1,5 +1,56 @@
 [
   {
+    "iid": 85,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(model_state): default-initialize DynamicBatching delay and tensor count fields",
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "weijiapan",
+    "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/85",
+    "labels": [],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "98"
+    ]
+  },
+  {
+    "iid": 84,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(model_state): match option prefixes strictly and skip non-string cmdline values",
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "weijiapan",
+    "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/84",
+    "labels": [],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "97"
+    ]
+  },
+  {
+    "iid": 83,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(scheduler): notify all waiters on IDLE release and validate requested count",
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "weijiapan",
+    "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/83",
+    "labels": [],
+    "working_days_open": 1,
+    "e2e_issues": [
+      "96"
+    ]
+  },
+  {
     "iid": 82,
     "state": "merged",
     "draft": false,
@@ -11,7 +62,7 @@
     "author": "LinaTeaNeo",
     "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/82",
     "labels": [],
-    "working_days_open": 2,
+    "working_days_open": 3,
     "e2e_issues": [
       "76",
       "62",
@@ -37,7 +88,7 @@
     "author": "LinaTeaNeo",
     "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/81",
     "labels": [],
-    "working_days_open": 2,
+    "working_days_open": 3,
     "e2e_issues": [
       "52",
       "50"
@@ -55,7 +106,7 @@
     "author": "LinaTeaNeo",
     "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/80",
     "labels": [],
-    "working_days_open": 2,
+    "working_days_open": 3,
     "e2e_issues": [
       "84",
       "80",
@@ -78,7 +129,7 @@
     "author": "LinaTeaNeo",
     "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/79",
     "labels": [],
-    "working_days_open": 2,
+    "working_days_open": 3,
     "e2e_issues": [
       "59",
       "92",
@@ -99,7 +150,7 @@
     "author": "LinaTeaNeo",
     "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/78",
     "labels": [],
-    "working_days_open": 2,
+    "working_days_open": 3,
     "e2e_issues": [
       "30",
       "71",
@@ -120,7 +171,7 @@
     "author": "m0_74153744",
     "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/77",
     "labels": [],
-    "working_days_open": 5,
+    "working_days_open": 6,
     "e2e_issues": []
   },
   {
@@ -135,7 +186,7 @@
     "author": "qunzhongjia",
     "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/76",
     "labels": [],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": []
   },
   {
@@ -150,7 +201,7 @@
     "author": "sophia1213",
     "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/75",
     "labels": [],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": []
   },
   {
@@ -165,7 +216,7 @@
     "author": "GitCode_xixi",
     "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/74",
     "labels": [],
-    "working_days_open": 6,
+    "working_days_open": 7,
     "e2e_issues": [
       "95"
     ]
@@ -182,7 +233,7 @@
     "author": "Jacoaaaa",
     "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/73",
     "labels": [],
-    "working_days_open": 7,
+    "working_days_open": 8,
     "e2e_issues": [
       "93"
     ]
@@ -199,7 +250,7 @@
     "author": "GitCode_xixi",
     "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/72",
     "labels": [],
-    "working_days_open": 7,
+    "working_days_open": 8,
     "e2e_issues": [
       "92"
     ]
@@ -216,7 +267,7 @@
     "author": "cui_jiahao",
     "web_url": "https://gitcode.com/cann/triton-inference-server-ge-backend/merge_requests/71",
     "labels": [],
-    "working_days_open": 11,
+    "working_days_open": 12,
     "e2e_issues": []
   },
   {
@@ -234,7 +285,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 12,
+    "working_days_open": 13,
     "e2e_issues": [
       "91"
     ]
@@ -254,7 +305,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 12,
+    "working_days_open": 13,
     "e2e_issues": [
       "90"
     ]
@@ -275,7 +326,7 @@
       "ci-pipeline-passed",
       "stat/needs-squash"
     ],
-    "working_days_open": 14,
+    "working_days_open": 15,
     "e2e_issues": []
   },
   {
@@ -293,7 +344,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 17,
+    "working_days_open": 18,
     "e2e_issues": [
       "87"
     ]
@@ -315,7 +366,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 18,
+    "working_days_open": 19,
     "e2e_issues": [
       "85"
     ]
@@ -335,7 +386,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 19,
+    "working_days_open": 20,
     "e2e_issues": [
       "83"
     ]
@@ -358,7 +409,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 22,
+    "working_days_open": 23,
     "e2e_issues": [
       "89"
     ]
@@ -378,7 +429,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 22,
+    "working_days_open": 23,
     "e2e_issues": [
       "79"
     ]
@@ -398,7 +449,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 22,
+    "working_days_open": 23,
     "e2e_issues": []
   },
   {
@@ -418,7 +469,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 23,
+    "working_days_open": 24,
     "e2e_issues": [
       "78"
     ]
@@ -440,7 +491,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 24,
+    "working_days_open": 25,
     "e2e_issues": []
   },
   {
@@ -458,7 +509,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 24,
+    "working_days_open": 25,
     "e2e_issues": []
   },
   {
@@ -477,7 +528,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 27,
+    "working_days_open": 28,
     "e2e_issues": []
   },
   {
@@ -498,7 +549,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 27,
+    "working_days_open": 28,
     "e2e_issues": [
       "77",
       "76",
@@ -520,7 +571,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 27,
+    "working_days_open": 28,
     "e2e_issues": []
   },
   {
@@ -541,7 +592,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 27,
+    "working_days_open": 28,
     "e2e_issues": [
       "73"
     ]
@@ -561,7 +612,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 28,
+    "working_days_open": 29,
     "e2e_issues": []
   },
   {
@@ -579,7 +630,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 30,
+    "working_days_open": 31,
     "e2e_issues": [
       "71"
     ]
@@ -601,7 +652,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 31,
+    "working_days_open": 32,
     "e2e_issues": [
       "70"
     ]
@@ -623,7 +674,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 33,
+    "working_days_open": 34,
     "e2e_issues": [
       "69"
     ]
@@ -645,7 +696,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 34,
+    "working_days_open": 35,
     "e2e_issues": [
       "56"
     ]
@@ -667,7 +718,7 @@
       "ci-pipeline-passed",
       "approved"
     ],
-    "working_days_open": 36,
+    "working_days_open": 37,
     "e2e_issues": [
       "43"
     ]
@@ -690,7 +741,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 47,
+    "working_days_open": 48,
     "e2e_issues": []
   },
   {
@@ -711,7 +762,7 @@
       "approved",
       "stat/needs-squash"
     ],
-    "working_days_open": 51,
+    "working_days_open": 52,
     "e2e_issues": []
   },
   {
@@ -728,7 +779,7 @@
     "labels": [
       "cann-cla/no"
     ],
-    "working_days_open": 52,
+    "working_days_open": 53,
     "e2e_issues": []
   },
   {
@@ -746,7 +797,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 55,
+    "working_days_open": 56,
     "e2e_issues": [
       "66"
     ]
@@ -766,7 +817,7 @@
       "ci-pipeline-passed",
       "cann-cla/yes"
     ],
-    "working_days_open": 55,
+    "working_days_open": 56,
     "e2e_issues": [
       "65"
     ]
@@ -787,7 +838,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 55,
+    "working_days_open": 56,
     "e2e_issues": [
       "64"
     ]
@@ -808,7 +859,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 56,
+    "working_days_open": 57,
     "e2e_issues": [
       "63"
     ]
@@ -829,7 +880,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 57,
+    "working_days_open": 58,
     "e2e_issues": []
   },
   {
@@ -847,7 +898,7 @@
       "cann-cla/yes",
       "stat/needs-squash"
     ],
-    "working_days_open": 58,
+    "working_days_open": 59,
     "e2e_issues": []
   },
   {
@@ -864,7 +915,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 59,
+    "working_days_open": 60,
     "e2e_issues": []
   },
   {
@@ -883,7 +934,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": [
       "41"
     ]
@@ -904,7 +955,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": [
       "62"
     ]
@@ -925,7 +976,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": [
       "61"
     ]
@@ -946,7 +997,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": [
       "60"
     ]
@@ -967,7 +1018,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": [
       "58"
     ]
@@ -989,7 +1040,7 @@
       "lgtm",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": [
       "57"
     ]
@@ -1010,7 +1061,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": [
       "35"
     ]
@@ -1031,7 +1082,7 @@
       "approved",
       "cann-cla/yes"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": [
       "36"
     ]
@@ -1052,7 +1103,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": [
       "34"
     ]
@@ -1073,7 +1124,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": [
       "56"
     ]
@@ -1094,7 +1145,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": [
       "55"
     ]
@@ -1113,7 +1164,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": []
   },
   {
@@ -1132,7 +1183,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 60,
+    "working_days_open": 61,
     "e2e_issues": [
       "54"
     ]
@@ -1154,7 +1205,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 61,
+    "working_days_open": 62,
     "e2e_issues": [
       "53"
     ]
@@ -1175,7 +1226,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 61,
+    "working_days_open": 62,
     "e2e_issues": [
       "52"
     ]
@@ -1196,7 +1247,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 63,
+    "working_days_open": 64,
     "e2e_issues": [
       "50",
       "42"
@@ -1218,7 +1269,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 63,
+    "working_days_open": 64,
     "e2e_issues": [
       "49"
     ]
@@ -1239,7 +1290,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 64,
+    "working_days_open": 65,
     "e2e_issues": [
       "48"
     ]
@@ -1261,7 +1312,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 67,
+    "working_days_open": 68,
     "e2e_issues": []
   },
   {
@@ -1281,7 +1332,7 @@
       "lgtm",
       "stat/needs-squash"
     ],
-    "working_days_open": 68,
+    "working_days_open": 69,
     "e2e_issues": []
   },
   {
@@ -1300,7 +1351,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 74,
+    "working_days_open": 75,
     "e2e_issues": []
   },
   {
@@ -1319,7 +1370,7 @@
       "lgtm",
       "approved"
     ],
-    "working_days_open": 88,
+    "working_days_open": 89,
     "e2e_issues": [
       "44"
     ]
@@ -1341,7 +1392,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 103,
+    "working_days_open": 104,
     "e2e_issues": []
   },
   {
@@ -1360,7 +1411,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 135,
+    "working_days_open": 136,
     "e2e_issues": []
   },
   {
@@ -1377,7 +1428,7 @@
     "labels": [
       "cann-cla/no"
     ],
-    "working_days_open": 135,
+    "working_days_open": 136,
     "e2e_issues": []
   },
   {
@@ -1398,7 +1449,7 @@
       "ci-pipeline-passed",
       "lgtm"
     ],
-    "working_days_open": 179,
+    "working_days_open": 180,
     "e2e_issues": [
       "22"
     ]
@@ -1421,7 +1472,7 @@
       "cann-cla/yes",
       "ci-pipeline-passed"
     ],
-    "working_days_open": 209,
+    "working_days_open": 210,
     "e2e_issues": [
       "18"
     ]
@@ -1444,7 +1495,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 228,
+    "working_days_open": 229,
     "e2e_issues": []
   },
   {
@@ -1462,7 +1513,7 @@
       "cann-cla/yes",
       "ci-pipeline-failed"
     ],
-    "working_days_open": 232,
+    "working_days_open": 233,
     "e2e_issues": []
   },
   {
@@ -1482,7 +1533,7 @@
       "stat/needs-squash",
       "cann-cla/yes"
     ],
-    "working_days_open": 238,
+    "working_days_open": 239,
     "e2e_issues": []
   },
   {
@@ -1502,7 +1553,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 241,
+    "working_days_open": 242,
     "e2e_issues": []
   },
   {
@@ -1521,7 +1572,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 245,
+    "working_days_open": 246,
     "e2e_issues": []
   },
   {
@@ -1541,7 +1592,7 @@
       "stat/needs-squash",
       "lgtm"
     ],
-    "working_days_open": 248,
+    "working_days_open": 249,
     "e2e_issues": []
   },
   {
@@ -1561,7 +1612,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 252,
+    "working_days_open": 253,
     "e2e_issues": [
       "2"
     ]
@@ -1583,7 +1634,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 254,
+    "working_days_open": 255,
     "e2e_issues": [
       "1"
     ]
@@ -1604,7 +1655,7 @@
       "approved",
       "lgtm"
     ],
-    "working_days_open": 263,
+    "working_days_open": 264,
     "e2e_issues": []
   },
   {
@@ -1623,7 +1674,7 @@
       "lgtm",
       "cann-cla/yes"
     ],
-    "working_days_open": 265,
+    "working_days_open": 266,
     "e2e_issues": []
   },
   {
@@ -1640,7 +1691,7 @@
     "labels": [
       "cann-cla/yes"
     ],
-    "working_days_open": 268,
+    "working_days_open": 269,
     "e2e_issues": []
   }
 ]

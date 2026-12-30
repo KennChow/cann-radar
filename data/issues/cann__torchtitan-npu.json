@@ -1,5 +1,59 @@
 [
   {
+    "iid": "279",
+    "state": "opened",
+    "created_at": "2026-12-30",
+    "closed_at": "",
+    "author": "weijiapan",
+    "author_id": "69a7e3be1c5938398548d825",
+    "title": "[Bug-Report|缺陷反馈]: lite_actions runner._run_phases 环境变量合并顺序导致 LITE_CI_* 动态端口与 MODULE/CONFIG/CKPT 被外部环境覆盖",
+    "labels": [],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "weijiapan"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/279",
+    "working_days_open": 1
+  },
+  {
+    "iid": "278",
+    "state": "opened",
+    "created_at": "2026-12-30",
+    "closed_at": "",
+    "author": "weijiapan",
+    "author_id": "69a7e3be1c5938398548d825",
+    "title": "[Bug-Report|缺陷反馈]: grad_clip._finish_norm 将 ready 事件错误记录在 compute_stream 而非 caller 流上",
+    "labels": [],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "weijiapan"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/278",
+    "working_days_open": 1
+  },
+  {
+    "iid": "277",
+    "state": "opened",
+    "created_at": "2026-12-30",
+    "closed_at": "",
+    "author": "weijiapan",
+    "author_id": "69a7e3be1c5938398548d825",
+    "title": "[Bug-Report|缺陷反馈]: loss_compare.compare_metric 在非有限 baseline 值下产生 NaN 相对误差并遗漏 max_re/mean_re 失败判定",
+    "labels": [],
+    "issue_type": "缺陷",
+    "issue_state": "待办的",
+    "assignees": [
+      "weijiapan"
+    ],
+    "user_notes_count": 2,
+    "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/277",
+    "working_days_open": 1
+  },
+  {
     "iid": "276",
     "state": "opened",
     "created_at": "2026-12-29",
@@ -16,9 +70,9 @@
     "assignees": [
       "hitwdy"
     ],
-    "user_notes_count": 1,
+    "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/276",
-    "working_days_open": 1
+    "working_days_open": 2
   },
   {
     "iid": "275",
@@ -37,7 +91,7 @@
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/275",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "274",
@@ -55,7 +109,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/274",
-    "working_days_open": 3
+    "working_days_open": 4
   },
   {
     "iid": "273",
@@ -73,7 +127,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/273",
-    "working_days_open": 5
+    "working_days_open": 6
   },
   {
     "iid": "272",
@@ -91,7 +145,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/272",
-    "working_days_open": 6
+    "working_days_open": 7
   },
   {
     "iid": "271",
@@ -112,7 +166,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/271",
-    "working_days_open": 6
+    "working_days_open": 7
   },
   {
     "iid": "270",
@@ -130,7 +184,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/270",
-    "working_days_open": 7
+    "working_days_open": 8
   },
   {
     "iid": "269",
@@ -148,7 +202,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/269",
-    "working_days_open": 7
+    "working_days_open": 8
   },
   {
     "iid": "268",
@@ -168,7 +222,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/268",
-    "working_days_open": 7
+    "working_days_open": 8
   },
   {
     "iid": "267",
@@ -189,7 +243,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/267",
-    "working_days_open": 7
+    "working_days_open": 8
   },
   {
     "iid": "266",
@@ -210,7 +264,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/266",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "265",
@@ -231,7 +285,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/265",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "264",
@@ -252,7 +306,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/264",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "263",
@@ -273,7 +327,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/263",
-    "working_days_open": 8
+    "working_days_open": 9
   },
   {
     "iid": "262",
@@ -294,7 +348,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/262",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "261",
@@ -312,7 +366,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/261",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "260",
@@ -330,7 +384,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/260",
-    "working_days_open": 9
+    "working_days_open": 10
   },
   {
     "iid": "259",
@@ -350,7 +404,7 @@
     ],
     "user_notes_count": 7,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/259",
-    "working_days_open": 11
+    "working_days_open": 12
   },
   {
     "iid": "258",
@@ -370,7 +424,7 @@
     ],
     "user_notes_count": 6,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/258",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "257",
@@ -391,7 +445,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/257",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "256",
@@ -411,7 +465,7 @@
     ],
     "user_notes_count": 6,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/256",
-    "working_days_open": 12
+    "working_days_open": 13
   },
   {
     "iid": "255",
@@ -429,7 +483,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/255",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "254",
@@ -449,7 +503,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/254",
-    "working_days_open": 13
+    "working_days_open": 14
   },
   {
     "iid": "253",
@@ -469,7 +523,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/253",
-    "working_days_open": 14
+    "working_days_open": 15
   },
   {
     "iid": "252",
@@ -489,7 +543,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/252",
-    "working_days_open": 16
+    "working_days_open": 17
   },
   {
     "iid": "251",
@@ -509,7 +563,7 @@
     ],
     "user_notes_count": 9,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/251",
-    "working_days_open": 17
+    "working_days_open": 18
   },
   {
     "iid": "250",
@@ -527,7 +581,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/250",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "249",
@@ -547,7 +601,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/249",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "248",
@@ -568,7 +622,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/248",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "247",
@@ -589,7 +643,7 @@
     ],
     "user_notes_count": 8,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/247",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "246",
@@ -610,7 +664,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/246",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "245",
@@ -631,7 +685,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/245",
-    "working_days_open": 18
+    "working_days_open": 19
   },
   {
     "iid": "244",
@@ -651,7 +705,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/244",
-    "working_days_open": 19
+    "working_days_open": 20
   },
   {
     "iid": "243",
@@ -669,7 +723,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/243",
-    "working_days_open": 19
+    "working_days_open": 20
   },
   {
     "iid": "242",
@@ -689,7 +743,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/242",
-    "working_days_open": 20
+    "working_days_open": 21
   },
   {
     "iid": "241",
@@ -709,7 +763,7 @@
     ],
     "user_notes_count": 6,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/241",
-    "working_days_open": 20
+    "working_days_open": 21
   },
   {
     "iid": "240",
@@ -729,7 +783,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/240",
-    "working_days_open": 21
+    "working_days_open": 22
   },
   {
     "iid": "239",
@@ -750,7 +804,7 @@
     ],
     "user_notes_count": 6,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/239",
-    "working_days_open": 21
+    "working_days_open": 22
   },
   {
     "iid": "238",
@@ -769,7 +823,7 @@
     ],
     "user_notes_count": 8,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/238",
-    "working_days_open": 22
+    "working_days_open": 23
   },
   {
     "iid": "237",
@@ -787,7 +841,7 @@
     ],
     "user_notes_count": 6,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/237",
-    "working_days_open": 22
+    "working_days_open": 23
   },
   {
     "iid": "236",
@@ -805,7 +859,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/236",
-    "working_days_open": 22
+    "working_days_open": 23
   },
   {
     "iid": "235",
@@ -823,7 +877,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/235",
-    "working_days_open": 22
+    "working_days_open": 23
   },
   {
     "iid": "234",
@@ -843,7 +897,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/234",
-    "working_days_open": 22
+    "working_days_open": 23
   },
   {
     "iid": "233",
@@ -861,7 +915,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/233",
-    "working_days_open": 22
+    "working_days_open": 23
   },
   {
     "iid": "232",
@@ -881,7 +935,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/232",
-    "working_days_open": 22
+    "working_days_open": 23
   },
   {
     "iid": "231",
@@ -901,7 +955,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/231",
-    "working_days_open": 23
+    "working_days_open": 24
   },
   {
     "iid": "230",
@@ -921,7 +975,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/230",
-    "working_days_open": 23
+    "working_days_open": 24
   },
   {
     "iid": "228",
@@ -939,7 +993,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/228",
-    "working_days_open": 25
+    "working_days_open": 26
   },
   {
     "iid": "227",
@@ -957,7 +1011,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/227",
-    "working_days_open": 25
+    "working_days_open": 26
   },
   {
     "iid": "226",
@@ -978,7 +1032,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/226",
-    "working_days_open": 26
+    "working_days_open": 27
   },
   {
     "iid": "225",
@@ -999,7 +1053,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/225",
-    "working_days_open": 27
+    "working_days_open": 28
   },
   {
     "iid": "224",
@@ -1019,7 +1073,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/224",
-    "working_days_open": 27
+    "working_days_open": 28
   },
   {
     "iid": "223",
@@ -1039,7 +1093,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/223",
-    "working_days_open": 27
+    "working_days_open": 28
   },
   {
     "iid": "222",
@@ -1059,7 +1113,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/222",
-    "working_days_open": 27
+    "working_days_open": 28
   },
   {
     "iid": "221",
@@ -1080,7 +1134,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/221",
-    "working_days_open": 27
+    "working_days_open": 28
   },
   {
     "iid": "220",
@@ -1101,7 +1155,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/220",
-    "working_days_open": 27
+    "working_days_open": 28
   },
   {
     "iid": "219",
@@ -1121,7 +1175,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/219",
-    "working_days_open": 27
+    "working_days_open": 28
   },
   {
     "iid": "218",
@@ -1141,7 +1195,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/218",
-    "working_days_open": 29
+    "working_days_open": 30
   },
   {
     "iid": "217",
@@ -1161,7 +1215,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/217",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "216",
@@ -1181,7 +1235,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/216",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "215",
@@ -1201,7 +1255,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/215",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "214",
@@ -1221,7 +1275,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/214",
-    "working_days_open": 31
+    "working_days_open": 32
   },
   {
     "iid": "213",
@@ -1241,7 +1295,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/213",
-    "working_days_open": 32
+    "working_days_open": 33
   },
   {
     "iid": "212",
@@ -1261,7 +1315,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/212",
-    "working_days_open": 32
+    "working_days_open": 33
   },
   {
     "iid": "211",
@@ -1281,7 +1335,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/211",
-    "working_days_open": 32
+    "working_days_open": 33
   },
   {
     "iid": "210",
@@ -1301,7 +1355,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/210",
-    "working_days_open": 32
+    "working_days_open": 33
   },
   {
     "iid": "209",
@@ -1321,7 +1375,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/209",
-    "working_days_open": 32
+    "working_days_open": 33
   },
   {
     "iid": "208",
@@ -1341,7 +1395,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/208",
-    "working_days_open": 33
+    "working_days_open": 34
   },
   {
     "iid": "207",
@@ -1361,7 +1415,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/207",
-    "working_days_open": 34
+    "working_days_open": 35
   },
   {
     "iid": "206",
@@ -1377,7 +1431,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/206",
-    "working_days_open": 36
+    "working_days_open": 37
   },
   {
     "iid": "205",
@@ -1397,7 +1451,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/205",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "204",
@@ -1415,7 +1469,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/204",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "203",
@@ -1436,7 +1490,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/203",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "202",
@@ -1457,7 +1511,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/202",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "201",
@@ -1478,7 +1532,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/201",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "200",
@@ -1499,7 +1553,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/200",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "199",
@@ -1520,7 +1574,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/199",
-    "working_days_open": 37
+    "working_days_open": 38
   },
   {
     "iid": "198",
@@ -1538,7 +1592,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/198",
-    "working_days_open": 41
+    "working_days_open": 42
   },
   {
     "iid": "193",
@@ -1558,7 +1612,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/193",
-    "working_days_open": 42
+    "working_days_open": 43
   },
   {
     "iid": "192",
@@ -1577,7 +1631,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/192",
-    "working_days_open": 42
+    "working_days_open": 43
   },
   {
     "iid": "191",
@@ -1595,7 +1649,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/191",
-    "working_days_open": 42
+    "working_days_open": 43
   },
   {
     "iid": "190",
@@ -1615,7 +1669,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/190",
-    "working_days_open": 42
+    "working_days_open": 43
   },
   {
     "iid": "189",
@@ -1633,7 +1687,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/189",
-    "working_days_open": 42
+    "working_days_open": 43
   },
   {
     "iid": "188",
@@ -1651,7 +1705,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/188",
-    "working_days_open": 43
+    "working_days_open": 44
   },
   {
     "iid": "187",
@@ -1671,7 +1725,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/187",
-    "working_days_open": 43
+    "working_days_open": 44
   },
   {
     "iid": "186",
@@ -1691,7 +1745,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/186",
-    "working_days_open": 44
+    "working_days_open": 45
   },
   {
     "iid": "185",
@@ -1709,7 +1763,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/185",
-    "working_days_open": 44
+    "working_days_open": 45
   },
   {
     "iid": "184",
@@ -1727,7 +1781,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/184",
-    "working_days_open": 44
+    "working_days_open": 45
   },
   {
     "iid": "183",
@@ -1746,7 +1800,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/183",
-    "working_days_open": 44
+    "working_days_open": 45
   },
   {
     "iid": "182",
@@ -1767,7 +1821,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/182",
-    "working_days_open": 44
+    "working_days_open": 45
   },
   {
     "iid": "181",
@@ -1788,7 +1842,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/181",
-    "working_days_open": 44
+    "working_days_open": 45
   },
   {
     "iid": "180",
@@ -1808,7 +1862,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/180",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "179",
@@ -1829,7 +1883,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/179",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "178",
@@ -1849,7 +1903,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/178",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "177",
@@ -1869,7 +1923,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/177",
-    "working_days_open": 46
+    "working_days_open": 47
   },
   {
     "iid": "176",
@@ -1890,7 +1944,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/176",
-    "working_days_open": 47
+    "working_days_open": 48
   },
   {
     "iid": "175",
@@ -1910,7 +1964,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/175",
-    "working_days_open": 47
+    "working_days_open": 48
   },
   {
     "iid": "174",
@@ -1930,7 +1984,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/174",
-    "working_days_open": 47
+    "working_days_open": 48
   },
   {
     "iid": "173",
@@ -1950,7 +2004,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/173",
-    "working_days_open": 47
+    "working_days_open": 48
   },
   {
     "iid": "172",
@@ -1968,7 +2022,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/172",
-    "working_days_open": 48
+    "working_days_open": 49
   },
   {
     "iid": "171",
@@ -1986,7 +2040,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/171",
-    "working_days_open": 49
+    "working_days_open": 50
   },
   {
     "iid": "170",
@@ -2004,7 +2058,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/170",
-    "working_days_open": 49
+    "working_days_open": 50
   },
   {
     "iid": "169",
@@ -2024,7 +2078,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/169",
-    "working_days_open": 50
+    "working_days_open": 51
   },
   {
     "iid": "168",
@@ -2044,7 +2098,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/168",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "167",
@@ -2062,7 +2116,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/167",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "166",
@@ -2081,7 +2135,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/166",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "165",
@@ -2101,7 +2155,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/165",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "164",
@@ -2120,7 +2174,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/164",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "163",
@@ -2138,7 +2192,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/163",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "162",
@@ -2159,7 +2213,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/162",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "161",
@@ -2177,7 +2231,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/161",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "160",
@@ -2195,7 +2249,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/160",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "159",
@@ -2213,7 +2267,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/159",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "158",
@@ -2232,7 +2286,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/158",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "157",
@@ -2251,7 +2305,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/157",
-    "working_days_open": 55
+    "working_days_open": 56
   },
   {
     "iid": "156",
@@ -2269,7 +2323,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/156",
-    "working_days_open": 57
+    "working_days_open": 58
   },
   {
     "iid": "155",
@@ -2290,7 +2344,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/155",
-    "working_days_open": 57
+    "working_days_open": 58
   },
   {
     "iid": "154",
@@ -2310,7 +2364,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/154",
-    "working_days_open": 57
+    "working_days_open": 58
   },
   {
     "iid": "153",
@@ -2331,7 +2385,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/153",
-    "working_days_open": 57
+    "working_days_open": 58
   },
   {
     "iid": "152",
@@ -2349,7 +2403,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/152",
-    "working_days_open": 59
+    "working_days_open": 60
   },
   {
     "iid": "151",
@@ -2367,7 +2421,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/151",
-    "working_days_open": 59
+    "working_days_open": 60
   },
   {
     "iid": "149",
@@ -2387,7 +2441,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/149",
-    "working_days_open": 60
+    "working_days_open": 61
   },
   {
     "iid": "148",
@@ -2407,7 +2461,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/148",
-    "working_days_open": 60
+    "working_days_open": 61
   },
   {
     "iid": "147",
@@ -2428,7 +2482,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/147",
-    "working_days_open": 60
+    "working_days_open": 61
   },
   {
     "iid": "146",
@@ -2449,7 +2503,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/146",
-    "working_days_open": 60
+    "working_days_open": 61
   },
   {
     "iid": "145",
@@ -2470,7 +2524,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/145",
-    "working_days_open": 60
+    "working_days_open": 61
   },
   {
     "iid": "144",
@@ -2490,7 +2544,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/144",
-    "working_days_open": 60
+    "working_days_open": 61
   },
   {
     "iid": "143",
@@ -2510,7 +2564,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/143",
-    "working_days_open": 60
+    "working_days_open": 61
   },
   {
     "iid": "142",
@@ -2528,7 +2582,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/142",
-    "working_days_open": 61
+    "working_days_open": 62
   },
   {
     "iid": "141",
@@ -2546,7 +2600,7 @@
     ],
     "user_notes_count": 14,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/141",
-    "working_days_open": 61
+    "working_days_open": 62
   },
   {
     "iid": "140",
@@ -2564,7 +2618,7 @@
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/140",
-    "working_days_open": 62
+    "working_days_open": 63
   },
   {
     "iid": "138",
@@ -2580,7 +2634,7 @@
     "assignees": [],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/138",
-    "working_days_open": 63
+    "working_days_open": 64
   },
   {
     "iid": "137",
@@ -2598,7 +2652,7 @@
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/137",
-    "working_days_open": 64
+    "working_days_open": 65
   },
   {
     "iid": "136",
@@ -2616,7 +2670,7 @@
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/136",
-    "working_days_open": 64
+    "working_days_open": 65
   },
   {
     "iid": "135",
@@ -2634,7 +2688,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/135",
-    "working_days_open": 64
+    "working_days_open": 65
   },
   {
     "iid": "134",
@@ -2650,7 +2704,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/134",
-    "working_days_open": 64
+    "working_days_open": 65
   },
   {
     "iid": "133",
@@ -2671,7 +2725,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/133",
-    "working_days_open": 64
+    "working_days_open": 65
   },
   {
     "iid": "132",
@@ -2689,7 +2743,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/132",
-    "working_days_open": 65
+    "working_days_open": 66
   },
   {
     "iid": "131",
@@ -2707,7 +2761,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/131",
-    "working_days_open": 65
+    "working_days_open": 66
   },
   {
     "iid": "130",
@@ -2725,7 +2779,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/130",
-    "working_days_open": 65
+    "working_days_open": 66
   },
   {
     "iid": "129",
@@ -2743,7 +2797,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/129",
-    "working_days_open": 65
+    "working_days_open": 66
   },
   {
     "iid": "128",
@@ -2761,7 +2815,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/128",
-    "working_days_open": 65
+    "working_days_open": 66
   },
   {
     "iid": "127",
@@ -2779,7 +2833,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/127",
-    "working_days_open": 65
+    "working_days_open": 66
   },
   {
     "iid": "126",
@@ -2797,7 +2851,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/126",
-    "working_days_open": 65
+    "working_days_open": 66
   },
   {
     "iid": "125",
@@ -2815,7 +2869,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/125",
-    "working_days_open": 66
+    "working_days_open": 67
   },
   {
     "iid": "124",
@@ -2835,7 +2889,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/124",
-    "working_days_open": 68
+    "working_days_open": 69
   },
   {
     "iid": "123",
@@ -2855,7 +2909,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/123",
-    "working_days_open": 68
+    "working_days_open": 69
   },
   {
     "iid": "122",
@@ -2876,7 +2930,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/122",
-    "working_days_open": 68
+    "working_days_open": 69
   },
   {
     "iid": "121",
@@ -2896,7 +2950,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/121",
-    "working_days_open": 68
+    "working_days_open": 69
   },
   {
     "iid": "120",
@@ -2917,7 +2971,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/120",
-    "working_days_open": 68
+    "working_days_open": 69
   },
   {
     "iid": "119",
@@ -2935,7 +2989,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/119",
-    "working_days_open": 72
+    "working_days_open": 73
   },
   {
     "iid": "118",
@@ -2955,7 +3009,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/118",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "117",
@@ -2975,7 +3029,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/117",
-    "working_days_open": 76
+    "working_days_open": 77
   },
   {
     "iid": "116",
@@ -2995,7 +3049,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/116",
-    "working_days_open": 80
+    "working_days_open": 81
   },
   {
     "iid": "115",
@@ -3013,7 +3067,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/115",
-    "working_days_open": 80
+    "working_days_open": 81
   },
   {
     "iid": "114",
@@ -3033,7 +3087,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/114",
-    "working_days_open": 80
+    "working_days_open": 81
   },
   {
     "iid": "113",
@@ -3053,7 +3107,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/113",
-    "working_days_open": 80
+    "working_days_open": 81
   },
   {
     "iid": "112",
@@ -3071,7 +3125,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/112",
-    "working_days_open": 82
+    "working_days_open": 83
   },
   {
     "iid": "111",
@@ -3089,7 +3143,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/111",
-    "working_days_open": 82
+    "working_days_open": 83
   },
   {
     "iid": "110",
@@ -3107,7 +3161,7 @@
     ],
     "user_notes_count": 8,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/110",
-    "working_days_open": 82
+    "working_days_open": 83
   },
   {
     "iid": "109",
@@ -3123,7 +3177,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/109",
-    "working_days_open": 86
+    "working_days_open": 87
   },
   {
     "iid": "108",
@@ -3139,7 +3193,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/108",
-    "working_days_open": 88
+    "working_days_open": 89
   },
   {
     "iid": "107",
@@ -3155,7 +3209,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/107",
-    "working_days_open": 88
+    "working_days_open": 89
   },
   {
     "iid": "106",
@@ -3175,7 +3229,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/106",
-    "working_days_open": 90
+    "working_days_open": 91
   },
   {
     "iid": "105",
@@ -3195,7 +3249,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/105",
-    "working_days_open": 90
+    "working_days_open": 91
   },
   {
     "iid": "104",
@@ -3213,7 +3267,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/104",
-    "working_days_open": 93
+    "working_days_open": 94
   },
   {
     "iid": "103",
@@ -3233,7 +3287,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/103",
-    "working_days_open": 94
+    "working_days_open": 95
   },
   {
     "iid": "102",
@@ -3251,7 +3305,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/102",
-    "working_days_open": 95
+    "working_days_open": 96
   },
   {
     "iid": "101",
@@ -3269,7 +3323,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/101",
-    "working_days_open": 98
+    "working_days_open": 99
   },
   {
     "iid": "100",
@@ -3288,7 +3342,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/100",
-    "working_days_open": 98
+    "working_days_open": 99
   },
   {
     "iid": "99",
@@ -3308,7 +3362,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/99",
-    "working_days_open": 98
+    "working_days_open": 99
   },
   {
     "iid": "98",
@@ -3326,7 +3380,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/98",
-    "working_days_open": 100
+    "working_days_open": 101
   },
   {
     "iid": "96",
@@ -3346,7 +3400,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/96",
-    "working_days_open": 100
+    "working_days_open": 101
   },
   {
     "iid": "95",
@@ -3367,7 +3421,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/95",
-    "working_days_open": 100
+    "working_days_open": 101
   },
   {
     "iid": "94",
@@ -3387,7 +3441,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/94",
-    "working_days_open": 101
+    "working_days_open": 102
   },
   {
     "iid": "93",
@@ -3407,7 +3461,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/93",
-    "working_days_open": 101
+    "working_days_open": 102
   },
   {
     "iid": "92",
@@ -3427,7 +3481,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/92",
-    "working_days_open": 104
+    "working_days_open": 105
   },
   {
     "iid": "91",
@@ -3447,7 +3501,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/91",
-    "working_days_open": 105
+    "working_days_open": 106
   },
   {
     "iid": "90",
@@ -3465,7 +3519,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/90",
-    "working_days_open": 110
+    "working_days_open": 111
   },
   {
     "iid": "89",
@@ -3485,7 +3539,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/89",
-    "working_days_open": 111
+    "working_days_open": 112
   },
   {
     "iid": "88",
@@ -3504,7 +3558,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/88",
-    "working_days_open": 112
+    "working_days_open": 113
   },
   {
     "iid": "87",
@@ -3524,7 +3578,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/87",
-    "working_days_open": 113
+    "working_days_open": 114
   },
   {
     "iid": "86",
@@ -3544,7 +3598,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/86",
-    "working_days_open": 113
+    "working_days_open": 114
   },
   {
     "iid": "85",
@@ -3565,7 +3619,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/85",
-    "working_days_open": 114
+    "working_days_open": 115
   },
   {
     "iid": "84",
@@ -3586,7 +3640,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/84",
-    "working_days_open": 115
+    "working_days_open": 116
   },
   {
     "iid": "83",
@@ -3606,7 +3660,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/83",
-    "working_days_open": 116
+    "working_days_open": 117
   },
   {
     "iid": "82",
@@ -3626,7 +3680,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/82",
-    "working_days_open": 117
+    "working_days_open": 118
   },
   {
     "iid": "81",
@@ -3646,7 +3700,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/81",
-    "working_days_open": 117
+    "working_days_open": 118
   },
   {
     "iid": "80",
@@ -3666,7 +3720,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/80",
-    "working_days_open": 117
+    "working_days_open": 118
   },
   {
     "iid": "79",
@@ -3687,7 +3741,7 @@
     ],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/79",
-    "working_days_open": 117
+    "working_days_open": 118
   },
   {
     "iid": "78",
@@ -3705,7 +3759,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/78",
-    "working_days_open": 118
+    "working_days_open": 119
   },
   {
     "iid": "77",
@@ -3725,7 +3779,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/77",
-    "working_days_open": 118
+    "working_days_open": 119
   },
   {
     "iid": "76",
@@ -3746,7 +3800,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/76",
-    "working_days_open": 119
+    "working_days_open": 120
   },
   {
     "iid": "75",
@@ -3766,7 +3820,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/75",
-    "working_days_open": 120
+    "working_days_open": 121
   },
   {
     "iid": "74",
@@ -3786,7 +3840,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/74",
-    "working_days_open": 121
+    "working_days_open": 122
   },
   {
     "iid": "73",
@@ -3806,7 +3860,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/73",
-    "working_days_open": 124
+    "working_days_open": 125
   },
   {
     "iid": "72",
@@ -3827,7 +3881,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/72",
-    "working_days_open": 124
+    "working_days_open": 125
   },
   {
     "iid": "71",
@@ -3847,7 +3901,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/71",
-    "working_days_open": 124
+    "working_days_open": 125
   },
   {
     "iid": "70",
@@ -3865,7 +3919,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/70",
-    "working_days_open": 125
+    "working_days_open": 126
   },
   {
     "iid": "69",
@@ -3883,7 +3937,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/69",
-    "working_days_open": 126
+    "working_days_open": 127
   },
   {
     "iid": "68",
@@ -3903,7 +3957,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/68",
-    "working_days_open": 126
+    "working_days_open": 127
   },
   {
     "iid": "67",
@@ -3924,7 +3978,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/67",
-    "working_days_open": 128
+    "working_days_open": 129
   },
   {
     "iid": "66",
@@ -3943,7 +3997,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/66",
-    "working_days_open": 128
+    "working_days_open": 129
   },
   {
     "iid": "65",
@@ -3959,7 +4013,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/65",
-    "working_days_open": 128
+    "working_days_open": 129
   },
   {
     "iid": "64",
@@ -3977,7 +4031,7 @@
     "assignees": [],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/64",
-    "working_days_open": 129
+    "working_days_open": 130
   },
   {
     "iid": "63",
@@ -3998,7 +4052,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/63",
-    "working_days_open": 129
+    "working_days_open": 130
   },
   {
     "iid": "62",
@@ -4018,7 +4072,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/62",
-    "working_days_open": 129
+    "working_days_open": 130
   },
   {
     "iid": "61",
@@ -4039,7 +4093,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/61",
-    "working_days_open": 129
+    "working_days_open": 130
   },
   {
     "iid": "60",
@@ -4059,7 +4113,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/60",
-    "working_days_open": 129
+    "working_days_open": 130
   },
   {
     "iid": "59",
@@ -4080,7 +4134,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/59",
-    "working_days_open": 129
+    "working_days_open": 130
   },
   {
     "iid": "58",
@@ -4100,7 +4154,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/58",
-    "working_days_open": 136
+    "working_days_open": 137
   },
   {
     "iid": "57",
@@ -4119,7 +4173,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/57",
-    "working_days_open": 139
+    "working_days_open": 140
   },
   {
     "iid": "56",
@@ -4137,7 +4191,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/56",
-    "working_days_open": 139
+    "working_days_open": 140
   },
   {
     "iid": "55",
@@ -4157,7 +4211,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/55",
-    "working_days_open": 141
+    "working_days_open": 142
   },
   {
     "iid": "54",
@@ -4177,7 +4231,7 @@
     ],
     "user_notes_count": 6,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/54",
-    "working_days_open": 141
+    "working_days_open": 142
   },
   {
     "iid": "53",
@@ -4195,7 +4249,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/53",
-    "working_days_open": 141
+    "working_days_open": 142
   },
   {
     "iid": "52",
@@ -4216,7 +4270,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/52",
-    "working_days_open": 143
+    "working_days_open": 144
   },
   {
     "iid": "51",
@@ -4232,7 +4286,7 @@
     "assignees": [],
     "user_notes_count": 10,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/51",
-    "working_days_open": 143
+    "working_days_open": 144
   },
   {
     "iid": "50",
@@ -4248,7 +4302,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/50",
-    "working_days_open": 143
+    "working_days_open": 144
   },
   {
     "iid": "49",
@@ -4267,7 +4321,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/49",
-    "working_days_open": 144
+    "working_days_open": 145
   },
   {
     "iid": "48",
@@ -4283,7 +4337,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/48",
-    "working_days_open": 144
+    "working_days_open": 145
   },
   {
     "iid": "47",
@@ -4303,7 +4357,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/47",
-    "working_days_open": 146
+    "working_days_open": 147
   },
   {
     "iid": "46",
@@ -4321,7 +4375,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/46",
-    "working_days_open": 146
+    "working_days_open": 147
   },
   {
     "iid": "45",
@@ -4341,7 +4395,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/45",
-    "working_days_open": 146
+    "working_days_open": 147
   },
   {
     "iid": "44",
@@ -4357,7 +4411,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/44",
-    "working_days_open": 147
+    "working_days_open": 148
   },
   {
     "iid": "43",
@@ -4377,7 +4431,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/43",
-    "working_days_open": 147
+    "working_days_open": 148
   },
   {
     "iid": "42",
@@ -4397,7 +4451,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/42",
-    "working_days_open": 148
+    "working_days_open": 149
   },
   {
     "iid": "41",
@@ -4415,7 +4469,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/41",
-    "working_days_open": 148
+    "working_days_open": 149
   },
   {
     "iid": "40",
@@ -4436,7 +4490,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/40",
-    "working_days_open": 149
+    "working_days_open": 150
   },
   {
     "iid": "39",
@@ -4452,7 +4506,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/39",
-    "working_days_open": 150
+    "working_days_open": 151
   },
   {
     "iid": "38",
@@ -4472,7 +4526,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/38",
-    "working_days_open": 151
+    "working_days_open": 152
   },
   {
     "iid": "37",
@@ -4490,7 +4544,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/37",
-    "working_days_open": 151
+    "working_days_open": 152
   },
   {
     "iid": "36",
@@ -4510,7 +4564,7 @@
     ],
     "user_notes_count": 5,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/36",
-    "working_days_open": 151
+    "working_days_open": 152
   },
   {
     "iid": "35",
@@ -4526,7 +4580,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/35",
-    "working_days_open": 152
+    "working_days_open": 153
   },
   {
     "iid": "34",
@@ -4547,7 +4601,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/34",
-    "working_days_open": 152
+    "working_days_open": 153
   },
   {
     "iid": "33",
@@ -4565,7 +4619,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/33",
-    "working_days_open": 152
+    "working_days_open": 153
   },
   {
     "iid": "32",
@@ -4583,7 +4637,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/32",
-    "working_days_open": 152
+    "working_days_open": 153
   },
   {
     "iid": "31",
@@ -4603,7 +4657,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/31",
-    "working_days_open": 154
+    "working_days_open": 155
   },
   {
     "iid": "30",
@@ -4621,7 +4675,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/30",
-    "working_days_open": 154
+    "working_days_open": 155
   },
   {
     "iid": "29",
@@ -4639,7 +4693,7 @@
     "assignees": [],
     "user_notes_count": 8,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/29",
-    "working_days_open": 154
+    "working_days_open": 155
   },
   {
     "iid": "28",
@@ -4655,7 +4709,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/28",
-    "working_days_open": 157
+    "working_days_open": 158
   },
   {
     "iid": "27",
@@ -4673,7 +4727,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/27",
-    "working_days_open": 157
+    "working_days_open": 158
   },
   {
     "iid": "26",
@@ -4691,7 +4745,7 @@
     "assignees": [],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/26",
-    "working_days_open": 158
+    "working_days_open": 159
   },
   {
     "iid": "25",
@@ -4712,7 +4766,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/25",
-    "working_days_open": 160
+    "working_days_open": 161
   },
   {
     "iid": "24",
@@ -4730,7 +4784,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/24",
-    "working_days_open": 161
+    "working_days_open": 162
   },
   {
     "iid": "23",
@@ -4748,7 +4802,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/23",
-    "working_days_open": 161
+    "working_days_open": 162
   },
   {
     "iid": "22",
@@ -4764,7 +4818,7 @@
     "assignees": [],
     "user_notes_count": 3,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/22",
-    "working_days_open": 162
+    "working_days_open": 163
   },
   {
     "iid": "21",
@@ -4785,7 +4839,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/21",
-    "working_days_open": 162
+    "working_days_open": 163
   },
   {
     "iid": "20",
@@ -4805,7 +4859,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/20",
-    "working_days_open": 162
+    "working_days_open": 163
   },
   {
     "iid": "19",
@@ -4821,7 +4875,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/19",
-    "working_days_open": 163
+    "working_days_open": 164
   },
   {
     "iid": "18",
@@ -4839,7 +4893,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/18",
-    "working_days_open": 163
+    "working_days_open": 164
   },
   {
     "iid": "17",
@@ -4860,7 +4914,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/17",
-    "working_days_open": 164
+    "working_days_open": 165
   },
   {
     "iid": "16",
@@ -4880,7 +4934,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/16",
-    "working_days_open": 167
+    "working_days_open": 168
   },
   {
     "iid": "15",
@@ -4900,7 +4954,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/15",
-    "working_days_open": 169
+    "working_days_open": 170
   },
   {
     "iid": "14",
@@ -4922,7 +4976,7 @@
     ],
     "user_notes_count": 4,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/14",
-    "working_days_open": 169
+    "working_days_open": 170
   },
   {
     "iid": "13",
@@ -4942,7 +4996,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/13",
-    "working_days_open": 169
+    "working_days_open": 170
   },
   {
     "iid": "12",
@@ -4962,7 +5016,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/12",
-    "working_days_open": 169
+    "working_days_open": 170
   },
   {
     "iid": "11",
@@ -4982,7 +5036,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/11",
-    "working_days_open": 169
+    "working_days_open": 170
   },
   {
     "iid": "10",
@@ -5002,7 +5056,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/10",
-    "working_days_open": 169
+    "working_days_open": 170
   },
   {
     "iid": "9",
@@ -5020,7 +5074,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/9",
-    "working_days_open": 170
+    "working_days_open": 171
   },
   {
     "iid": "8",
@@ -5040,7 +5094,7 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/8",
-    "working_days_open": 170
+    "working_days_open": 171
   },
   {
     "iid": "7",
@@ -5058,7 +5112,7 @@
     ],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/7",
-    "working_days_open": 171
+    "working_days_open": 172
   },
   {
     "iid": "6",
@@ -5079,7 +5133,7 @@
     ],
     "user_notes_count": 2,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/6",
-    "working_days_open": 172
+    "working_days_open": 173
   },
   {
     "iid": "5",
@@ -5097,7 +5151,7 @@
     "assignees": [],
     "user_notes_count": 0,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/5",
-    "working_days_open": 182
+    "working_days_open": 183
   },
   {
     "iid": "4",
@@ -5113,7 +5167,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/4",
-    "working_days_open": 216
+    "working_days_open": 217
   },
   {
     "iid": "3",
@@ -5131,7 +5185,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/3",
-    "working_days_open": 220
+    "working_days_open": 221
   },
   {
     "iid": "2",
@@ -5149,7 +5203,7 @@
     "assignees": [],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/2",
-    "working_days_open": 225
+    "working_days_open": 226
   },
   {
     "iid": "1",
@@ -5169,6 +5223,6 @@
     ],
     "user_notes_count": 1,
     "web_url": "https://gitcode.com/cann/torchtitan-npu/issues/1",
-    "working_days_open": 229
+    "working_days_open": 230
   }
 ]
