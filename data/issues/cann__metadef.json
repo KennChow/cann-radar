@@ -1,5 +1,23 @@
 [
   {
+    "iid": "479",
+    "state": "opened",
+    "created_at": "2027-01-01",
+    "closed_at": "",
+    "author": "GitCode_xixi",
+    "author_id": "6958f925023a5c422ce07b5a",
+    "title": "[Bug-Report|缺陷反馈]: base/any_value.cc 中公开接口 AnyValue::GetAddr() 缺失 IsEmpty() / operate_ 判空检查，对空 AnyValue 调用直接触发空函数指针解引用段错误",
+    "labels": [],
+    "issue_type": "任务",
+    "issue_state": "待办的",
+    "assignees": [
+      "yuchen97"
+    ],
+    "user_notes_count": 0,
+    "web_url": "https://gitcode.com/cann/metadef/issues/479",
+    "working_days_open": 0
+  },
+  {
     "iid": "478",
     "state": "opened",
     "created_at": "2026-12-30",

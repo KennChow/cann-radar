@@ -1,5 +1,158 @@
 [
   {
+    "iid": 1935,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(tutorials): improve 05_deepseek_lora_finetune notebooks for NPU and Run All",
+    "created_at": "2027-01-02",
+    "updated_at": "2027-01-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "awaw_a",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1935",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1303"
+    ]
+  },
+  {
+    "iid": 1934,
+    "state": "opened",
+    "draft": false,
+    "title": "docs: 补齐快速上手和 Conv 课程入口，校准课程地图与目录",
+    "created_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_pyX6elFL",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1934",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1302"
+    ]
+  },
+  {
+    "iid": 1933,
+    "state": "opened",
+    "draft": false,
+    "title": "docs: 修正 ascendc-ops-project 中 ValueDepend 的 dtype 示例",
+    "created_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "c990",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1933",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1301"
+    ]
+  },
+  {
+    "iid": 1932,
+    "state": "opened",
+    "draft": false,
+    "title": "docs: fix broken example pptx links in course_submission_criteria",
+    "created_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "g56856ghf",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1932",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1300"
+    ]
+  },
+  {
+    "iid": 1931,
+    "state": "closed",
+    "draft": false,
+    "title": "docs: fix broken example pptx links in course_submission_criteria",
+    "created_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "merged_at": "",
+    "closed_at": "2027-01-01",
+    "author": "g56856ghf",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1931",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1300"
+    ]
+  },
+  {
+    "iid": 1930,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(tutorials): DIN 多进程推理 wall_seconds 不再包含进程池退出耗时(#1299)",
+    "created_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "dc686868",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1930",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1299"
+    ]
+  },
+  {
+    "iid": 1929,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(din): 将进程池退出时间排除在多进程推理计时之外",
+    "created_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_pyX6elFL",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1929",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1299"
+    ]
+  },
+  {
+    "iid": 1928,
+    "state": "opened",
+    "draft": false,
+    "title": "fix(ascend_ai_lab): 在切分数据前提示缺失的格式化步骤",
+    "created_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_pyX6elFL",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1928",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1298"
+    ]
+  },
+  {
+    "iid": 1927,
+    "state": "opened",
+    "draft": false,
+    "title": "docs(readme): 从入门页直达 Hello NPU 环境验证示例（关联 #1261）",
+    "created_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "PenguinMiaou",
+    "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1927",
+    "labels": [],
+    "working_days_open": 0,
+    "e2e_issues": [
+      "1261"
+    ]
+  },
+  {
     "iid": 1926,
     "state": "opened",
     "draft": false,
@@ -90,7 +243,7 @@
     "draft": false,
     "title": "fix(as_strided): 逐项登记精度测试创建的张量和数组",
     "created_at": "2026-12-31",
-    "updated_at": "2026-12-31",
+    "updated_at": "2027-01-01",
     "merged_at": "",
     "closed_at": "",
     "author": "weijiapan",
@@ -124,7 +277,7 @@
     "draft": false,
     "title": "fix(yolov13): 将结果图读写失败传给教程调用方",
     "created_at": "2026-12-30",
-    "updated_at": "2026-12-31",
+    "updated_at": "2027-01-01",
     "merged_at": "",
     "closed_at": "",
     "author": "weijiapan",
@@ -141,7 +294,7 @@
     "draft": false,
     "title": "fix(yolov13): 确保在正确的 host 目录配置构建",
     "created_at": "2026-12-30",
-    "updated_at": "2026-12-31",
+    "updated_at": "2027-01-01",
     "merged_at": "",
     "closed_at": "",
     "author": "weijiapan",
@@ -1191,13 +1344,13 @@
   },
   {
     "iid": 1853,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "fix(tutorials): harden ReadBinary and WriteBinary in data_structures_compute bin_utils.h",
     "created_at": "2026-12-22",
-    "updated_at": "2026-12-31",
+    "updated_at": "2027-01-01",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2027-01-01",
     "author": "GitCode_xixi",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1853",
     "labels": [],
@@ -3555,14 +3708,12 @@
     "draft": false,
     "title": "fix: 树队列流水线补上父子任务依赖约束 (#1160)",
     "created_at": "2026-12-07",
-    "updated_at": "2026-12-17",
+    "updated_at": "2027-01-01",
     "merged_at": "",
     "closed_at": "",
     "author": "gcw_g4GeJCEm",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1722",
     "labels": [
-      "cann-cla/yes",
-      "ci-pipeline-passed",
       "stat/needs-squash"
     ],
     "working_days_open": 19,
@@ -3662,13 +3813,13 @@
   },
   {
     "iid": 1717,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "docs: 为 SECURITY.md 附录 A 标题补充显式锚点",
     "created_at": "2026-12-06",
-    "updated_at": "2026-12-31",
+    "updated_at": "2027-01-01",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2027-01-01",
     "author": "ududhbsbj",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1717",
     "labels": [
@@ -3715,13 +3866,13 @@
   },
   {
     "iid": 1714,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "docs: 修正课程验收标准示例表格中的两处死链",
     "created_at": "2026-12-05",
-    "updated_at": "2026-12-31",
+    "updated_at": "2027-01-01",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2027-01-01",
     "author": "ududhbsbj",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1714",
     "labels": [
@@ -8241,13 +8392,13 @@
   },
   {
     "iid": 1491,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "CANN开发者共建计划--[Docs] 修正 SECURITY.md 附录 A 交叉引用锚点（标题含大写与全角括号未规范化）",
     "created_at": "2026-11-15",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-01",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2027-01-01",
     "author": "ududhbsbj",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1491",
     "labels": [
@@ -8258,13 +8409,13 @@
   },
   {
     "iid": 1490,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "CANN开发者共建计划--[Docs] 修复首页角色导航 3 处锚点缺失前导连字符（emoji 标题）",
     "created_at": "2026-11-15",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-01",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2027-01-01",
     "author": "ududhbsbj",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1490",
     "labels": [
@@ -8315,13 +8466,13 @@
   },
   {
     "iid": 1487,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "CANN开发者共建计划--[Docs] 修复 DeepSeek V4 量化策略外链 404（deepseek-v4→deepseek_v4）",
     "created_at": "2026-11-14",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-01",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2027-01-01",
     "author": "ududhbsbj",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1487",
     "labels": [
@@ -8373,13 +8524,13 @@
   },
   {
     "iid": 1484,
-    "state": "opened",
+    "state": "closed",
     "draft": false,
     "title": "CANN开发者共建计划--[Docs] 修正 02_pypto README 中 PPT 版本号 3.0→3.1 的失效链接",
     "created_at": "2026-11-14",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-01",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2027-01-01",
     "author": "ududhbsbj",
     "web_url": "https://gitcode.com/cann/cann-learning-hub/merge_requests/1484",
     "labels": [
